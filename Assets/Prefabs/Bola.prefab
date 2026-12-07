@@ -12,6 +12,7 @@ GameObject:
   - component: {fileID: 3975200124176413553}
   - component: {fileID: -4834284429649740412}
   - component: {fileID: 5858585858585858585}
+  - component: {fileID: -6633027654975392355}
   m_Layer: 6
   m_Name: Bola
   m_TagString: Bola
@@ -156,3 +157,16 @@ CircleCollider2D:
   m_CompositeOrder: 0
   m_Offset: {x: 0, y: 0}
   m_Radius: 0.5
+--- !u!114 &-6633027654975392355
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 5726128742050426991}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 66db57bff5fbb8d4bb840839cfe4d6cc, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::Ball
+  spriteRenderer: {fileID: 3975200124176413553}
