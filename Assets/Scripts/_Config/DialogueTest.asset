@@ -1,0 +1,44 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 34d21a5dc8ac0a04e87754020aca97df, type: 3}
+  m_Name: DialogueTest
+  m_EditorClassIdentifier: Assembly-CSharp::DialogueAsset
+  lines:
+  - speaker: Test
+    text: hello
+    choices: []
+    jumpTo: 1
+    endsDialogue: 0
+  - speaker: Test
+    text: How Are You
+    choices:
+    - text: I am fine
+      jumpTo: 2
+      endsDialogue: 0
+    - text: I am not fine
+      jumpTo: 3
+      endsDialogue: 0
+    - text: fuck you
+      jumpTo: 0
+      endsDialogue: 1
+    jumpTo: 0
+    endsDialogue: 0
+  - speaker: Test
+    text: Thats great
+    choices: []
+    jumpTo: 0
+    endsDialogue: 1
+  - speaker: Test
+    text: Ow
+    choices: []
+    jumpTo: 0
+    endsDialogue: 1
