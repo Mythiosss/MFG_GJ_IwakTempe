@@ -10,7 +10,7 @@ public class DialogueAsset : ScriptableObject
 [Serializable]
 public class DialogueLine
 {
-    public string speaker;
+    public SpeakerAsset speaker;
     [TextArea(2, 4)] public string text;
     public DialogueChoice[] choices;
     public int jumpTo = -1;

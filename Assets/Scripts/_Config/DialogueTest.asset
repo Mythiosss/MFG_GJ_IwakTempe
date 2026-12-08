@@ -13,12 +13,14 @@ MonoBehaviour:
   m_Name: DialogueTest
   m_EditorClassIdentifier: Assembly-CSharp::DialogueAsset
   lines:
-  - speaker: Test
+  - speaker: {fileID: 11400000, guid: a6b81533f5f996443b19d1fa9f5403cd, type: 2}
+    side: 0
     text: hello
     choices: []
     jumpTo: 1
     endsDialogue: 0
-  - speaker: Test
+  - speaker: {fileID: 11400000, guid: ea16b7a38dce1bd4b847469f519dcc3c, type: 2}
+    side: 1
     text: How Are You
     choices:
     - text: I am fine
@@ -32,12 +34,14 @@ MonoBehaviour:
       endsDialogue: 1
     jumpTo: 0
     endsDialogue: 0
-  - speaker: Test
+  - speaker: {fileID: 11400000, guid: a6b81533f5f996443b19d1fa9f5403cd, type: 2}
+    side: 0
     text: Thats great
     choices: []
     jumpTo: 0
     endsDialogue: 1
-  - speaker: Test
+  - speaker: {fileID: 11400000, guid: a6b81533f5f996443b19d1fa9f5403cd, type: 2}
+    side: 0
     text: Ow
     choices: []
     jumpTo: 0

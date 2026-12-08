@@ -2,6 +2,7 @@ using System;
 using System.Collections;
 using UnityEngine;
 
+[RequireComponent(typeof(DialogueUI))]
 public class DialogueManager : MonoBehaviour
 {
     public static DialogueManager Instance { get; private set; }
@@ -32,7 +33,7 @@ public class DialogueManager : MonoBehaviour
         while (index >= 0 && index < asset.lines.Length)
         {
             DialogueLine line = asset.lines[index];
-            ui.Display(line.speaker, line.text);
+            ui.Display(line);
 
             while (ui.IsTyping)
             {
