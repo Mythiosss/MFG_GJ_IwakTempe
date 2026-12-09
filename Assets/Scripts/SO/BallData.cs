@@ -7,7 +7,7 @@ public class BallData : ScriptableObject
     public string displayName;
     public BallRarity rarity;
     public Sprite sprite;
-    [Min(0.1f)] public float multiplier = 1f;
+    [Min(1)] public int value = 10;
 
     void OnValidate()
     {

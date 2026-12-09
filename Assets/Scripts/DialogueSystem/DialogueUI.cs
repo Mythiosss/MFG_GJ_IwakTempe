@@ -6,42 +6,67 @@ using UnityEngine;
 public class DialogueUI : MonoBehaviour
 {
     [SerializeField] private GameObject panel;
-    [SerializeField] private GameObject speakerTag;
-    [SerializeField] private TMP_Text speakerText;
-    [SerializeField] private TMP_Text bodyText;
+    [SerializeField] private SpeakerSlot leftSlot;
+    [SerializeField] private SpeakerSlot rightSlot;
     [SerializeField] private Transform choiceContainer;
     [SerializeField] private ItemChoice choicePrefab;
     [SerializeField] private float charactersPerSecond = 45f;
 
     private readonly List<ItemChoice> choices = new List<ItemChoice>();
     private Coroutine typing;
+    private Coroutine hideRoutine;
+    private TMP_Text bodyText;
 
     public bool IsTyping { get; private set; }
 
     private void Awake()
     {
+        leftSlot.Init();
+        rightSlot.Init();
         panel.SetActive(false);
     }
 
     public void SetVisible(bool visible)
     {
-        panel.SetActive(visible);
+        if (hideRoutine != null)
+        {
+            StopCoroutine(hideRoutine);
+            hideRoutine = null;
+        }
+
+        if (visible)
+        {
+            panel.SetActive(true);
+            return;
+        }
+
+        if (!panel.activeSelf) return;
+        hideRoutine = StartCoroutine(HideAll());
     }
 
-    public void Display(string speaker, string text)
+    public void Display(DialogueLine line)
     {
-        speakerTag.SetActive(!string.IsNullOrEmpty(speaker));
-        speakerText.text = speaker;
+        SpeakerSlot active = line.side == DialogueSide.Left ? leftSlot : rightSlot;
+        SpeakerSlot other = line.side == DialogueSide.Left ? rightSlot : leftSlot;
+
+        active.Show(line.speaker);
+        active.SetDimmed(false);
+        active.SetTextVisible(true);
+
+        other.SetDimmed(true);
+        other.SetTextVisible(false);
+
+        bodyText = active.BodyText;
 
         if (typing != null) StopCoroutine(typing);
-        typing = StartCoroutine(Type(text));
+        typing = StartCoroutine(Type(line.text));
     }
 
     public void CompleteText()
     {
         if (typing != null) StopCoroutine(typing);
         typing = null;
-        bodyText.maxVisibleCharacters = int.MaxValue;
+        if (bodyText != null) bodyText.maxVisibleCharacters = int.MaxValue;
         IsTyping = false;
     }
 
@@ -79,6 +104,25 @@ public class DialogueUI : MonoBehaviour
     {
         foreach (var item in choices) Destroy(item.gameObject);
         choices.Clear();
+    }
+
+    private IEnumerator HideAll()
+    {
+        if (typing != null) StopCoroutine(typing);
+        typing = null;
+        IsTyping = false;
+
+        HideChoices();
+
+        leftSlot.SetTextVisible(false);
+        leftSlot.HideFrame();
+        rightSlot.SetTextVisible(false);
+        rightSlot.HideFrame();
+
+        yield return new WaitForSecondsRealtime(Mathf.Max(leftSlot.Duration, rightSlot.Duration));
+
+        panel.SetActive(false);
+        hideRoutine = null;
     }
 
     private IEnumerator Type(string text)
