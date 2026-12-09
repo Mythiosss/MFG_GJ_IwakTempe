@@ -31,8 +31,8 @@ public class ItemChoice : MonoBehaviour
         label.text = text;
         delay = index * 0.08f;
         restX = -index * 34f;
-        visual.localEulerAngles = new Vector3(0f, 0f, -3f + index * 1.5f);
-        visual.anchoredPosition = new Vector2(restX + EnterOffset, 0f);
+        visual.localEulerAngles = Vector3.zero;
+        visual.anchoredPosition = new Vector2(EnterOffset, 0f);
     }
 
     public void SetSelected(bool value)
@@ -45,7 +45,7 @@ public class ItemChoice : MonoBehaviour
         return RectTransformUtility.RectangleContainsScreenPoint(visual, screenPoint);
     }
 
-    private void Update()
+   private void Update()
     {
         float dt = Time.unscaledDeltaTime;
         float k = 1f - Mathf.Exp(-Speed * dt);
@@ -54,7 +54,7 @@ public class ItemChoice : MonoBehaviour
         entrance = Mathf.Lerp(entrance, delay > 0f ? EnterOffset : 0f, k);
         blend = Mathf.Lerp(blend, selected ? 1f : 0f, k);
 
-        visual.anchoredPosition = new Vector2(restX + entrance + SelectedShift * blend, 0f);
+        visual.anchoredPosition = new Vector2(entrance, 0f);
         visual.localScale = Vector3.one * Mathf.Lerp(1f, SelectedScale, blend);
 
         Color accentNow = accentColor;

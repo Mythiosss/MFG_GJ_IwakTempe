@@ -1,34 +1,61 @@
+using System;
+using System.Collections.Generic;
 using UnityEngine;
 using UnityEngine.UI;
 
 public class GachaManager : MonoBehaviour
 {
-    [SerializeField] GachaTable table;
-    [SerializeField] GachaRollUI rollUI;
-    [SerializeField] Button rollButton;
-    [SerializeField] int cost = 100;
+    [SerializeField] List<GachaTier> tiers = new List<GachaTier>();
+    [SerializeField] BallSpawner spawner;
 
-    bool rolling;
+    const string SelectedKey = "gacha_selected";
+
+    public IReadOnlyList<GachaTier> Tiers => tiers;
+    public GachaTier Selected { get; private set; }
+    public int CurrentDay { get; set; } = 1;
+    public event Action OnChanged;
+
+    void Awake()
+    {
+        int idx = Mathf.Clamp(PlayerPrefs.GetInt(SelectedKey, 0), 0, tiers.Count - 1);
+        Selected = tiers[idx];
+    }
 
     void Start()
     {
-        rollButton.onClick.AddListener(Roll);
+        OnChanged?.Invoke();
     }
+
+    public int GetLuck(GachaTier t) => PlayerPrefs.GetInt("luck_" + t.name, 0);
+
+    public bool IsTierUnlocked(GachaTier t) => CurrentDay >= t.unlockDay;
 
     public void Roll()
     {
-        if (rolling) return;
-        if (!CurrencyManager.Instance.TrySpend(cost)) return;
+        if (Selected == null) return;
+        if (!CurrencyManager.Instance.TrySpend(Selected.cost)) return;
 
-        rolling = true;
-        rollButton.interactable = false;
+        BallData result = Selected.Roll(GetLuck(Selected));
+        if (result == null) return;
+        spawner.Spawnbola(result);
+    }
 
-        BallData result = table.Roll();
-        rollUI.Play(result, table, () =>
-        {
-            InventoryManager.Instance.Add(result);
-            rolling = false;
-            rollButton.interactable = true;
-        });
+    public void SelectTier(GachaTier t)
+    {
+        if (!IsTierUnlocked(t)) return;
+        Selected = t;
+        PlayerPrefs.SetInt(SelectedKey, tiers.IndexOf(t));
+        PlayerPrefs.Save();
+        OnChanged?.Invoke();
+    }
+
+    public void UpgradeLuck(GachaTier t)
+    {
+        int lv = GetLuck(t);
+        if (lv >= t.maxLevel) return;
+        if (!CurrencyManager.Instance.TrySpend(t.LuckUpgradeCost(lv))) return;
+        PlayerPrefs.SetInt("luck_" + t.name, lv + 1);
+        PlayerPrefs.Save();
+        OnChanged?.Invoke();
     }
 }

@@ -1,6 +1,8 @@
 using System;
 using UnityEngine;
 
+public enum DialogueSide { Left, Right }
+
 [CreateAssetMenu(fileName = "NewDialogue", menuName = "Dialogue/Dialogue Asset")]
 public class DialogueAsset : ScriptableObject
 {
@@ -11,6 +13,7 @@ public class DialogueAsset : ScriptableObject
 public class DialogueLine
 {
     public SpeakerAsset speaker;
+    public DialogueSide side;
     [TextArea(2, 4)] public string text;
     public DialogueChoice[] choices;
     public int jumpTo = -1;

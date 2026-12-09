@@ -1,8 +1,7 @@
 public enum BallRarity
 {
-    Common,
-    Uncommon,
-    Rare,
-    Epic,
-    Legendary
+T0,
+T1,
+T2,
+T3
 }

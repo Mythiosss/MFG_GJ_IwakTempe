@@ -38,11 +38,23 @@ MonoBehaviour:
     side: 0
     text: Thats great
     choices: []
-    jumpTo: 0
-    endsDialogue: 1
+    jumpTo: 4
+    endsDialogue: 0
   - speaker: {fileID: 11400000, guid: a6b81533f5f996443b19d1fa9f5403cd, type: 2}
     side: 0
     text: Ow
+    choices: []
+    jumpTo: 4
+    endsDialogue: 0
+  - speaker: {fileID: 11400000, guid: ea16b7a38dce1bd4b847469f519dcc3c, type: 2}
+    side: 0
+    text: Change
+    choices: []
+    jumpTo: 5
+    endsDialogue: 0
+  - speaker: {fileID: 11400000, guid: a6b81533f5f996443b19d1fa9f5403cd, type: 2}
+    side: 0
+    text: Change2
     choices: []
     jumpTo: 0
     endsDialogue: 1
