@@ -13,5 +13,13 @@ public class BallSpawner : MonoBehaviour
 
         Ball ball = obj.GetComponent<Ball>();
         if (ball != null) ball.Initialize(data);
+
+        Rigidbody2D rb = obj.GetComponentInChildren<Rigidbody2D>();
+        if (rb != null && Upgrademanager.Instance != null)
+        {
+
+            rb.gravityScale *= Upgrademanager.Instance.Dropspeedmult;
+        }
     }
+
 }
