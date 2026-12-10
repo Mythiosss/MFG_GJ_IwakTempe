@@ -43,11 +43,11 @@ Material:
     m_Floats:
     - _Aspect: 0.72
     - _BorderFade: 0.05
-    - _BorderWidth: 0.15
+    - _BorderWidth: 0.04
     - _ColorMask: 15
     - _EdgePower: 1.91
     - _FadePower: 0.82
-    - _Frequency: -5.27
+    - _Frequency: -1.98
     - _PixelSize: 2
     - _Speed: 0.1
     - _Stencil: 0
@@ -61,6 +61,6 @@ Material:
     - _ClipRect: {r: 0, g: 0, b: 0, a: 0}
     - _DarkColor: {r: 0, g: 0, b: 0, a: 1}
     - _Direction: {r: 6, g: 1, b: 0, a: 0}
-    - _LightColor: {r: 0.78867924, g: 0.2864601, b: 0.046130255, a: 1}
+    - _LightColor: {r: 1, g: 0.009360425, b: 0, a: 1}
   m_BuildTextureStacks: []
   m_AllowLocking: 1
