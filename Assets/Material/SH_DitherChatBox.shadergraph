@@ -554,6 +554,20 @@
         {
             "m_OutputSlot": {
                 "m_Node": {
+                    "m_Id": "86f0487505fd4fff896e1bca04d72280"
+                },
+                "m_SlotId": 2
+            },
+            "m_InputSlot": {
+                "m_Node": {
+                    "m_Id": "932acbe097cc4212a8f833464da8a2ce"
+                },
+                "m_SlotId": 0
+            }
+        },
+        {
+            "m_OutputSlot": {
+                "m_Node": {
                     "m_Id": "879eac121b9f4892bf636bbf7a366c32"
                 },
                 "m_SlotId": 0
@@ -1120,8 +1134,8 @@
     "m_ObjectId": "0e4bfb867519406b8331f40a9929bcb4",
     "m_Title": "StripMask",
     "m_Position": {
-        "x": -402.0,
-        "y": 2777.0
+        "x": -402.39990234375,
+        "y": 2775.19970703125
     }
 }
 
@@ -1257,8 +1271,8 @@
     "m_ObjectId": "10b270026c404467a9ec62297e69a371",
     "m_Title": "Wave",
     "m_Position": {
-        "x": -1785.0,
-        "y": 484.0
+        "x": -1785.5999755859375,
+        "y": 482.4000244140625
     }
 }
 
@@ -1538,8 +1552,8 @@
     "m_ObjectId": "20ae9ad90c444e608d777188b271437a",
     "m_Title": "EdgeDist",
     "m_Position": {
-        "x": -1333.0,
-        "y": 1818.0
+        "x": -1333.5999755859375,
+        "y": 1816.0
     }
 }
 
@@ -1872,8 +1886,8 @@
     "m_ObjectId": "2d1821e72138436eba07b151d4535fff",
     "m_Title": "StripFade",
     "m_Position": {
-        "x": -503.0000915527344,
-        "y": 1816.0
+        "x": -503.199951171875,
+        "y": 1814.39990234375
     }
 }
 
