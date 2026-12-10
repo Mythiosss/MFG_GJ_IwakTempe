@@ -17,11 +17,26 @@ MonoBehaviour:
   unlockDay: 1
   maxLevel: 10
   luckBaseCost: 80
-  luckBonus: 0.05
+  luckBonus: 1.25
   entries:
   - ball: {fileID: 11400000, guid: 98fb4567f33fde940982b8afb3b18088, type: 2}
-    weight: 75
+    weight: 32
     unlockLevel: 0
   - ball: {fileID: 11400000, guid: 77c78f5ddf86df74ea8f1cb5521bf567, type: 2}
-    weight: 25
-    unlockLevel: 1
+    weight: 26
+    unlockLevel: 0
+  - ball: {fileID: 11400000, guid: a69fce17e10640a488fc33ca75cdf283, type: 2}
+    weight: 20
+    unlockLevel: 0
+  - ball: {fileID: 11400000, guid: 45d349b35235b6c4fab67c770b2123a1, type: 2}
+    weight: 14
+    unlockLevel: 0
+  - ball: {fileID: 11400000, guid: 0a430b5ac9c405a418ebadf64c6e195b, type: 2}
+    weight: 9
+    unlockLevel: 2
+  - ball: {fileID: 11400000, guid: 73d5991e652b8294091b7debeb897ca9, type: 2}
+    weight: 7
+    unlockLevel: 4
+  - ball: {fileID: 11400000, guid: e1916140ab90c904aa676d8101184776, type: 2}
+    weight: 5
+    unlockLevel: 7

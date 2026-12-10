@@ -13,15 +13,27 @@ MonoBehaviour:
   m_Name: Tier3
   m_EditorClassIdentifier: Assembly-CSharp::GachaTier
   tierName: T3
-  cost: 8900
+  cost: 89000
   unlockDay: 3
   maxLevel: 10
   luckBaseCost: 80
   luckBonus: 0.05
   entries:
   - ball: {fileID: 11400000, guid: 0fa812dab0d4b6846bcb9b59b71b1aca, type: 2}
-    weight: 75
+    weight: 34
     unlockLevel: 0
   - ball: {fileID: 11400000, guid: 5057c0318a3972b458f86d0e1856aced, type: 2}
-    weight: 25
+    weight: 26
     unlockLevel: 0
+  - ball: {fileID: 11400000, guid: 61a2200dd7c271d48a40db0eeecc6710, type: 2}
+    weight: 18
+    unlockLevel: 2
+  - ball: {fileID: 11400000, guid: 623f8b9e535970e459576eec67dd2a8e, type: 2}
+    weight: 12
+    unlockLevel: 4
+  - ball: {fileID: 11400000, guid: f41f4d2cd3343cd4dbce6178f2419b33, type: 2}
+    weight: 8
+    unlockLevel: 6
+  - ball: {fileID: 11400000, guid: 067cfde81b03de949917cb4db92184ed, type: 2}
+    weight: 6
+    unlockLevel: 8
