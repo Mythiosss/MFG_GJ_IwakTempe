@@ -7,7 +7,6 @@ public class GachaTierCardView : MonoBehaviour
     [SerializeField] TMP_Text titleText;
     [SerializeField] TMP_Text costText;
     [SerializeField] TMP_Text infoText;
-    [SerializeField] TMP_Text selectButtonText;
     [SerializeField] TMP_Text luckButtonText;
     [SerializeField] Transform chipParent;
     [SerializeField] BallViewUI chipPrefab;
@@ -66,7 +65,6 @@ public class GachaTierCardView : MonoBehaviour
 
         selectButton.gameObject.SetActive(open);
         selectButton.interactable = !selected;
-        selectButtonText.text = selected ? "Selected" : "Select Tier";
 
         luckButton.gameObject.SetActive(hasLuck);
         luckButton.interactable = !maxed;
