@@ -67,7 +67,6 @@ public class GachaTierCardView : MonoBehaviour
 
     public void OnSelectClicked()
     {
-        Debug.Log($"Select clicked. manager null? {manager == null}", this);
         if (manager != null) manager.SelectTier(tier);
     }
     public void OnLuckClicked()
