@@ -31,10 +31,12 @@ public class GachaTierCardView : MonoBehaviour
         bool maxed = luck >= t.maxLevel;
 
         titleText.text = t.tierName;
-        costText.text = t.cost <= 0 ? "Free" : $"{GachaFormat.Money(t.cost)}";
+        costText.text = t.cost <= 0 ? "Free" : CurrencyUI.Money(t.cost);
 
         for (int i = chipParent.childCount - 1; i >= 0; i--)
+        {
             Destroy(chipParent.GetChild(i).gameObject);
+        }
 
         foreach (var e in t.entries)
         {
@@ -49,9 +51,18 @@ public class GachaTierCardView : MonoBehaviour
             selectedOutlineImage.gameObject.SetActive(selected);
         }
 
-        if (!open) infoText.text = $"Unlocks on Day {t.unlockDay}";
-        else if (t.maxLevel > 0) infoText.text = $"Lv {luck}/{t.maxLevel}";
-        else infoText.text = "";
+        if (!open)
+        {
+            infoText.text = "Unlocks on Day " + t.unlockDay;
+        }
+        else if (t.maxLevel > 0)
+        {
+            infoText.text = "Lv " + luck + "/" + t.maxLevel;
+        }
+        else
+        {
+            infoText.text = "";
+        }
 
         selectButton.gameObject.SetActive(open);
         selectButton.interactable = !selected;
@@ -59,7 +70,7 @@ public class GachaTierCardView : MonoBehaviour
 
         luckButton.gameObject.SetActive(hasLuck);
         luckButton.interactable = !maxed;
-        luckButtonText.text = maxed ? "Pool Luck MAX" : $"Pool Luck {GachaFormat.Money(t.LuckUpgradeCost(luck))}";
+        luckButtonText.text = maxed ? "Pool Luck MAX" : "Pool Luck " + CurrencyUI.Money(t.LuckUpgradeCost(luck));
     }
 
     public void OnSelectClicked()
