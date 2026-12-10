@@ -13,6 +13,7 @@ public class SpeakerSlot : MonoBehaviour
     [SerializeField] private Image portrait;
     [SerializeField] private Image incoming;
     [SerializeField] private TMP_Text speakerText;
+    [SerializeField] private Image background;
 
     [Header("Text")]
     [SerializeField] private RectTransform textPanel;
@@ -22,11 +23,14 @@ public class SpeakerSlot : MonoBehaviour
     [SerializeField] private float frameSlideDistance = 800f;
     [SerializeField] private float textSlideDistance = 800f;
     [SerializeField] private float duration = 0.35f;
+    [SerializeField] private float textBlitzDuration = 0.08f;
     [SerializeField] private Color activeTint = Color.white;
     [SerializeField] private Color inactiveTint = new Color(0.5f, 0.5f, 0.5f, 1f);
 
     public TMP_Text BodyText => bodyText;
     public float Duration => duration;
+
+    private ZigzagFold[] textFolds;
 
     private Vector2 frameRest;
     private Vector2 textRest;
@@ -54,6 +58,7 @@ public class SpeakerSlot : MonoBehaviour
         textRest = textPanel.anchoredPosition;
         incomingRest = incoming.rectTransform.anchoredPosition;
         portraitRest = portrait.rectTransform.anchoredPosition;
+        textFolds = textPanel.GetComponents<ZigzagFold>();
 
         frame.gameObject.SetActive(false);
         textPanel.gameObject.SetActive(false);
@@ -115,7 +120,7 @@ public class SpeakerSlot : MonoBehaviour
         if (visible)
         {
             textPanel.gameObject.SetActive(true);
-            Run(ref textRoutine, Slide(textPanel, textRest + Offset(textSlideDistance), textRest, null));
+            Run(ref textRoutine, Blitz());
         }
         else
         {
@@ -125,7 +130,7 @@ public class SpeakerSlot : MonoBehaviour
                 textRoutine = null;
             }
 
-            textPanel.anchoredPosition = textRest;
+            ResetTextPanel();
             textPanel.gameObject.SetActive(false);
         }
     }
@@ -138,6 +143,13 @@ public class SpeakerSlot : MonoBehaviour
         incoming.color = c;
     }
 
+    public void SetBackground(Sprite sprite)
+    {
+        if (background == null) return;
+        background.sprite = sprite;
+        background.color = Color.white;
+    }
+
     private void Swap(Sprite sprite)
     {
         CommitSwap();
@@ -146,6 +158,8 @@ public class SpeakerSlot : MonoBehaviour
 
         incoming.sprite = sprite;
         incoming.rectTransform.anchoredPosition = incomingRest + Offset(distance);
+        incoming.transform.SetAsLastSibling();
+        incoming.canvasRenderer.SetAlpha(0f);
         incoming.gameObject.SetActive(true);
 
         swapRoutine = StartCoroutine(SwapSlide(distance));
@@ -165,6 +179,8 @@ public class SpeakerSlot : MonoBehaviour
 
             incomingRect.anchoredPosition = Vector2.LerpUnclamped(incomingRest + offset, incomingRest, eased);
             currentRect.anchoredPosition = Vector2.LerpUnclamped(portraitRest, portraitRest + offset, eased);
+            incoming.canvasRenderer.SetAlpha(eased);
+            portrait.canvasRenderer.SetAlpha(1f - eased);
 
             yield return null;
         }
@@ -184,15 +200,61 @@ public class SpeakerSlot : MonoBehaviour
         {
             portrait.sprite = incoming.sprite;
             portrait.rectTransform.anchoredPosition = portraitRest;
+            portrait.canvasRenderer.SetAlpha(1f);
             incoming.gameObject.SetActive(false);
             incoming.rectTransform.anchoredPosition = incomingRest;
         }
+    }
+
+    public void FinishTextAnimation()
+    {
+        if (textRoutine == null) return;
+        StopCoroutine(textRoutine);
+        textRoutine = null;
+        ResetTextPanel();
+    }
+
+    private void OnDisable()
+    {
+        if (initialized) FinishTextAnimation();
     }
 
     private void Run(ref Coroutine routine, IEnumerator enumerator)
     {
         if (routine != null) StopCoroutine(routine);
         routine = StartCoroutine(enumerator);
+    }
+
+    private IEnumerator Blitz()
+    {
+        Vector2 from = textRest + Offset(textSlideDistance);
+        foreach (ZigzagFold fold in textFolds) fold.Shuffle();
+        float t = 0f;
+
+        while (t < 1f)
+        {
+            t += Mathf.Min(Time.unscaledDeltaTime, 1f / 60f) / Mathf.Max(0.01f, textBlitzDuration);
+            float k = Mathf.Clamp01(t);
+
+            textPanel.anchoredPosition = Vector2.Lerp(from, textRest, k);
+            SetFold(1f - k);
+
+            yield return null;
+        }
+
+        ResetTextPanel();
+        textRoutine = null;
+    }
+
+    private void ResetTextPanel()
+    {
+        textPanel.anchoredPosition = textRest;
+        SetFold(0f);
+    }
+
+    private void SetFold(float amount)
+    {
+        foreach (ZigzagFold fold in textFolds) fold.Fold = amount;
     }
 
     private IEnumerator Slide(RectTransform target, Vector2 from, Vector2 to, Action done)

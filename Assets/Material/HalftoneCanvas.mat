@@ -46,25 +46,25 @@ Material:
     - _Contrast: 2.5
     - _Dar: 0.1
     - _Density: 52.27
-    - _Density_1: 128
+    - _Density_1: 62.5
     - _HalfdotSpeed: 0.01
     - _MaxSize: 0.4
-    - _NoiseAmount: 0.3
-    - _NoiseScale: 6.97
+    - _NoiseAmount: 0.67
+    - _NoiseScale: 7.38
     - _NoiseSpeed: 0.1
     - _Stencil: 0
     - _StencilComp: 8
     - _StencilOp: 0
     - _StencilReadMask: 255
     - _StencilWriteMask: 255
-    - _Threshold: 0.4
+    - _Threshold: -0.25
     - _UIMaskSoftnessX: 1
     - _UIMaskSoftnessY: 1
     - _YValue: 1.59
     m_Colors:
     - _ClipRect: {r: 0, g: 0, b: 0, a: 0}
     - _InkColor: {r: 1, g: 0.26339287, b: 0, a: 1}
-    - _InkColor_1: {r: 0.78823537, g: 0.28235295, b: 0.043137256, a: 1}
+    - _InkColor_1: {r: 0.9960785, g: 0, b: 0, a: 1}
     - _PaperColor: {r: 0.3886792, g: 0.3886792, b: 0.3886792, a: 1}
   m_BuildTextureStacks: []
   m_AllowLocking: 1

@@ -6,6 +6,8 @@ public enum DialogueSide { Left, Right }
 [CreateAssetMenu(fileName = "NewDialogue", menuName = "Dialogue/Dialogue Asset")]
 public class DialogueAsset : ScriptableObject
 {
+    public AudioClip music;
+    public AudioClip ambience;
     public DialogueLine[] lines;
 }
 
@@ -15,6 +17,9 @@ public class DialogueLine
     public SpeakerAsset speaker;
     public DialogueSide side;
     [TextArea(2, 4)] public string text;
+    public AudioClip sfx;
+    [Range(0f, 1f)] public float sfxVolume = 1f;
+    public Sprite background;
     public DialogueChoice[] choices;
     public int jumpTo = -1;
     public bool endsDialogue;
