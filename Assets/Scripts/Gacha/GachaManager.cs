@@ -1,12 +1,14 @@
 using System;
 using System.Collections.Generic;
 using UnityEngine;
+using UnityEngine.Tilemaps;
 using UnityEngine.UI;
 
 public class GachaManager : MonoBehaviour
 {
     [SerializeField] List<GachaTier> tiers = new List<GachaTier>();
     [SerializeField] BallSpawner spawner;
+    private float autoTimer = 0f;
 
     const string SelectedKey = "gacha_selected";
 
@@ -26,9 +28,27 @@ public class GachaManager : MonoBehaviour
         OnChanged?.Invoke();
     }
 
+    void Update()
+    {
+        if (Upgrademanager.Instance == null || !Upgrademanager.Instance.Autorunning) return;
+
+        autoTimer += Time.deltaTime * Upgrademanager.Instance.Autorate;
+        while (autoTimer >= 1f)
+        {
+            autoTimer -= 1f;
+            Rollonce();
+        }
+    }
+
     public int GetLuck(GachaTier t) => PlayerPrefs.GetInt("luck_" + t.name, 0);
 
     public bool IsTierUnlocked(GachaTier t) => CurrentDay >= t.unlockDay;
+
+    public void Setday(int day)
+    {
+        CurrentDay = day;
+        OnChanged?.Invoke();
+    }
 
     public void Roll()
     {
@@ -39,7 +59,16 @@ public class GachaManager : MonoBehaviour
         if (result == null) return;
         spawner.Spawnbola(result);
     }
+    bool Rollonce()
+    {
+        if (Selected == null) return false;
+        if (!CurrencyManager.Instance.TrySpend(Selected.cost)) return false;
 
+        BallData result = Selected.Roll(GetLuck(Selected));
+        if (result == null) return false;
+        spawner.Spawnbola(result);
+        return true;
+    }
     public void SelectTier(GachaTier t)
     {
         if (!IsTierUnlocked(t)) return;

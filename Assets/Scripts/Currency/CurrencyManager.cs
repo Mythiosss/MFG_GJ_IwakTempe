@@ -49,4 +49,9 @@ public class CurrencyManager : MonoBehaviour
         PlayerPrefs.Save();
         OnChanged?.Invoke(Coins);
     }
+    public void Resetcoins()
+    {
+        Coins = startingCoins;
+        Commit();
+    }
 }
