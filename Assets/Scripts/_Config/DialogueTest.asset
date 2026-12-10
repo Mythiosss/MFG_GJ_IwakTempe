@@ -1,0 +1,60 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 34d21a5dc8ac0a04e87754020aca97df, type: 3}
+  m_Name: DialogueTest
+  m_EditorClassIdentifier: Assembly-CSharp::DialogueAsset
+  lines:
+  - speaker: {fileID: 11400000, guid: a6b81533f5f996443b19d1fa9f5403cd, type: 2}
+    side: 0
+    text: hello
+    choices: []
+    jumpTo: 1
+    endsDialogue: 0
+  - speaker: {fileID: 11400000, guid: ea16b7a38dce1bd4b847469f519dcc3c, type: 2}
+    side: 1
+    text: How Are You
+    choices:
+    - text: I am fine
+      jumpTo: 2
+      endsDialogue: 0
+    - text: I am not fine
+      jumpTo: 3
+      endsDialogue: 0
+    - text: fuck you
+      jumpTo: 0
+      endsDialogue: 1
+    jumpTo: 0
+    endsDialogue: 0
+  - speaker: {fileID: 11400000, guid: a6b81533f5f996443b19d1fa9f5403cd, type: 2}
+    side: 0
+    text: Thats great
+    choices: []
+    jumpTo: 4
+    endsDialogue: 0
+  - speaker: {fileID: 11400000, guid: a6b81533f5f996443b19d1fa9f5403cd, type: 2}
+    side: 0
+    text: Ow
+    choices: []
+    jumpTo: 4
+    endsDialogue: 0
+  - speaker: {fileID: 11400000, guid: ea16b7a38dce1bd4b847469f519dcc3c, type: 2}
+    side: 0
+    text: Change
+    choices: []
+    jumpTo: 5
+    endsDialogue: 0
+  - speaker: {fileID: 11400000, guid: a6b81533f5f996443b19d1fa9f5403cd, type: 2}
+    side: 0
+    text: Change2
+    choices: []
+    jumpTo: 0
+    endsDialogue: 1
