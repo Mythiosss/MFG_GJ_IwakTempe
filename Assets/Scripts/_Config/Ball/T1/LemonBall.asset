@@ -13,7 +13,7 @@ MonoBehaviour:
   m_Name: LemonBall
   m_EditorClassIdentifier: Assembly-CSharp::BallData
   id: lemonball
-  displayName: Lemon Ball
+  displayName: Lemon
   rarity: 1
   sprite: {fileID: 8696457433632105601, guid: 5ce7abe21aa51d947bff128742716c97, type: 3}
   value: 15

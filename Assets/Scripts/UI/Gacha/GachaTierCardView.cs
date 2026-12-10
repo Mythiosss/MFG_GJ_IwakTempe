@@ -13,7 +13,6 @@ public class GachaTierCardView : MonoBehaviour
     [SerializeField] Button selectButton;
     [SerializeField] Button luckButton;
     [SerializeField] CanvasGroup group;
-    [SerializeField] Image selectedOutlineImage;
 
     GachaManager manager;
     GachaTier tier;
@@ -45,11 +44,6 @@ public class GachaTierCardView : MonoBehaviour
 
         group.alpha = open ? 1f : 0.5f;
 
-        if (selectedOutlineImage != null)
-        {
-            selectedOutlineImage.gameObject.SetActive(selected);
-        }
-
         if (!open)
         {
             infoText.text = "Unlocks on Day " + t.unlockDay;
@@ -68,14 +62,14 @@ public class GachaTierCardView : MonoBehaviour
 
         luckButton.gameObject.SetActive(hasLuck);
         luckButton.interactable = !maxed;
-        luckButtonText.text = maxed ? "Pool Luck MAX" : "Pool Luck " + CurrencyUI.Money(t.LuckUpgradeCost(luck));
+        luckButtonText.text = maxed ? "MAX" : CurrencyUI.Money(t.LuckUpgradeCost(luck));
     }
 
     public void OnSelectClicked()
     {
+        Debug.Log($"Select clicked. manager null? {manager == null}", this);
         if (manager != null) manager.SelectTier(tier);
     }
-
     public void OnLuckClicked()
     {
         if (manager != null) manager.UpgradeLuck(tier);

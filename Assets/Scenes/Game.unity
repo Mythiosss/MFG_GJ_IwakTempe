@@ -814,7 +814,19 @@ MonoBehaviour:
   m_TargetGraphic: {fileID: 109798467}
   m_OnClick:
     m_PersistentCalls:
-      m_Calls: []
+      m_Calls:
+      - m_Target: {fileID: 984841167}
+        m_TargetAssemblyTypeName: TierPoolUI, Assembly-CSharp
+        m_MethodName: ShowUpgrade
+        m_Mode: 1
+        m_Arguments:
+          m_ObjectArgument: {fileID: 0}
+          m_ObjectArgumentAssemblyTypeName: UnityEngine.Object, UnityEngine
+          m_IntArgument: 0
+          m_FloatArgument: 0
+          m_StringArgument: 
+          m_BoolArgument: 0
+        m_CallState: 2
 --- !u!114 &109798467
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -4897,7 +4909,7 @@ MonoBehaviour:
   m_EditorClassIdentifier: UnityEngine.UI::UnityEngine.UI.Image
   m_Material: {fileID: 0}
   m_Color: {r: 1, g: 1, b: 1, a: 1}
-  m_RaycastTarget: 1
+  m_RaycastTarget: 0
   m_RaycastPadding: {x: 0, y: 0, z: 0, w: 0}
   m_Maskable: 1
   m_OnCullStateChanged:
@@ -6004,7 +6016,19 @@ MonoBehaviour:
   m_TargetGraphic: {fileID: 708846697}
   m_OnClick:
     m_PersistentCalls:
-      m_Calls: []
+      m_Calls:
+      - m_Target: {fileID: 984841167}
+        m_TargetAssemblyTypeName: TierPoolUI, Assembly-CSharp
+        m_MethodName: ShowTierPool
+        m_Mode: 1
+        m_Arguments:
+          m_ObjectArgument: {fileID: 0}
+          m_ObjectArgumentAssemblyTypeName: UnityEngine.Object, UnityEngine
+          m_IntArgument: 0
+          m_FloatArgument: 0
+          m_StringArgument: 
+          m_BoolArgument: 0
+        m_CallState: 2
 --- !u!114 &708846697
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -8530,6 +8554,11 @@ MonoBehaviour:
   manager: {fileID: 1769722199}
   cardParent: {fileID: 63078132}
   cardPrefab: {fileID: 1165372966111318207, guid: dc018611738891649a0eae1e15881755, type: 3}
+  upgradeCards:
+  - {fileID: 8655219952036307317}
+  - {fileID: 232985720}
+  - {fileID: 1015364548}
+  - {fileID: 1297008552}
 --- !u!222 &984841168
 CanvasRenderer:
   m_ObjectHideFlags: 0
@@ -9988,7 +10017,7 @@ MonoBehaviour:
   m_EditorClassIdentifier: UnityEngine.UI::UnityEngine.UI.Image
   m_Material: {fileID: 0}
   m_Color: {r: 1, g: 1, b: 1, a: 0.392}
-  m_RaycastTarget: 1
+  m_RaycastTarget: 0
   m_RaycastPadding: {x: 0, y: 0, z: 0, w: 0}
   m_Maskable: 1
   m_OnCullStateChanged:
@@ -11985,7 +12014,7 @@ MonoBehaviour:
   m_EditorClassIdentifier: UnityEngine.UI::UnityEngine.UI.Image
   m_Material: {fileID: 0}
   m_Color: {r: 1, g: 1, b: 1, a: 1}
-  m_RaycastTarget: 1
+  m_RaycastTarget: 0
   m_RaycastPadding: {x: 0, y: 0, z: 0, w: 0}
   m_Maskable: 1
   m_OnCullStateChanged:
@@ -13987,7 +14016,7 @@ MonoBehaviour:
   m_EditorClassIdentifier: UnityEngine.UI::UnityEngine.UI.Image
   m_Material: {fileID: 0}
   m_Color: {r: 1, g: 1, b: 1, a: 1}
-  m_RaycastTarget: 1
+  m_RaycastTarget: 0
   m_RaycastPadding: {x: 0, y: 0, z: 0, w: 0}
   m_Maskable: 1
   m_OnCullStateChanged:
@@ -16910,7 +16939,7 @@ MonoBehaviour:
   m_EditorClassIdentifier: UnityEngine.UI::UnityEngine.UI.Image
   m_Material: {fileID: 0}
   m_Color: {r: 1, g: 1, b: 1, a: 1}
-  m_RaycastTarget: 1
+  m_RaycastTarget: 0
   m_RaycastPadding: {x: 0, y: 0, z: 0, w: 0}
   m_Maskable: 1
   m_OnCullStateChanged:
@@ -19270,6 +19299,11 @@ PrefabInstance:
 --- !u!224 &8655219952036307316 stripped
 RectTransform:
   m_CorrespondingSourceObject: {fileID: 1373704025760238758, guid: c34e2273d96e94946aff02959354ff8f, type: 3}
+  m_PrefabInstance: {fileID: 8655219952036307315}
+  m_PrefabAsset: {fileID: 0}
+--- !u!1 &8655219952036307317 stripped
+GameObject:
+  m_CorrespondingSourceObject: {fileID: 614122434554445644, guid: c34e2273d96e94946aff02959354ff8f, type: 3}
   m_PrefabInstance: {fileID: 8655219952036307315}
   m_PrefabAsset: {fileID: 0}
 --- !u!1660057539 &9223372036854775807

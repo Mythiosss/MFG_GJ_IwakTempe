@@ -24,6 +24,6 @@ public class BallViewUI : MonoBehaviour
             right = "<b>Lv " + e.unlockLevel + "</b>";
         }
 
-        ballName.text = e.ball.displayName + " " + CurrencyUI.Money(e.ball.value) + " " + right;
+        ballName.text = e.ball.displayName + "|" + CurrencyUI.Money(e.ball.value) + "|" + right;
     }
 }

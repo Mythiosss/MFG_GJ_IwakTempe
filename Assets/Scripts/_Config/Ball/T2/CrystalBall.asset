@@ -13,7 +13,7 @@ MonoBehaviour:
   m_Name: CrystalBall
   m_EditorClassIdentifier: Assembly-CSharp::BallData
   id: crystalball
-  displayName: Crystal Ball
+  displayName: Crystal
   rarity: 2
   sprite: {fileID: 3801877861922560877, guid: 3aa04d165422aad4f97752ff6b9047d5, type: 3}
   value: 250

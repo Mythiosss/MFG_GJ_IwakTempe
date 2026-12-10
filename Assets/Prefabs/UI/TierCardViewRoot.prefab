@@ -207,8 +207,8 @@ RectTransform:
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0.5, y: 0.5}
   m_AnchorMax: {x: 0.5, y: 0.5}
-  m_AnchoredPosition: {x: -130.2974, y: 13.78}
-  m_SizeDelta: {x: 450, y: 75}
+  m_AnchoredPosition: {x: -54.7198, y: 13.78}
+  m_SizeDelta: {x: 581.8813, y: 75}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!114 &2542776499033741979
 MonoBehaviour:
@@ -228,11 +228,11 @@ MonoBehaviour:
     m_Top: 0
     m_Bottom: 0
   m_ChildAlignment: 0
-  m_StartCorner: 1
+  m_StartCorner: 0
   m_StartAxis: 0
-  m_CellSize: {x: 76.1, y: 26.5}
+  m_CellSize: {x: 150, y: 35}
   m_Spacing: {x: 1, y: 1}
-  m_Constraint: 0
+  m_Constraint: 2
   m_ConstraintCount: 2
 --- !u!1 &3813803077547748594
 GameObject:
@@ -341,8 +341,8 @@ MonoBehaviour:
   m_SpriteState:
     m_HighlightedSprite: {fileID: 0}
     m_PressedSprite: {fileID: 0}
-    m_SelectedSprite: {fileID: 610908720128868772, guid: 3bbd433866647d14f9578835f17505f7, type: 3}
-    m_DisabledSprite: {fileID: 0}
+    m_SelectedSprite: {fileID: 0}
+    m_DisabledSprite: {fileID: 610908720128868772, guid: 3bbd433866647d14f9578835f17505f7, type: 3}
   m_AnimationTriggers:
     m_NormalTrigger: Normal
     m_HighlightedTrigger: Highlighted
@@ -1129,7 +1129,7 @@ MonoBehaviour:
   m_EditorClassIdentifier: UnityEngine.UI::UnityEngine.UI.Image
   m_Material: {fileID: 0}
   m_Color: {r: 1, g: 1, b: 1, a: 1}
-  m_RaycastTarget: 1
+  m_RaycastTarget: 0
   m_RaycastPadding: {x: 0, y: 0, z: 0, w: 0}
   m_Maskable: 1
   m_OnCullStateChanged:
@@ -1497,13 +1497,12 @@ MonoBehaviour:
   titleText: {fileID: 8358897258761206540}
   costText: {fileID: 6834021652161855389}
   infoText: {fileID: 8517318835010806167}
-  luckButtonText: {fileID: 5663857739125095531}
+  luckButtonText: {fileID: 2885857015605242732}
   chipParent: {fileID: 8015251013694389689}
   chipPrefab: {fileID: 6011003555660749067, guid: 4e8cb7e684a431648b5333ff7323f993, type: 3}
   selectButton: {fileID: 9124508122379930577}
   luckButton: {fileID: 6288625636902526073}
   group: {fileID: 1647039498631583251}
-  selectedOutlineImage: {fileID: 0}
 --- !u!1 &8870362817082823426
 GameObject:
   m_ObjectHideFlags: 0

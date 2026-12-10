@@ -12,7 +12,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: eaae5a40894a7844d9dfa07d3f81ae33, type: 3}
   m_Name: DirtyBall
   m_EditorClassIdentifier: Assembly-CSharp::BallData
-  id: commonBall
+  id: Dirty
   displayName: Common
   rarity: 0
   sprite: {fileID: -2237202832032395566, guid: cff9c9b8810e366498607e388b76c8fe, type: 3}

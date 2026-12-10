@@ -13,7 +13,7 @@ MonoBehaviour:
   m_Name: CosmicBall
   m_EditorClassIdentifier: Assembly-CSharp::BallData
   id: cosmicball
-  displayName: Cosmic Ball
+  displayName: Cosmic
   rarity: 3
   sprite: {fileID: 2705337262648682568, guid: 41d4187786a378543ac8f164247cd54f, type: 3}
   value: 1800000

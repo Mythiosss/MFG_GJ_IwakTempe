@@ -13,7 +13,7 @@ MonoBehaviour:
   m_Name: GoldenBall
   m_EditorClassIdentifier: Assembly-CSharp::BallData
   id: goldenball
-  displayName: Golden Ball
+  displayName: Golden
   rarity: 3
   sprite: {fileID: 5434507560356086497, guid: b5d50a687b9740f4dae6cebebdb39516, type: 3}
   value: 40000

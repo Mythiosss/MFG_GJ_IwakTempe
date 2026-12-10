@@ -13,7 +13,7 @@ MonoBehaviour:
   m_Name: JackpotBall
   m_EditorClassIdentifier: Assembly-CSharp::BallData
   id: jackpotball
-  displayName: Jackpot Ball
+  displayName: Jackpot
   rarity: 3
   sprite: {fileID: 2705337262648682568, guid: 41d4187786a378543ac8f164247cd54f, type: 3}
   value: 225000
