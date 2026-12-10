@@ -10,10 +10,10 @@ MonoBehaviour:
   m_Enabled: 1
   m_EditorHideFlags: 0
   m_Script: {fileID: 11500000, guid: eaae5a40894a7844d9dfa07d3f81ae33, type: 3}
-  m_Name: EpicBall
+  m_Name: CandyBall
   m_EditorClassIdentifier: Assembly-CSharp::BallData
-  id: epicball
-  displayName: Epic
-  rarity: 3
-  sprite: {fileID: 5434507560356086497, guid: b5d50a687b9740f4dae6cebebdb39516, type: 3}
-  value: 225
+  id: candyball
+  displayName: Candy Ball
+  rarity: 1
+  sprite: {fileID: 8696457433632105601, guid: 5ce7abe21aa51d947bff128742716c97, type: 3}
+  value: 3

@@ -10,10 +10,10 @@ MonoBehaviour:
   m_Enabled: 1
   m_EditorHideFlags: 0
   m_Script: {fileID: 11500000, guid: eaae5a40894a7844d9dfa07d3f81ae33, type: 3}
-  m_Name: RareBall 1
+  m_Name: DiamondBall
   m_EditorClassIdentifier: Assembly-CSharp::BallData
-  id: rareball1
-  displayName: Rare1
+  id: diamondball
+  displayName: Diamond Ball
   rarity: 2
   sprite: {fileID: 3801877861922560877, guid: 3aa04d165422aad4f97752ff6b9047d5, type: 3}
-  value: 175
+  value: 2000
