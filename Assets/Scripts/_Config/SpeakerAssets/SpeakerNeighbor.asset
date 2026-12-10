@@ -1,0 +1,18 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: adf6ee8a52760a34db4be8419a2c37dc, type: 3}
+  m_Name: SpeakerNeighbor
+  m_EditorClassIdentifier: Assembly-CSharp::SpeakerAsset
+  displayName: Neighbor
+  portrait: {fileID: -238665264821610188, guid: 8907fc224b6308d4caac3e48d71163ff, type: 3}
+  voice: {fileID: 8300000, guid: 4f677215b36af284b84197f896a13274, type: 3}
+  voicePitch: {x: 0.9, y: 1.3}

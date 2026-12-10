@@ -2,6 +2,7 @@ using System.Collections;
 using System.Collections.Generic;
 using TMPro;
 using UnityEngine;
+using UnityEngine.UI;
 
 public class DialogueUI : MonoBehaviour
 {
@@ -11,11 +12,20 @@ public class DialogueUI : MonoBehaviour
     [SerializeField] private Transform choiceContainer;
     [SerializeField] private ItemChoice choicePrefab;
     [SerializeField] private float charactersPerSecond = 45f;
+    [SerializeField] private float commaPause = 0.12f;
+    [SerializeField] private float sentencePause = 0.3f;
+    [SerializeField] private Graphic choiceVignette;
+    [SerializeField] private float vignetteFade = 0.25f;
+    [SerializeField] private AudioSource voiceSource;
+    [SerializeField] private int lettersPerBlip = 3;
 
     private readonly List<ItemChoice> choices = new List<ItemChoice>();
     private Coroutine typing;
     private Coroutine hideRoutine;
     private TMP_Text bodyText;
+    private SpeakerSlot activeSlot;
+    private AudioClip voice;
+    private Vector2 voicePitch = Vector2.one;
 
     public bool IsTyping { get; private set; }
 
@@ -24,6 +34,7 @@ public class DialogueUI : MonoBehaviour
         leftSlot.Init();
         rightSlot.Init();
         panel.SetActive(false);
+        if (choiceVignette != null) choiceVignette.canvasRenderer.SetAlpha(0f);
     }
 
     public void SetVisible(bool visible)
@@ -49,6 +60,12 @@ public class DialogueUI : MonoBehaviour
         SpeakerSlot active = line.side == DialogueSide.Left ? leftSlot : rightSlot;
         SpeakerSlot other = line.side == DialogueSide.Left ? rightSlot : leftSlot;
 
+        if (line.background != null)
+        {
+            leftSlot.SetBackground(line.background);
+            rightSlot.SetBackground(line.background);
+        }
+
         active.Show(line.speaker);
         active.SetDimmed(false);
         active.SetTextVisible(true);
@@ -57,6 +74,9 @@ public class DialogueUI : MonoBehaviour
         other.SetTextVisible(false);
 
         bodyText = active.BodyText;
+        activeSlot = active;
+        voice = line.speaker != null ? line.speaker.voice : null;
+        if (line.speaker != null) voicePitch = line.speaker.voicePitch;
 
         if (typing != null) StopCoroutine(typing);
         typing = StartCoroutine(Type(line.text));
@@ -66,6 +86,7 @@ public class DialogueUI : MonoBehaviour
     {
         if (typing != null) StopCoroutine(typing);
         typing = null;
+        if (activeSlot != null) activeSlot.FinishTextAnimation();
         if (bodyText != null) bodyText.maxVisibleCharacters = int.MaxValue;
         IsTyping = false;
     }
@@ -79,7 +100,7 @@ public class DialogueUI : MonoBehaviour
             choices.Add(item);
         }
 
-        SetSelected(0);
+        FadeVignette(1f);
     }
 
     public void SetSelected(int index)
@@ -104,6 +125,38 @@ public class DialogueUI : MonoBehaviour
     {
         foreach (var item in choices) Destroy(item.gameObject);
         choices.Clear();
+        FadeVignette(0f);
+    }
+
+    private float PauseAfter(char c, char next, bool last)
+    {
+        if (last || next == c) return 0f;
+        switch (c)
+        {
+            case ',':
+            case ';':
+            case ':':
+            case '-':
+                return char.IsWhiteSpace(next) ? commaPause : 0f;
+            case '.':
+            case '!':
+            case '?':
+                return char.IsDigit(next) ? 0f : sentencePause;
+            default:
+                return 0f;
+        }
+    }
+
+    private void PlayBlip()
+    {
+        if (voiceSource == null || voice == null) return;
+        voiceSource.pitch = Random.Range(voicePitch.x, voicePitch.y);
+        voiceSource.PlayOneShot(voice);
+    }
+
+    private void FadeVignette(float alpha)
+    {
+        if (choiceVignette != null) choiceVignette.CrossFadeAlpha(alpha, vignetteFade, true);
     }
 
     private IEnumerator HideAll()
@@ -131,15 +184,55 @@ public class DialogueUI : MonoBehaviour
 
         bodyText.text = text;
         bodyText.maxVisibleCharacters = 0;
+        bodyText.horizontalAlignment = HorizontalAlignmentOptions.Left;
+        bodyText.verticalAlignment = VerticalAlignmentOptions.Middle;
+        bodyText.useMaxVisibleDescender = false;
         bodyText.ForceMeshUpdate();
+
+        if (bodyText.textInfo.lineCount <= 1)
+        {
+            bodyText.horizontalAlignment = HorizontalAlignmentOptions.Center;
+            bodyText.ForceMeshUpdate();
+        }
 
         int total = bodyText.textInfo.characterCount;
         float shown = 0f;
+        float pause = 0f;
+        int visible = 0;
+        int letters = 0;
 
-        while (shown < total)
+        while (visible < total)
         {
-            shown += charactersPerSecond * Time.unscaledDeltaTime;
-            bodyText.maxVisibleCharacters = Mathf.Min(Mathf.FloorToInt(shown), total);
+            float dt = Time.unscaledDeltaTime;
+
+            if (pause > 0f)
+            {
+                pause -= dt;
+            }
+            else
+            {
+                shown += charactersPerSecond * dt;
+
+                while (visible < Mathf.Min(Mathf.FloorToInt(shown), total))
+                {
+                    TMP_CharacterInfo[] chars = bodyText.textInfo.characterInfo;
+                    char c = chars[visible].character;
+                    visible++;
+
+                    if (char.IsLetterOrDigit(c) && letters++ % Mathf.Max(1, lettersPerBlip) == 0)
+                        PlayBlip();
+
+                    pause = PauseAfter(c, visible < total ? chars[visible].character : ' ', visible == total);
+                    if (pause > 0f)
+                    {
+                        shown = visible;
+                        break;
+                    }
+                }
+
+                bodyText.maxVisibleCharacters = visible;
+            }
+
             yield return null;
         }
 
