@@ -108,7 +108,7 @@ public static class SaveSystem
         }
         catch (Exception e)
         {
-            Debug.LogError("Gagal menyimpan: " + e.Message);
+            Debug.LogError("Failed to save: " + e.Message);
         }
     }
 
@@ -128,7 +128,7 @@ public static class SaveSystem
         }
         catch (Exception e)
         {
-            Debug.LogWarning("Gagal membaca save: " + e.Message);
+            Debug.LogWarning("Failed to read: " + e.Message);
             return null;
         }
     }
