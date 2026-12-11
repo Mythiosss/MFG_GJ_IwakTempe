@@ -3389,10 +3389,10 @@ RectTransform:
   - {fileID: 753685760}
   m_Father: {fileID: 1318199737}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
-  m_AnchorMin: {x: 0.5, y: 1}
-  m_AnchorMax: {x: 0.5, y: 1}
+  m_AnchorMin: {x: 0, y: 0}
+  m_AnchorMax: {x: 1, y: 1}
   m_AnchoredPosition: {x: 566.5, y: -90}
-  m_SizeDelta: {x: 685, y: 144}
+  m_SizeDelta: {x: -1235, y: -936}
   m_Pivot: {x: 0.5, y: 1}
 --- !u!114 &352114038
 MonoBehaviour:
@@ -7747,6 +7747,14 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 982381232}
     m_Modifications:
+    - target: {fileID: 165332836796560359, guid: c34e2273d96e94946aff02959354ff8f, type: 3}
+      propertyPath: m_AnchoredPosition.x
+      value: 287.1887
+      objectReference: {fileID: 0}
+    - target: {fileID: 165332836796560359, guid: c34e2273d96e94946aff02959354ff8f, type: 3}
+      propertyPath: m_AnchoredPosition.y
+      value: -2.061905
+      objectReference: {fileID: 0}
     - target: {fileID: 248142714011420511, guid: c34e2273d96e94946aff02959354ff8f, type: 3}
       propertyPath: m_AnchorMax.y
       value: 0
