@@ -1,16 +1,12 @@
 using System;
 using System.Collections.Generic;
 using UnityEngine;
-using UnityEngine.Tilemaps;
-using UnityEngine.UI;
 
 public class GachaManager : MonoBehaviour
 {
     [SerializeField] List<GachaTier> tiers = new List<GachaTier>();
     [SerializeField] BallSpawner spawner;
     private float autoTimer = 0f;
-
-    const string SelectedKey = "gacha_selected";
 
     public IReadOnlyList<GachaTier> Tiers => tiers;
     public GachaTier Selected { get; private set; }
@@ -19,7 +15,7 @@ public class GachaManager : MonoBehaviour
 
     void Awake()
     {
-        int idx = Mathf.Clamp(PlayerPrefs.GetInt(SelectedKey, 0), 0, tiers.Count - 1);
+        int idx = Mathf.Clamp(SaveSystem.Data.selectedTier, 0, tiers.Count - 1);
         Selected = tiers[idx];
     }
 
@@ -40,7 +36,7 @@ public class GachaManager : MonoBehaviour
         }
     }
 
-    public int GetLuck(GachaTier t) => PlayerPrefs.GetInt("luck_" + t.name, 0);
+    public int GetLuck(GachaTier t) => SaveSystem.Data.GetLuck("luck_" + t.name);
 
     public bool IsTierUnlocked(GachaTier t) => CurrentDay >= t.unlockDay;
 
@@ -59,6 +55,7 @@ public class GachaManager : MonoBehaviour
         if (result == null) return;
         spawner.Spawnbola(result);
     }
+
     bool Rollonce()
     {
         if (Selected == null) return false;
@@ -69,12 +66,13 @@ public class GachaManager : MonoBehaviour
         spawner.Spawnbola(result);
         return true;
     }
+
     public void SelectTier(GachaTier t)
     {
         if (!IsTierUnlocked(t)) return;
         Selected = t;
-        PlayerPrefs.SetInt(SelectedKey, tiers.IndexOf(t));
-        PlayerPrefs.Save();
+        SaveSystem.Data.selectedTier = tiers.IndexOf(t);
+        SaveSystem.Write();
         OnChanged?.Invoke();
     }
 
@@ -83,8 +81,8 @@ public class GachaManager : MonoBehaviour
         int lv = GetLuck(t);
         if (lv >= t.maxLevel) return;
         if (!CurrencyManager.Instance.TrySpend(t.LuckUpgradeCost(lv))) return;
-        PlayerPrefs.SetInt("luck_" + t.name, lv + 1);
-        PlayerPrefs.Save();
+        SaveSystem.Data.SetLuck("luck_" + t.name, lv + 1);
+        SaveSystem.Write();
         OnChanged?.Invoke();
     }
 }
