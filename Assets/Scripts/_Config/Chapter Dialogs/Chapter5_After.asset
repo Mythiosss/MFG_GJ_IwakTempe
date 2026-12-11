@@ -10,23 +10,14 @@ MonoBehaviour:
   m_Enabled: 1
   m_EditorHideFlags: 0
   m_Script: {fileID: 11500000, guid: 34d21a5dc8ac0a04e87754020aca97df, type: 3}
-  m_Name: Chapter1
+  m_Name: Chapter5_After
   m_EditorClassIdentifier: Assembly-CSharp::DialogueAsset
   music: {fileID: 8300000, guid: 665bd2d44a4f20b46bee277d145b3647, type: 3}
   ambience: {fileID: 8300000, guid: cb65ce00ab35d184a968060e69038c2c, type: 3}
   lines:
   - speaker: {fileID: 11400000, guid: 28e78786c33eeea40a2c9c60fc380edc, type: 2}
     side: 1
-    text: ...Evening, sir.
-    sfx: {fileID: 8300000, guid: b7d4e3925087b01408ad25dc2d3bf136, type: 3}
-    sfxVolume: 1
-    background: {fileID: 0}
-    choices: []
-    jumpTo: -1
-    endsDialogue: 0
-  - speaker: {fileID: 11400000, guid: 9f1519e49fbe061409ac4cc6daeb31bb, type: 2}
-    side: 0
-    text: No.
+    text: ...Eleven billion.
     sfx: {fileID: 0}
     sfxVolume: 1
     background: {fileID: 0}
@@ -35,62 +26,43 @@ MonoBehaviour:
     endsDialogue: 0
   - speaker: {fileID: 11400000, guid: 28e78786c33eeea40a2c9c60fc380edc, type: 2}
     side: 1
-    text: I didn't say anything yet.
+    text: ...One good drop.
     sfx: {fileID: 0}
     sfxVolume: 1
     background: {fileID: 0}
     choices: []
     jumpTo: -1
     endsDialogue: 0
-  - speaker: {fileID: 11400000, guid: 9f1519e49fbe061409ac4cc6daeb31bb, type: 2}
+  - speaker: {fileID: 0}
     side: 0
-    text: You're on my porch this late, in a hoodie, holding gas-station flowers,
-      with a ring box in your pocket you've checked eleven times.
+    text: Just about, sir.
     sfx: {fileID: 0}
     sfxVolume: 1
     background: {fileID: 0}
     choices: []
     jumpTo: -1
     endsDialogue: 0
-  - speaker: {fileID: 11400000, guid: 9f1519e49fbe061409ac4cc6daeb31bb, type: 2}
-    side: 0
-    text: I can do the math, son.
-    sfx: {fileID: 0}
-    sfxVolume: 1
-    background: {fileID: 0}
-    choices: []
-    jumpTo: -1
-    endsDialogue: 0
-  - speaker: {fileID: 11400000, guid: b3a7c74f928f7c640ad2deb9c26eda35, type: 2}
-    side: 0
-    text: Dad. Let him talk.
-    sfx: {fileID: 0}
-    sfxVolume: 1
-    background: {fileID: 0}
-    choices: []
-    jumpTo: -1
-    endsDialogue: 0
-  - speaker: {fileID: 11400000, guid: 9f1519e49fbe061409ac4cc6daeb31bb, type: 2}
-    side: 0
-    text: Fine. What do you do?
-    sfx: {fileID: 0}
-    sfxVolume: 1
+  - speaker: {fileID: 11400000, guid: 28e78786c33eeea40a2c9c60fc380edc, type: 2}
+    side: 1
+    text: ...Two o'clock.
+    sfx: {fileID: 8300000, guid: 1e0b674e0d52e1b40a8026d56acd4f0d, type: 3}
+    sfxVolume: 0.17
     background: {fileID: 0}
     choices:
-    - text: ...I play games.
+    - text: ...Yeah. I heard.
+      jumpTo: 9
+      endsDialogue: 0
+    - text: One more ball.
+      jumpTo: 4
+      endsDialogue: 0
+    - text: What happens if I drop it?
       jumpTo: 7
       endsDialogue: 0
-    - text: I'm a freelance content strategist.
-      jumpTo: 10
-      endsDialogue: 0
-    - text: I'm between jobs, sir.
-      jumpTo: 17
-      endsDialogue: 0
     jumpTo: -1
     endsDialogue: 0
-  - speaker: {fileID: 11400000, guid: 9f1519e49fbe061409ac4cc6daeb31bb, type: 2}
+  - speaker: {fileID: 0}
     side: 0
-    text: For money?
+    text: ...
     sfx: {fileID: 0}
     sfxVolume: 1
     background: {fileID: 0}
@@ -99,25 +71,7 @@ MonoBehaviour:
     endsDialogue: 0
   - speaker: {fileID: 11400000, guid: 28e78786c33eeea40a2c9c60fc380edc, type: 2}
     side: 1
-    text: Sometimes I get skins.
-    sfx: {fileID: 0}
-    sfxVolume: 1
-    background: {fileID: 0}
-    choices: []
-    jumpTo: -1
-    endsDialogue: 0
-  - speaker: {fileID: 11400000, guid: 9f1519e49fbe061409ac4cc6daeb31bb, type: 2}
-    side: 0
-    text: ...Skins.
-    sfx: {fileID: 0}
-    sfxVolume: 1
-    background: {fileID: 0}
-    choices: []
-    jumpTo: 20
-    endsDialogue: 0
-  - speaker: {fileID: 11400000, guid: 9f1519e49fbe061409ac4cc6daeb31bb, type: 2}
-    side: 0
-    text: Meaning?
+    text: ...A plate. Next to the napkin.
     sfx: {fileID: 0}
     sfxVolume: 1
     background: {fileID: 0}
@@ -126,43 +80,16 @@ MonoBehaviour:
     endsDialogue: 0
   - speaker: {fileID: 11400000, guid: 28e78786c33eeea40a2c9c60fc380edc, type: 2}
     side: 1
-    text: ...I stream.
+    text: ...No.
     sfx: {fileID: 0}
     sfxVolume: 1
     background: {fileID: 0}
     choices: []
-    jumpTo: -1
+    jumpTo: 9
     endsDialogue: 0
-  - speaker: {fileID: 11400000, guid: 9f1519e49fbe061409ac4cc6daeb31bb, type: 2}
+  - speaker: {fileID: 0}
     side: 0
-    text: How many people watch?
-    sfx: {fileID: 0}
-    sfxVolume: 1
-    background: {fileID: 0}
-    choices: []
-    jumpTo: -1
-    endsDialogue: 0
-  - speaker: {fileID: 11400000, guid: 28e78786c33eeea40a2c9c60fc380edc, type: 2}
-    side: 1
-    text: Four.
-    sfx: {fileID: 0}
-    sfxVolume: 1
-    background: {fileID: 0}
-    choices: []
-    jumpTo: -1
-    endsDialogue: 0
-  - speaker: {fileID: 11400000, guid: 28e78786c33eeea40a2c9c60fc380edc, type: 2}
-    side: 1
-    text: Two are bots.
-    sfx: {fileID: 0}
-    sfxVolume: 1
-    background: {fileID: 0}
-    choices: []
-    jumpTo: -1
-    endsDialogue: 0
-  - speaker: {fileID: 11400000, guid: 9f1519e49fbe061409ac4cc6daeb31bb, type: 2}
-    side: 0
-    text: So you play games.
+    text: You'd probably win, sir.
     sfx: {fileID: 0}
     sfxVolume: 1
     background: {fileID: 0}
@@ -176,11 +103,29 @@ MonoBehaviour:
     sfxVolume: 1
     background: {fileID: 0}
     choices: []
-    jumpTo: 20
+    jumpTo: 9
+    endsDialogue: 0
+  - speaker: {fileID: 0}
+    side: 0
+    text: I'll take that, sir.
+    sfx: {fileID: 0}
+    sfxVolume: 1
+    background: {fileID: 0}
+    choices: []
+    jumpTo: -1
     endsDialogue: 0
   - speaker: {fileID: 11400000, guid: 9f1519e49fbe061409ac4cc6daeb31bb, type: 2}
     side: 0
-    text: How long you been 'between'?
+    text: That's enough, Sergeant.
+    sfx: {fileID: 8300000, guid: ac531dcbc61448c428cc8d0cdab3128b, type: 3}
+    sfxVolume: 0.72
+    background: {fileID: 0}
+    choices: []
+    jumpTo: -1
+    endsDialogue: 0
+  - speaker: {fileID: 0}
+    side: 0
+    text: Colonel.
     sfx: {fileID: 0}
     sfxVolume: 1
     background: {fileID: 0}
@@ -189,7 +134,7 @@ MonoBehaviour:
     endsDialogue: 0
   - speaker: {fileID: 11400000, guid: 28e78786c33eeea40a2c9c60fc380edc, type: 2}
     side: 1
-    text: ...Couple years. Ish.
+    text: ...What.
     sfx: {fileID: 0}
     sfxVolume: 1
     background: {fileID: 0}
@@ -198,34 +143,412 @@ MonoBehaviour:
     endsDialogue: 0
   - speaker: {fileID: 11400000, guid: 9f1519e49fbe061409ac4cc6daeb31bb, type: 2}
     side: 0
-    text: That's not between, son. That's an address.
+    text: Shut it off.
     sfx: {fileID: 0}
     sfxVolume: 1
     background: {fileID: 0}
     choices: []
-    jumpTo: 20
+    jumpTo: -1
+    endsDialogue: 0
+  - speaker: {fileID: 11400000, guid: 28e78786c33eeea40a2c9c60fc380edc, type: 2}
+    side: 1
+    text: ...It's just an alley.
+    sfx: {fileID: 8300000, guid: f15394b34056ad44fa31c3032bdb5100, type: 3}
+    sfxVolume: 0.22
+    background: {fileID: 0}
+    choices: []
+    jumpTo: -1
+    endsDialogue: 0
+  - speaker: {fileID: 11400000, guid: 28e78786c33eeea40a2c9c60fc380edc, type: 2}
+    side: 1
+    text: ...You know him.
+    sfx: {fileID: 0}
+    sfxVolume: 1
+    background: {fileID: 0}
+    choices: []
+    jumpTo: -1
     endsDialogue: 0
   - speaker: {fileID: 11400000, guid: 9f1519e49fbe061409ac4cc6daeb31bb, type: 2}
     side: 0
-    text: Son, I'm sure you love her. That's nice.
+    text: I sent him.
+    sfx: {fileID: 0}
+    sfxVolume: 1
+    background: {fileID: 0}
+    choices: []
+    jumpTo: -1
+    endsDialogue: 0
+  - speaker: {fileID: 11400000, guid: 28e78786c33eeea40a2c9c60fc380edc, type: 2}
+    side: 1
+    text: Why?
+    sfx: {fileID: 0}
+    sfxVolume: 1
+    background: {fileID: 0}
+    choices: []
+    jumpTo: -1
+    endsDialogue: 0
+  - speaker: {fileID: 11400000, guid: 9f1519e49fbe061409ac4cc6daeb31bb, type: 2}
+    side: 0
+    text: I needed to know if you could stop.
+    sfx: {fileID: 0}
+    sfxVolume: 1
+    background: {fileID: 0}
+    choices: []
+    jumpTo: -1
+    endsDialogue: 0
+  - speaker: {fileID: 11400000, guid: 9f1519e49fbe061409ac4cc6daeb31bb, type: 2}
+    side: 0
+    text: Whole block knew you bought a ring, son. I made one call.
+    sfx: {fileID: 0}
+    sfxVolume: 1
+    background: {fileID: 0}
+    choices: []
+    jumpTo: -1
+    endsDialogue: 0
+  - speaker: {fileID: 11400000, guid: 9f1519e49fbe061409ac4cc6daeb31bb, type: 2}
+    side: 0
+    text: Page two.
+    sfx: {fileID: 0}
+    sfxVolume: 1
+    background: {fileID: 0}
+    choices: []
+    jumpTo: -1
+    endsDialogue: 0
+  - speaker: {fileID: 11400000, guid: 9f1519e49fbe061409ac4cc6daeb31bb, type: 2}
+    side: 0
+    text: That page is me.
+    sfx: {fileID: 0}
+    sfxVolume: 1
+    background: {fileID: 0}
+    choices: []
+    jumpTo: -1
+    endsDialogue: 0
+  - speaker: {fileID: 11400000, guid: 28e78786c33eeea40a2c9c60fc380edc, type: 2}
+    side: 1
+    text: ...I saw it. On the porch.
+    sfx: {fileID: 0}
+    sfxVolume: 1
+    background: {fileID: 0}
+    choices: []
+    jumpTo: -1
+    endsDialogue: 0
+  - speaker: {fileID: 11400000, guid: 9f1519e49fbe061409ac4cc6daeb31bb, type: 2}
+    side: 0
+    text: I know. You stopped on it.
+    sfx: {fileID: 0}
+    sfxVolume: 1
+    background: {fileID: 0}
+    choices: []
+    jumpTo: -1
+    endsDialogue: 0
+  - speaker: {fileID: 11400000, guid: 9f1519e49fbe061409ac4cc6daeb31bb, type: 2}
+    side: 0
+    text: Her mother asked me to stop around here.
+    sfx: {fileID: 0}
+    sfxVolume: 1
+    background: {fileID: 0}
+    choices: []
+    jumpTo: -1
+    endsDialogue: 0
+  - speaker: {fileID: 11400000, guid: 9f1519e49fbe061409ac4cc6daeb31bb, type: 2}
+    side: 0
+    text: I finished the page.
+    sfx: {fileID: 0}
+    sfxVolume: 1
+    background: {fileID: 0}
+    choices: []
+    jumpTo: -1
+    endsDialogue: 0
+  - speaker: {fileID: 11400000, guid: 9f1519e49fbe061409ac4cc6daeb31bb, type: 2}
+    side: 0
+    text: ...
+    sfx: {fileID: 0}
+    sfxVolume: 1
+    background: {fileID: 0}
+    choices: []
+    jumpTo: -1
+    endsDialogue: 0
+  - speaker: {fileID: 11400000, guid: 9f1519e49fbe061409ac4cc6daeb31bb, type: 2}
+    side: 0
+    text: I never had an alarm. Wouldn't have listened to one.
+    sfx: {fileID: 0}
+    sfxVolume: 1
+    background: {fileID: 0}
+    choices: []
+    jumpTo: -1
+    endsDialogue: 0
+  - speaker: {fileID: 11400000, guid: 9f1519e49fbe061409ac4cc6daeb31bb, type: 2}
+    side: 0
+    text: You didn't beat my number, son.
+    sfx: {fileID: 0}
+    sfxVolume: 1
+    background: {fileID: 0}
+    choices: []
+    jumpTo: -1
+    endsDialogue: 0
+  - speaker: {fileID: 11400000, guid: 9f1519e49fbe061409ac4cc6daeb31bb, type: 2}
+    side: 0
+    text: ...You didn't need to.
+    sfx: {fileID: 0}
+    sfxVolume: 1
+    background: {fileID: 0}
+    choices: []
+    jumpTo: -1
+    endsDialogue: 0
+  - speaker: {fileID: 0}
+    side: 0
+    text: For the record, Mr. {PLAYER_NAME}, your winnings are yours, sir.
+    sfx: {fileID: 0}
+    sfxVolume: 1
+    background: {fileID: 0}
+    choices: []
+    jumpTo: -1
+    endsDialogue: 0
+  - speaker: {fileID: 0}
+    side: 0
+    text: The Colonel insisted.
+    sfx: {fileID: 0}
+    sfxVolume: 1
+    background: {fileID: 0}
+    choices: []
+    jumpTo: -1
+    endsDialogue: 0
+  - speaker: {fileID: 11400000, guid: 9f1519e49fbe061409ac4cc6daeb31bb, type: 2}
+    side: 0
+    text: Go home. You've got something to tell my daughter.
+    sfx: {fileID: 0}
+    sfxVolume: 1
+    background: {fileID: 0}
+    choices: []
+    jumpTo: -1
+    endsDialogue: 0
+  - speaker: {fileID: 11400000, guid: b3a7c74f928f7c640ad2deb9c26eda35, type: 2}
+    side: 0
+    text: ...
+    sfx: {fileID: 0}
+    sfxVolume: 1
+    background: {fileID: 0}
+    choices: []
+    jumpTo: -1
+    endsDialogue: 0
+  - speaker: {fileID: 11400000, guid: 28e78786c33eeea40a2c9c60fc380edc, type: 2}
+    side: 1
+    text: ...Hey.
+    sfx: {fileID: 0}
+    sfxVolume: 1
+    background: {fileID: 0}
+    choices: []
+    jumpTo: -1
+    endsDialogue: 0
+  - speaker: {fileID: 11400000, guid: 28e78786c33eeea40a2c9c60fc380edc, type: 2}
+    side: 1
+    text: So. Gravity-based investments.
+    sfx: {fileID: 0}
+    sfxVolume: 1
+    background: {fileID: 0}
+    choices: []
+    jumpTo: -1
+    endsDialogue: 0
+  - speaker: {fileID: 11400000, guid: b3a7c74f928f7c640ad2deb9c26eda35, type: 2}
+    side: 0
+    text: ...Go on.
+    sfx: {fileID: 0}
+    sfxVolume: 1
+    background: {fileID: 0}
+    choices: []
+    jumpTo: 41
+    endsDialogue: 0
+  - speaker: {fileID: 11400000, guid: 28e78786c33eeea40a2c9c60fc380edc, type: 2}
+    side: 1
+    text: So. The side project.
+    sfx: {fileID: 0}
+    sfxVolume: 1
+    background: {fileID: 0}
+    choices: []
+    jumpTo: -1
+    endsDialogue: 0
+  - speaker: {fileID: 11400000, guid: b3a7c74f928f7c640ad2deb9c26eda35, type: 2}
+    side: 0
+    text: ...The one with steps.
+    sfx: {fileID: 0}
+    sfxVolume: 1
+    background: {fileID: 0}
+    choices: []
+    jumpTo: 41
+    endsDialogue: 0
+  - speaker: {fileID: 11400000, guid: 28e78786c33eeea40a2c9c60fc380edc, type: 2}
+    side: 1
+    text: So. About the NDA.
+    sfx: {fileID: 0}
+    sfxVolume: 1
+    background: {fileID: 0}
+    choices: []
+    jumpTo: -1
+    endsDialogue: 0
+  - speaker: {fileID: 11400000, guid: b3a7c74f928f7c640ad2deb9c26eda35, type: 2}
+    side: 0
+    text: ...Is it still classified?
+    sfx: {fileID: 0}
+    sfxVolume: 1
+    background: {fileID: 0}
+    choices: []
+    jumpTo: 41
+    endsDialogue: 0
+  - speaker: {fileID: 11400000, guid: 28e78786c33eeea40a2c9c60fc380edc, type: 2}
+    side: 1
+    text: ...There's a machine. In the alley.
+    sfx: {fileID: 0}
+    sfxVolume: 1
+    background: {fileID: 0}
+    choices: []
+    jumpTo: -1
+    endsDialogue: 0
+  - speaker: {fileID: 11400000, guid: 28e78786c33eeea40a2c9c60fc380edc, type: 2}
+    side: 1
+    text: I'll tell you all of it.
+    sfx: {fileID: 0}
+    sfxVolume: 1
+    background: {fileID: 0}
+    choices: []
+    jumpTo: -1
+    endsDialogue: 0
+  - speaker: {fileID: 11400000, guid: b3a7c74f928f7c640ad2deb9c26eda35, type: 2}
+    side: 0
+    text: ...You spent all that?
+    sfx: {fileID: 0}
+    sfxVolume: 1
+    background: {fileID: 0}
+    choices: []
+    jumpTo: -1
+    endsDialogue: 0
+  - speaker: {fileID: 11400000, guid: 28e78786c33eeea40a2c9c60fc380edc, type: 2}
+    side: 1
+    text: ...And won it back. And then some.
+    sfx: {fileID: 0}
+    sfxVolume: 1
+    background: {fileID: 0}
+    choices: []
+    jumpTo: -1
+    endsDialogue: 0
+  - speaker: {fileID: 11400000, guid: b3a7c74f928f7c640ad2deb9c26eda35, type: 2}
+    side: 0
+    text: ...Hm.
+    sfx: {fileID: 0}
+    sfxVolume: 1
+    background: {fileID: 0}
+    choices: []
+    jumpTo: -1
+    endsDialogue: 0
+  - speaker: {fileID: 11400000, guid: 28e78786c33eeea40a2c9c60fc380edc, type: 2}
+    side: 1
+    text: Is 'hm' good?
+    sfx: {fileID: 0}
+    sfxVolume: 1
+    background: {fileID: 0}
+    choices: []
+    jumpTo: -1
+    endsDialogue: 0
+  - speaker: {fileID: 11400000, guid: b3a7c74f928f7c640ad2deb9c26eda35, type: 2}
+    side: 0
+    text: You told me.
+    sfx: {fileID: 0}
+    sfxVolume: 1
+    background: {fileID: 0}
+    choices: []
+    jumpTo: -1
+    endsDialogue: 0
+  - speaker: {fileID: 11400000, guid: b3a7c74f928f7c640ad2deb9c26eda35, type: 2}
+    side: 0
+    text: Took you long enough.
+    sfx: {fileID: 0}
+    sfxVolume: 1
+    background: {fileID: 0}
+    choices: []
+    jumpTo: -1
+    endsDialogue: 0
+  - speaker: {fileID: 11400000, guid: b3a7c74f928f7c640ad2deb9c26eda35, type: 2}
+    side: 0
+    text: And Dad sent him.
+    sfx: {fileID: 0}
+    sfxVolume: 1
+    background: {fileID: 0}
+    choices: []
+    jumpTo: -1
+    endsDialogue: 0
+  - speaker: {fileID: 11400000, guid: 28e78786c33eeea40a2c9c60fc380edc, type: 2}
+    side: 1
+    text: ...Yeah.
+    sfx: {fileID: 0}
+    sfxVolume: 1
+    background: {fileID: 0}
+    choices: []
+    jumpTo: -1
+    endsDialogue: 0
+  - speaker: {fileID: 11400000, guid: b3a7c74f928f7c640ad2deb9c26eda35, type: 2}
+    side: 0
+    text: DAD.
+    sfx: {fileID: 0}
+    sfxVolume: 1
+    background: {fileID: 0}
+    choices: []
+    jumpTo: -1
+    endsDialogue: 0
+  - speaker: {fileID: 11400000, guid: 9f1519e49fbe061409ac4cc6daeb31bb, type: 2}
+    side: 0
+    text: ...I'm coming.
+    sfx: {fileID: 0}
+    sfxVolume: 1
+    background: {fileID: 0}
+    choices: []
+    jumpTo: -1
+    endsDialogue: 0
+  - speaker: {fileID: 11400000, guid: b3a7c74f928f7c640ad2deb9c26eda35, type: 2}
+    side: 0
+    text: ...Dad. That's Mom's blanket.
+    sfx: {fileID: 8300000, guid: e58a51f5180207648be63069f9aa1841, type: 3}
+    sfxVolume: 0.54
+    background: {fileID: 0}
+    choices: []
+    jumpTo: -1
+    endsDialogue: 0
+  - speaker: {fileID: 11400000, guid: 9f1519e49fbe061409ac4cc6daeb31bb, type: 2}
+    side: 0
+    text: I know whose blanket it is.
+    sfx: {fileID: 0}
+    sfxVolume: 1
+    background: {fileID: 0}
+    choices: []
+    jumpTo: -1
+    endsDialogue: 0
+  - speaker: {fileID: 11400000, guid: 9f1519e49fbe061409ac4cc6daeb31bb, type: 2}
+    side: 0
+    text: Sit.
+    sfx: {fileID: 0}
+    sfxVolume: 1
+    background: {fileID: 0}
+    choices: []
+    jumpTo: -1
+    endsDialogue: 0
+  - speaker: {fileID: 11400000, guid: 9f1519e49fbe061409ac4cc6daeb31bb, type: 2}
+    side: 0
+    text: Dinner. Sunday.
     sfx: {fileID: 8300000, guid: 91aae79fccf9d5a4291ea661bca03299, type: 3}
     sfxVolume: 0.85
     background: {fileID: 0}
     choices: []
     jumpTo: -1
     endsDialogue: 0
-  - speaker: {fileID: 11400000, guid: 9f1519e49fbe061409ac4cc6daeb31bb, type: 2}
-    side: 0
-    text: But love don't pay the electric bill.
+  - speaker: {fileID: 11400000, guid: 28e78786c33eeea40a2c9c60fc380edc, type: 2}
+    side: 1
+    text: ...Do I need a number?
     sfx: {fileID: 0}
     sfxVolume: 1
     background: {fileID: 0}
     choices: []
     jumpTo: -1
     endsDialogue: 0
-  - speaker: {fileID: 11400000, guid: 28e78786c33eeea40a2c9c60fc380edc, type: 2}
-    side: 1
-    text: ...Says the guy the whole block calls Thunder Beast.
+  - speaker: {fileID: 11400000, guid: 9f1519e49fbe061409ac4cc6daeb31bb, type: 2}
+    side: 0
+    text: You need a shirt.
     sfx: {fileID: 0}
     sfxVolume: 1
     background: {fileID: 0}
@@ -234,34 +557,16 @@ MonoBehaviour:
     endsDialogue: 0
   - speaker: {fileID: 11400000, guid: b3a7c74f928f7c640ad2deb9c26eda35, type: 2}
     side: 0
-    text: Don't.
-    sfx: {fileID: 0}
+    text: ...He left the door open.
+    sfx: {fileID: 8300000, guid: b7d4e3925087b01408ad25dc2d3bf136, type: 3}
     sfxVolume: 1
     background: {fileID: 0}
     choices: []
     jumpTo: -1
     endsDialogue: 0
-  - speaker: {fileID: 11400000, guid: 9f1519e49fbe061409ac4cc6daeb31bb, type: 2}
+  - speaker: {fileID: 11400000, guid: b3a7c74f928f7c640ad2deb9c26eda35, type: 2}
     side: 0
-    text: What was that?
-    sfx: {fileID: 8300000, guid: 1e8fb2cf9eb472d4c8ffa74fc50e7a49, type: 3}
-    sfxVolume: 0.34
-    background: {fileID: 0}
-    choices: []
-    jumpTo: -1
-    endsDialogue: 0
-  - speaker: {fileID: 11400000, guid: 28e78786c33eeea40a2c9c60fc380edc, type: 2}
-    side: 1
-    text: Nothing, sir.
-    sfx: {fileID: 0}
-    sfxVolume: 1
-    background: {fileID: 0}
-    choices: []
-    jumpTo: -1
-    endsDialogue: 0
-  - speaker: {fileID: 11400000, guid: 9f1519e49fbe061409ac4cc6daeb31bb, type: 2}
-    side: 0
-    text: Who pays your rent?
+    text: He gave you her chair.
     sfx: {fileID: 0}
     sfxVolume: 1
     background: {fileID: 0}
@@ -270,196 +575,7 @@ MonoBehaviour:
     endsDialogue: 0
   - speaker: {fileID: 11400000, guid: 28e78786c33eeea40a2c9c60fc380edc, type: 2}
     side: 1
-    text: ...Me.
-    sfx: {fileID: 0}
-    sfxVolume: 1
-    background: {fileID: 0}
-    choices: []
-    jumpTo: -1
-    endsDialogue: 0
-  - speaker: {fileID: 11400000, guid: 28e78786c33eeea40a2c9c60fc380edc, type: 2}
-    side: 1
-    text: Mostly.
-    sfx: {fileID: 0}
-    sfxVolume: 1
-    background: {fileID: 0}
-    choices: []
-    jumpTo: -1
-    endsDialogue: 0
-  - speaker: {fileID: 11400000, guid: 28e78786c33eeea40a2c9c60fc380edc, type: 2}
-    side: 1
-    text: Most months.
-    sfx: {fileID: 0}
-    sfxVolume: 1
-    background: {fileID: 0}
-    choices: []
-    jumpTo: -1
-    endsDialogue: 0
-  - speaker: {fileID: 11400000, guid: 9f1519e49fbe061409ac4cc6daeb31bb, type: 2}
-    side: 0
-    text: Above the laundromat.
-    sfx: {fileID: 0}
-    sfxVolume: 1
-    background: {fileID: 0}
-    choices: []
-    jumpTo: -1
-    endsDialogue: 0
-  - speaker: {fileID: 11400000, guid: 28e78786c33eeea40a2c9c60fc380edc, type: 2}
-    side: 1
-    text: ...You know where I live?
-    sfx: {fileID: 0}
-    sfxVolume: 1
-    background: {fileID: 0}
-    choices: []
-    jumpTo: -1
-    endsDialogue: 0
-  - speaker: {fileID: 11400000, guid: 9f1519e49fbe061409ac4cc6daeb31bb, type: 2}
-    side: 0
-    text: Light's on till sunrise.
-    sfx: {fileID: 0}
-    sfxVolume: 1
-    background: {fileID: 0}
-    choices: []
-    jumpTo: -1
-    endsDialogue: 0
-  - speaker: {fileID: 11400000, guid: 9f1519e49fbe061409ac4cc6daeb31bb, type: 2}
-    side: 0
-    text: You can't take care of yourself. How are you gonna take care of my daughter?
-    sfx: {fileID: 0}
-    sfxVolume: 1
-    background: {fileID: 0}
-    choices: []
-    jumpTo: -1
-    endsDialogue: 0
-  - speaker: {fileID: 11400000, guid: 28e78786c33eeea40a2c9c60fc380edc, type: 2}
-    side: 1
-    text: I-
-    sfx: {fileID: 0}
-    sfxVolume: 1
-    background: {fileID: 0}
-    choices: []
-    jumpTo: -1
-    endsDialogue: 0
-  - speaker: {fileID: 11400000, guid: 28e78786c33eeea40a2c9c60fc380edc, type: 2}
-    side: 1
-    text: ...I know.
-    sfx: {fileID: 0}
-    sfxVolume: 1
-    background: {fileID: 0}
-    choices: []
-    jumpTo: -1
-    endsDialogue: 0
-  - speaker: {fileID: 11400000, guid: 28e78786c33eeea40a2c9c60fc380edc, type: 2}
-    side: 1
-    text: I know I'm not there yet.
-    sfx: {fileID: 0}
-    sfxVolume: 1
-    background: {fileID: 0}
-    choices: []
-    jumpTo: -1
-    endsDialogue: 0
-  - speaker: {fileID: 11400000, guid: 28e78786c33eeea40a2c9c60fc380edc, type: 2}
-    side: 1
-    text: But I can learn.
-    sfx: {fileID: 0}
-    sfxVolume: 1
-    background: {fileID: 0}
-    choices: []
-    jumpTo: -1
-    endsDialogue: 0
-  - speaker: {fileID: 11400000, guid: 9f1519e49fbe061409ac4cc6daeb31bb, type: 2}
-    side: 0
-    text: ...Everybody can learn. Most people don't finish.
-    sfx: {fileID: 0}
-    sfxVolume: 1
-    background: {fileID: 0}
-    choices: []
-    jumpTo: -1
-    endsDialogue: 0
-  - speaker: {fileID: 11400000, guid: 9f1519e49fbe061409ac4cc6daeb31bb, type: 2}
-    side: 0
-    text: That's my savings. Thirty years of finishing.
-    sfx: {fileID: 8300000, guid: 786e86f32f24ece40bbf6f57e2eeb16d, type: 3}
-    sfxVolume: 0.87
-    background: {fileID: 0}
-    choices: []
-    jumpTo: -1
-    endsDialogue: 0
-  - speaker: {fileID: 11400000, guid: 9f1519e49fbe061409ac4cc6daeb31bb, type: 2}
-    side: 0
-    text: Beat that number, and we'll talk.
-    sfx: {fileID: 0}
-    sfxVolume: 1
-    background: {fileID: 0}
-    choices: []
-    jumpTo: -1
-    endsDialogue: 0
-  - speaker: {fileID: 11400000, guid: 28e78786c33eeea40a2c9c60fc380edc, type: 2}
-    side: 1
-    text: ...Deposits. Deposits. Deposits.
-    sfx: {fileID: 0}
-    sfxVolume: 1
-    background: {fileID: 0}
-    choices: []
-    jumpTo: -1
-    endsDialogue: 0
-  - speaker: {fileID: 11400000, guid: 28e78786c33eeea40a2c9c60fc380edc, type: 2}
-    side: 1
-    text: ...
-    sfx: {fileID: 0}
-    sfxVolume: 1
-    background: {fileID: 0}
-    choices: []
-    jumpTo: -1
-    endsDialogue: 0
-  - speaker: {fileID: 11400000, guid: 28e78786c33eeea40a2c9c60fc380edc, type: 2}
-    side: 1
-    text: ...Then a whole page of withdrawals.
-    sfx: {fileID: 0}
-    sfxVolume: 1
-    background: {fileID: 0}
-    choices: []
-    jumpTo: -1
-    endsDialogue: 0
-  - speaker: {fileID: 11400000, guid: 28e78786c33eeea40a2c9c60fc380edc, type: 2}
-    side: 1
-    text: Somebody pressed really hard on this page.
-    sfx: {fileID: 0}
-    sfxVolume: 1
-    background: {fileID: 0}
-    choices: []
-    jumpTo: -1
-    endsDialogue: 0
-  - speaker: {fileID: 11400000, guid: 9f1519e49fbe061409ac4cc6daeb31bb, type: 2}
-    side: 0
-    text: Keep turning.
-    sfx: {fileID: 0}
-    sfxVolume: 1
-    background: {fileID: 0}
-    choices: []
-    jumpTo: -1
-    endsDialogue: 0
-  - speaker: {fileID: 11400000, guid: 28e78786c33eeea40a2c9c60fc380edc, type: 2}
-    side: 1
-    text: Eleven billion, one hundred eleven million, one hundred eleven thousand...
-    sfx: {fileID: 0}
-    sfxVolume: 1
-    background: {fileID: 0}
-    choices: []
-    jumpTo: -1
-    endsDialogue: 0
-  - speaker: {fileID: 11400000, guid: 28e78786c33eeea40a2c9c60fc380edc, type: 2}
-    side: 1
-    text: ...Is this in cents?
-    sfx: {fileID: 0}
-    sfxVolume: 1
-    background: {fileID: 0}
-    choices: []
-    jumpTo: -1
-    endsDialogue: 0
-  - speaker: {fileID: 11400000, guid: 9f1519e49fbe061409ac4cc6daeb31bb, type: 2}
-    side: 0
-    text: No.
+    text: ...Is that good?
     sfx: {fileID: 0}
     sfxVolume: 1
     background: {fileID: 0}
@@ -468,262 +584,18 @@ MonoBehaviour:
     endsDialogue: 0
   - speaker: {fileID: 11400000, guid: b3a7c74f928f7c640ad2deb9c26eda35, type: 2}
     side: 0
-    text: ...Sorry. Allergies.
+    text: That's a 'yes' on the porch.
     sfx: {fileID: 0}
     sfxVolume: 1
-    background: {fileID: 0}
-    choices: []
-    jumpTo: -1
-    endsDialogue: 0
-  - speaker: {fileID: 11400000, guid: 9f1519e49fbe061409ac4cc6daeb31bb, type: 2}
-    side: 0
-    text: Did you just take a picture of my bankbook?
-    sfx: {fileID: 8300000, guid: 1a1c093a5e274d74d973844da7419a1e, type: 3}
-    sfxVolume: 0.68
-    background: {fileID: 0}
-    choices: []
-    jumpTo: -1
-    endsDialogue: 0
-  - speaker: {fileID: 11400000, guid: 28e78786c33eeea40a2c9c60fc380edc, type: 2}
-    side: 1
-    text: ...For motivation.
-    sfx: {fileID: 0}
-    sfxVolume: 1
-    background: {fileID: 0}
-    choices: []
-    jumpTo: -1
-    endsDialogue: 0
-  - speaker: {fileID: 11400000, guid: 9f1519e49fbe061409ac4cc6daeb31bb, type: 2}
-    side: 0
-    text: The book, son.
-    sfx: {fileID: 0}
-    sfxVolume: 1
-    background: {fileID: 0}
-    choices: []
-    jumpTo: -1
-    endsDialogue: 0
-  - speaker: {fileID: 11400000, guid: b3a7c74f928f7c640ad2deb9c26eda35, type: 2}
-    side: 0
-    text: Dinner.
-    sfx: {fileID: 0}
-    sfxVolume: 1
-    background: {fileID: 0}
-    choices: []
-    jumpTo: -1
-    endsDialogue: 0
-  - speaker: {fileID: 11400000, guid: 9f1519e49fbe061409ac4cc6daeb31bb, type: 2}
-    side: 0
-    text: What?
-    sfx: {fileID: 0}
-    sfxVolume: 1
-    background: {fileID: 0}
-    choices: []
-    jumpTo: -1
-    endsDialogue: 0
-  - speaker: {fileID: 11400000, guid: b3a7c74f928f7c640ad2deb9c26eda35, type: 2}
-    side: 0
-    text: If he's doing your number, he eats with us. Tomorrow evening.
-    sfx: {fileID: 0}
-    sfxVolume: 1
-    background: {fileID: 0}
-    choices: []
-    jumpTo: -1
-    endsDialogue: 0
-  - speaker: {fileID: 11400000, guid: 9f1519e49fbe061409ac4cc6daeb31bb, type: 2}
-    side: 0
-    text: ...
-    sfx: {fileID: 0}
-    sfxVolume: 1
-    background: {fileID: 0}
-    choices: []
-    jumpTo: -1
-    endsDialogue: 0
-  - speaker: {fileID: 11400000, guid: b3a7c74f928f7c640ad2deb9c26eda35, type: 2}
-    side: 0
-    text: ...
-    sfx: {fileID: 0}
-    sfxVolume: 1
-    background: {fileID: 0}
-    choices: []
-    jumpTo: -1
-    endsDialogue: 0
-  - speaker: {fileID: 11400000, guid: 9f1519e49fbe061409ac4cc6daeb31bb, type: 2}
-    side: 0
-    text: ...Tomorrow evening. You sit at my table and show me your numbers. Then
-      you keep showing up till you beat it. Or you quit.
-    sfx: {fileID: 0}
-    sfxVolume: 1
-    background: {fileID: 0}
-    choices: []
-    jumpTo: -1
-    endsDialogue: 0
-  - speaker: {fileID: 11400000, guid: 28e78786c33eeea40a2c9c60fc380edc, type: 2}
-    side: 1
-    text: And if I beat it?
-    sfx: {fileID: 0}
-    sfxVolume: 1
-    background: {fileID: 0}
-    choices: []
-    jumpTo: -1
-    endsDialogue: 0
-  - speaker: {fileID: 11400000, guid: 9f1519e49fbe061409ac4cc6daeb31bb, type: 2}
-    side: 0
-    text: Then we talk.
-    sfx: {fileID: 0}
-    sfxVolume: 1
-    background: {fileID: 0}
-    choices: []
-    jumpTo: -1
-    endsDialogue: 0
-  - speaker: {fileID: 11400000, guid: b3a7c74f928f7c640ad2deb9c26eda35, type: 2}
-    side: 0
-    text: Just so we're clear, you two can talk all you want.
-    sfx: {fileID: 0}
-    sfxVolume: 1
-    background: {fileID: 0}
-    choices: []
-    jumpTo: -1
-    endsDialogue: 0
-  - speaker: {fileID: 11400000, guid: b3a7c74f928f7c640ad2deb9c26eda35, type: 2}
-    side: 0
-    text: I'm the one who says yes.
-    sfx: {fileID: 0}
-    sfxVolume: 1
-    background: {fileID: 0}
-    choices: []
-    jumpTo: -1
-    endsDialogue: 0
-  - speaker: {fileID: 11400000, guid: 28e78786c33eeea40a2c9c60fc380edc, type: 2}
-    side: 1
-    text: ...Is that a yes?
-    sfx: {fileID: 0}
-    sfxVolume: 1
-    background: {fileID: 0}
-    choices: []
-    jumpTo: -1
-    endsDialogue: 0
-  - speaker: {fileID: 11400000, guid: b3a7c74f928f7c640ad2deb9c26eda35, type: 2}
-    side: 0
-    text: That's a 'not on the porch.'
-    sfx: {fileID: 0}
-    sfxVolume: 1
-    background: {fileID: 0}
-    choices: []
-    jumpTo: -1
-    endsDialogue: 0
-  - speaker: {fileID: 11400000, guid: 9f1519e49fbe061409ac4cc6daeb31bb, type: 2}
-    side: 0
-    text: Noted.
-    sfx: {fileID: 0}
-    sfxVolume: 1
-    background: {fileID: 0}
-    choices: []
-    jumpTo: -1
-    endsDialogue: 0
-  - speaker: {fileID: 11400000, guid: b3a7c74f928f7c640ad2deb9c26eda35, type: 2}
-    side: 0
-    text: He gave you a number.
-    sfx: {fileID: 8300000, guid: fa8329b3f3678bf41ade0b64ff27bfb2, type: 3}
-    sfxVolume: 0.45
-    background: {fileID: 0}
-    choices: []
-    jumpTo: -1
-    endsDialogue: 0
-  - speaker: {fileID: 11400000, guid: 28e78786c33eeea40a2c9c60fc380edc, type: 2}
-    side: 1
-    text: Is that good?
-    sfx: {fileID: 0}
-    sfxVolume: 1
-    background: {fileID: 0}
-    choices: []
-    jumpTo: -1
-    endsDialogue: 0
-  - speaker: {fileID: 11400000, guid: b3a7c74f928f7c640ad2deb9c26eda35, type: 2}
-    side: 0
-    text: He gives people numbers when he wants them to go away.
-    sfx: {fileID: 0}
-    sfxVolume: 1
-    background: {fileID: 0}
-    choices: []
-    jumpTo: -1
-    endsDialogue: 0
-  - speaker: {fileID: 11400000, guid: b3a7c74f928f7c640ad2deb9c26eda35, type: 2}
-    side: 0
-    text: Nobody's ever actually tried to hit one.
-    sfx: {fileID: 0}
-    sfxVolume: 1
-    background: {fileID: 0}
-    choices: []
-    jumpTo: -1
-    endsDialogue: 0
-  - speaker: {fileID: 11400000, guid: 28e78786c33eeea40a2c9c60fc380edc, type: 2}
-    side: 1
-    text: ...Okay. I have a plan.
-    sfx: {fileID: 0}
-    sfxVolume: 1
-    background: {fileID: 0}
-    choices: []
-    jumpTo: -1
-    endsDialogue: 0
-  - speaker: {fileID: 11400000, guid: b3a7c74f928f7c640ad2deb9c26eda35, type: 2}
-    side: 0
-    text: You always have a plan.
-    sfx: {fileID: 0}
-    sfxVolume: 1
-    background: {fileID: 0}
-    choices: []
-    jumpTo: -1
-    endsDialogue: 0
-  - speaker: {fileID: 11400000, guid: 28e78786c33eeea40a2c9c60fc380edc, type: 2}
-    side: 1
-    text: This one has steps.
-    sfx: {fileID: 0}
-    sfxVolume: 1
-    background: {fileID: 0}
-    choices: []
-    jumpTo: -1
-    endsDialogue: 0
-  - speaker: {fileID: 11400000, guid: b3a7c74f928f7c640ad2deb9c26eda35, type: 2}
-    side: 0
-    text: They all have steps.
-    sfx: {fileID: 0}
-    sfxVolume: 1
-    background: {fileID: 0}
-    choices: []
-    jumpTo: -1
-    endsDialogue: 0
-  - speaker: {fileID: 11400000, guid: b3a7c74f928f7c640ad2deb9c26eda35, type: 2}
-    side: 0
-    text: Do one.
-    sfx: {fileID: 0}
-    sfxVolume: 1
-    background: {fileID: 0}
-    choices: []
-    jumpTo: -1
-    endsDialogue: 0
-  - speaker: {fileID: 11400000, guid: b3a7c74f928f7c640ad2deb9c26eda35, type: 2}
-    side: 0
-    text: ...There's a price tag on these.
-    sfx: {fileID: 0}
-    sfxVolume: 1
-    background: {fileID: 0}
-    choices: []
-    jumpTo: -1
-    endsDialogue: 0
-  - speaker: {fileID: 11400000, guid: b3a7c74f928f7c640ad2deb9c26eda35, type: 2}
-    side: 0
-    text: I'm keeping them.
-    sfx: {fileID: 8300000, guid: 329c733f7eb60364ca4cf94078436e85, type: 3}
-    sfxVolume: 0.68
     background: {fileID: 0}
     choices: []
     jumpTo: -1
     endsDialogue: 0
   - speaker: {fileID: 11400000, guid: 996aacb2adb2ad744a552ff42aebbf49, type: 2}
     side: 0
-    text: SHE KEPT THE FLOWERS.
-    sfx: {fileID: 8300000, guid: fa8329b3f3678bf41ade0b64ff27bfb2, type: 3}
-    sfxVolume: 0.45
+    text: HE GOT THE CHAIR.
+    sfx: {fileID: 8300000, guid: 33434f86cd1f8b947ade1ec54d41b482, type: 3}
+    sfxVolume: 0.15
     background: {fileID: 0}
     choices: []
     jumpTo: -1

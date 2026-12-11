@@ -48,7 +48,7 @@ Material:
     - _DisplaceAmount: 0.1
     - _DisplaceSize: 2
     - _NoiseScale: 23
-    - _Speed: 0.005
+    - _Speed: 0.05
     - _Stencil: 0
     - _StencilComp: 8
     - _StencilOp: 0

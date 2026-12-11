@@ -11,7 +11,6 @@ public class Daymanager : MonoBehaviour
 
     public int today { get; private set; }
     public float time { get; private set; }
-
     public static bool Paus
     {
         get { return DialogueManager.Instance != null && DialogueManager.Instance.IsRunning; }
@@ -25,7 +24,10 @@ void Awake()
     {
         Physics2D.simulationMode = SimulationMode2D.FixedUpdate;
     }
-
+    void Awake()
+    {
+        today = SaveSystem.Data.day;
+    }
 
     public int Target
     {
@@ -78,7 +80,9 @@ void Awake()
     void Nextday()
     {
         today++;
-        SaveSystem.Data.day = today; 
+        Playcapter();
+        PlayerPrefs.SetInt("current_day", today);
+        SaveSystem.Data.day = today;
         time = 0f;
 
         CurrencyManager.Instance.Resetcoins();
@@ -86,7 +90,6 @@ void Awake()
         gachaManager.Setday(today);
         Playcapter(); 
     }
-
     void Playcapter()
     {
         int i = today - 1;
