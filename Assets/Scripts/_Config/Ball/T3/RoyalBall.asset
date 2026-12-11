@@ -1,0 +1,19 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: eaae5a40894a7844d9dfa07d3f81ae33, type: 3}
+  m_Name: RoyalBall
+  m_EditorClassIdentifier: Assembly-CSharp::BallData
+  id: royalball
+  displayName: Royal
+  rarity: 3
+  sprite: {fileID: 2705337262648682568, guid: 41d4187786a378543ac8f164247cd54f, type: 3}
+  value: 110000

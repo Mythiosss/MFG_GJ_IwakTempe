@@ -26,13 +26,13 @@ public class UpgradeUI : MonoBehaviour
         if (type == Upgradetipe.AutoDrop)
         {
             Tlevel.text = maxed ? "Max" : "One time";
-            TCost.text = maxed ? "BOUGHT" : GachaFormat.Money(up.Getcost(type));
+            TCost.text = maxed ? "BOUGHT" : CurrencyUI.Money(up.Getcost(type));
         }
 
         else
         {
             Tlevel.text = "Lv " + up.Getlevel(type) + "/" + up.Getmaxlvl(type);
-            TCost.text = maxed ? "MAX" : GachaFormat.Money(up.Getcost(type));
+            TCost.text = maxed ? "MAX" : CurrencyUI.Money(up.Getcost(type));
         }
 
         BBuy.interactable = up.Buyable(type);

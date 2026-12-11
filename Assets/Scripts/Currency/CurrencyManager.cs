@@ -5,12 +5,12 @@ public class CurrencyManager : MonoBehaviour
 {
     public static CurrencyManager Instance { get; private set; }
 
-    [SerializeField] int startingCoins = 500;
+    [SerializeField] float startingCoins = 500f;
 
     const string SaveKey = "coins";
 
-    public int Coins { get; private set; }
-    public event Action<int> OnChanged;
+    public float Coins { get; private set; }
+    public event Action<float> OnChanged;
 
     void Awake()
     {
@@ -20,7 +20,7 @@ public class CurrencyManager : MonoBehaviour
             return;
         }
         Instance = this;
-        Coins = PlayerPrefs.GetInt(SaveKey, startingCoins);
+        Coins = PlayerPrefs.GetFloat(SaveKey, startingCoins);
     }
 
     void Start()
@@ -28,16 +28,16 @@ public class CurrencyManager : MonoBehaviour
         OnChanged?.Invoke(Coins);
     }
 
-    public void Add(int amount)
+    public void Add(float amount)
     {
-        if (amount <= 0) return;
+        if (amount <= 0f) return;
         Coins += amount;
         Commit();
     }
 
-    public bool TrySpend(int amount)
+    public bool TrySpend(float amount)
     {
-        if (amount < 0 || Coins < amount) return false;
+        if (amount < 0f || Coins < amount) return false;
         Coins -= amount;
         Commit();
         return true;
@@ -45,10 +45,11 @@ public class CurrencyManager : MonoBehaviour
 
     void Commit()
     {
-        PlayerPrefs.SetInt(SaveKey, Coins);
+        PlayerPrefs.SetFloat(SaveKey, Coins);
         PlayerPrefs.Save();
         OnChanged?.Invoke(Coins);
     }
+
     public void Resetcoins()
     {
         Coins = startingCoins;
