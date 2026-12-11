@@ -24,10 +24,6 @@ void Awake()
     {
         Physics2D.simulationMode = SimulationMode2D.FixedUpdate;
     }
-    void Awake()
-    {
-        today = SaveSystem.Data.day;
-    }
 
     public int Target
     {
