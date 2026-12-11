@@ -21,7 +21,7 @@ public class Daymanager : MonoBehaviour
     }
     void Awake()
     {
-        today = PlayerPrefs.GetInt("current_day", 1);
+        today = SaveSystem.Data.day;
     }
 
     public int Target
@@ -36,6 +36,7 @@ public class Daymanager : MonoBehaviour
             return Daytarget[i];
         }
     }
+
     public string Tiername
     {
         get
@@ -49,14 +50,12 @@ public class Daymanager : MonoBehaviour
         }
     }
 
-    // Start is called once before the first execution of Update after the MonoBehaviour is created
     void Start()
     {
         gachaManager.Setday(today);
         Playcapter();
     }
 
-    // Update is called once per frame
     void Update()
     {
 
@@ -84,9 +83,11 @@ public class Daymanager : MonoBehaviour
         today++;
         Playcapter();
         PlayerPrefs.SetInt("current_day", today);
+        SaveSystem.Data.day = today;
         time = 0f;
 
         CurrencyManager.Instance.Resetcoins();
+        SaveSystem.Write();
         gachaManager.Setday(today);
     }
     void Playcapter()
