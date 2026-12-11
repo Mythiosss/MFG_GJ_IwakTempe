@@ -13,7 +13,7 @@ MonoBehaviour:
   m_Name: SpeakerAlice
   m_EditorClassIdentifier: Assembly-CSharp::SpeakerAsset
   displayName: Alice
-  portrait: {fileID: -238665264821610188, guid: 8907fc224b6308d4caac3e48d71163ff, type: 3}
+  portrait: {fileID: 8835450254190747688, guid: 0c601a3b92a359d45a3877a079c4ea6e, type: 3}
   voice: {fileID: 8300000, guid: 9b7df07d74ce46a498e7eb53a0daa8a7, type: 3}
   voicePitch: {x: 0.97, y: 1.1}
   accentColor: {r: 1, g: 0.56078434, b: 0.6392157, a: 1}

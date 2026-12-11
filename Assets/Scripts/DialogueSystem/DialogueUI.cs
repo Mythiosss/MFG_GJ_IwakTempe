@@ -66,14 +66,17 @@ public class DialogueUI : MonoBehaviour
             rightSlot.SetBackground(line.background);
         }
 
-        active.Show(line.speaker);
+        Sprite face = line.portrait;
+        if (face == null && line.speaker != null) face = line.speaker.portrait;
+
+        active.Show(line.speaker, face);
         active.SetDimmed(false);
         active.SetTextVisible(true);
 
         other.SetDimmed(true);
         other.SetTextVisible(false);
         other.SetTalking(false);
-        active.SetTalking(line.speaker != null && line.speaker.portrait != null);
+        active.SetTalking(line.speaker != null && face != null);
 
         bodyText = active.BodyText;
         activeSlot = active;

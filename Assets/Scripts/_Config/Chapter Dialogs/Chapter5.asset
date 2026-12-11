@@ -12,10 +12,13 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 34d21a5dc8ac0a04e87754020aca97df, type: 3}
   m_Name: Chapter5
   m_EditorClassIdentifier: Assembly-CSharp::DialogueAsset
+  chapterLabel: Chapter 5
+  chapterTitle: Two O'Clock
   music: {fileID: 8300000, guid: 665bd2d44a4f20b46bee277d145b3647, type: 3}
   ambience: {fileID: 8300000, guid: 471b728bcb2205d4f8d62ea272aee2ab, type: 3}
   lines:
   - speaker: {fileID: 0}
+    portrait: {fileID: 0}
     side: 0
     text: Mr. {PLAYER_NAME}. Big night?
     sfx: {fileID: 0}
@@ -25,6 +28,7 @@ MonoBehaviour:
     jumpTo: -1
     endsDialogue: 0
   - speaker: {fileID: 11400000, guid: 28e78786c33eeea40a2c9c60fc380edc, type: 2}
+    portrait: {fileID: 0}
     side: 1
     text: Last night.
     sfx: {fileID: 0}
@@ -34,6 +38,7 @@ MonoBehaviour:
     jumpTo: -1
     endsDialogue: 0
   - speaker: {fileID: 0}
+    portrait: {fileID: 0}
     side: 0
     text: They usually are, sir.
     sfx: {fileID: 0}
@@ -43,6 +48,7 @@ MonoBehaviour:
     jumpTo: -1
     endsDialogue: 0
   - speaker: {fileID: 11400000, guid: 28e78786c33eeea40a2c9c60fc380edc, type: 2}
+    portrait: {fileID: 0}
     side: 1
     text: '''Two o''clock. Go home.'''
     sfx: {fileID: 0}
@@ -52,6 +58,7 @@ MonoBehaviour:
     jumpTo: -1
     endsDialogue: 0
   - speaker: {fileID: 11400000, guid: 28e78786c33eeea40a2c9c60fc380edc, type: 2}
+    portrait: {fileID: 0}
     side: 1
     text: When this goes off, I'm done. Whatever the number says.
     sfx: {fileID: 0}
@@ -61,6 +68,7 @@ MonoBehaviour:
     jumpTo: -1
     endsDialogue: 0
   - speaker: {fileID: 0}
+    portrait: {fileID: 0}
     side: 0
     text: Of course, sir.
     sfx: {fileID: 0}
@@ -70,6 +78,7 @@ MonoBehaviour:
     jumpTo: -1
     endsDialogue: 0
   - speaker: {fileID: 0}
+    portrait: {fileID: 0}
     side: 0
     text: I'll hold you to it.
     sfx: {fileID: 0}
@@ -79,6 +88,7 @@ MonoBehaviour:
     jumpTo: -1
     endsDialogue: 0
   - speaker: {fileID: 11400000, guid: 28e78786c33eeea40a2c9c60fc380edc, type: 2}
+    portrait: {fileID: 0}
     side: 1
     text: ...You're weirdly okay with that.
     sfx: {fileID: 0}
@@ -88,6 +98,7 @@ MonoBehaviour:
     jumpTo: -1
     endsDialogue: 0
   - speaker: {fileID: 0}
+    portrait: {fileID: 0}
     side: 0
     text: Customer service, sir.
     sfx: {fileID: 0}
