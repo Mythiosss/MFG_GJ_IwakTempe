@@ -7,6 +7,7 @@ using UnityEngine.UI;
 public class SpeakerSlot : MonoBehaviour
 {
     [SerializeField] private DialogueSide side;
+    [SerializeField] private Material accentMaterial;
 
     [Header("Portrait")]
     [SerializeField] private RectTransform frame;
@@ -48,6 +49,7 @@ public class SpeakerSlot : MonoBehaviour
     private bool talking;
     private float bobWeight;
     private float bobPhase;
+    private static readonly int AccentColorId = Shader.PropertyToID("_AccentColor");
 
     private Vector2 Offset(float distance)
     {
@@ -73,6 +75,11 @@ public class SpeakerSlot : MonoBehaviour
     {
         Init();
 
+        if (accentMaterial != null && speaker != null)
+        {
+            accentMaterial.SetColor(AccentColorId, speaker.accentColor);
+        }
+        
         if (speaker == null || speaker.portrait == null)
         {
             HideFrame();

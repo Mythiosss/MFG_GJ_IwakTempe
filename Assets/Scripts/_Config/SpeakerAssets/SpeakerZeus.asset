@@ -16,3 +16,4 @@ MonoBehaviour:
   portrait: {fileID: -238665264821610188, guid: 8907fc224b6308d4caac3e48d71163ff, type: 3}
   voice: {fileID: 8300000, guid: d4b5ab44385684b40bde9ab90758ff64, type: 3}
   voicePitch: {x: 0.9, y: 1}
+  accentColor: {r: 1, g: 0.8235294, b: 0.24705882, a: 1}

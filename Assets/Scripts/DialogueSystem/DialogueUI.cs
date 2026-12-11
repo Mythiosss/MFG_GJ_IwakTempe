@@ -193,7 +193,7 @@ public class DialogueUI : MonoBehaviour
         bodyText.text = text;
         bodyText.maxVisibleCharacters = 0;
         bodyText.horizontalAlignment = HorizontalAlignmentOptions.Left;
-        bodyText.verticalAlignment = VerticalAlignmentOptions.Middle;
+        bodyText.verticalAlignment = VerticalAlignmentOptions.Top;
         bodyText.useMaxVisibleDescender = false;
         bodyText.ForceMeshUpdate();
 
@@ -202,6 +202,8 @@ public class DialogueUI : MonoBehaviour
             bodyText.horizontalAlignment = HorizontalAlignmentOptions.Center;
             bodyText.ForceMeshUpdate();
         }
+
+        LayoutRebuilder.ForceRebuildLayoutImmediate((RectTransform)bodyText.transform.parent);
 
         int total = bodyText.textInfo.characterCount;
         float delay = 1f / Mathf.Max(1f, charactersPerSecond);
