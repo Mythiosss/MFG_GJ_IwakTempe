@@ -7,21 +7,22 @@ public class Daymanager : MonoBehaviour
     public int[] Daytarget;
     public string[] tiername;
 
+
+
     public int today { get; private set; }
     public float time { get; private set; }
     public static bool Paus
     {
         get { return DialogueManager.Instance != null && DialogueManager.Instance.IsRunning; }
     }
-
+void Awake()
+    {
+        today = SaveSystem.Data.day;
+    }
 
     void OnDestroy()
     {
         Physics2D.simulationMode = SimulationMode2D.FixedUpdate;
-    }
-    void Awake()
-    {
-        today = SaveSystem.Data.day;
     }
 
     public int Target
@@ -58,17 +59,12 @@ public class Daymanager : MonoBehaviour
 
     void Update()
     {
-
         Physics2D.simulationMode = Paus ? SimulationMode2D.Script : SimulationMode2D.FixedUpdate;
         if (Paus)
         {
             return;
         }
 
-        if (DialogueManager.Instance != null && DialogueManager.Instance.IsRunning)
-        {
-            return;
-        }
         time += Time.deltaTime;
 
         if (CurrencyManager.Instance.Coins >= Target)
@@ -79,7 +75,6 @@ public class Daymanager : MonoBehaviour
 
     void Nextday()
     {
-
         today++;
         Playcapter();
         PlayerPrefs.SetInt("current_day", today);
@@ -89,6 +84,7 @@ public class Daymanager : MonoBehaviour
         CurrencyManager.Instance.Resetcoins();
         SaveSystem.Write();
         gachaManager.Setday(today);
+        Playcapter(); 
     }
     void Playcapter()
     {
@@ -97,6 +93,8 @@ public class Daymanager : MonoBehaviour
         {
             return;
         }
+
+
         if (Chapter[i] == null)
         {
             return;
@@ -106,7 +104,6 @@ public class Daymanager : MonoBehaviour
             return;
         }
 
-        
         string key = "chapter_played_" + today;
         if (PlayerPrefs.GetInt(key, 0) == 1)
         {
@@ -118,5 +115,4 @@ public class Daymanager : MonoBehaviour
         PlayerPrefs.SetInt(key, 1);
         PlayerPrefs.Save();
     }
-
 }

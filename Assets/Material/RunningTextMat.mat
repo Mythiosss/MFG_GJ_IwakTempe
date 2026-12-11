@@ -54,7 +54,7 @@ Material:
     - _UIMaskSoftnessX: 1
     - _UIMaskSoftnessY: 1
     m_Colors:
-    - _BackgroundColor: {r: 1, g: 0, b: 0.5105519, a: 1}
+    - _BackgroundColor: {r: 0.9960785, g: 0.13725491, b: 0.34117648, a: 1}
     - _ClipRect: {r: 0, g: 0, b: 0, a: 0}
     - _TextColor: {r: 1, g: 1, b: 1, a: 1}
     - _Vector2: {r: 5, g: 1, b: 0, a: 0}
