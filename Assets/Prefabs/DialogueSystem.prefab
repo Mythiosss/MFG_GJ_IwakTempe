@@ -517,7 +517,6 @@ GameObject:
   - component: {fileID: 8207364094303296407}
   - component: {fileID: -899018027921636078}
   - component: {fileID: 6979676014954758664}
-  - component: {fileID: 6901228668844923322}
   m_Layer: 5
   m_Name: DialogueTextPanelRight
   m_TagString: Untagged
@@ -584,24 +583,6 @@ MonoBehaviour:
   m_FillOrigin: 0
   m_UseSpriteMesh: 0
   m_PixelsPerUnitMultiplier: 1
---- !u!114 &6901228668844923322
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: -7031485744881195771}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: b49365d7bc22ed24fbdb50edca430249, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: Assembly-CSharp::ZigzagFold
-  minSegments: 4
-  maxSegments: 9
-  maxAngle: 80
-  pivot: 1
-  randomness: 1
-  fold: 0
 --- !u!1 &-5819465231847582998
 GameObject:
   m_ObjectHideFlags: 0
@@ -1066,7 +1047,6 @@ GameObject:
   - component: {fileID: -7103230417700468693}
   - component: {fileID: 8671930253729006707}
   - component: {fileID: 9019112809251563644}
-  - component: {fileID: -5572925288810547356}
   m_Layer: 5
   m_Name: DialogueTextPanelLeft
   m_TagString: Untagged
@@ -1133,24 +1113,6 @@ MonoBehaviour:
   m_FillOrigin: 0
   m_UseSpriteMesh: 0
   m_PixelsPerUnitMultiplier: 1
---- !u!114 &-5572925288810547356
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: -1691455743746002919}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: b49365d7bc22ed24fbdb50edca430249, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: Assembly-CSharp::ZigzagFold
-  minSegments: 4
-  maxSegments: 9
-  maxAngle: 80
-  pivot: 0
-  randomness: 1
-  fold: 0
 --- !u!1 &-886868008206606255
 GameObject:
   m_ObjectHideFlags: 0

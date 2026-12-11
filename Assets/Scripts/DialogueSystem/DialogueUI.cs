@@ -72,6 +72,8 @@ public class DialogueUI : MonoBehaviour
 
         other.SetDimmed(true);
         other.SetTextVisible(false);
+        other.SetTalking(false);
+        active.SetTalking(line.speaker != null && line.speaker.portrait != null);
 
         bodyText = active.BodyText;
         activeSlot = active;
@@ -86,7 +88,11 @@ public class DialogueUI : MonoBehaviour
     {
         if (typing != null) StopCoroutine(typing);
         typing = null;
-        if (activeSlot != null) activeSlot.FinishTextAnimation();
+        if (activeSlot != null)
+        {
+            activeSlot.FinishTextAnimation();
+            activeSlot.SetTalking(false);
+        }
         if (bodyText != null) bodyText.maxVisibleCharacters = int.MaxValue;
         IsTyping = false;
     }
@@ -164,6 +170,8 @@ public class DialogueUI : MonoBehaviour
         if (typing != null) StopCoroutine(typing);
         typing = null;
         IsTyping = false;
+        leftSlot.SetTalking(false);
+        rightSlot.SetTalking(false);
 
         HideChoices();
 
@@ -196,44 +204,26 @@ public class DialogueUI : MonoBehaviour
         }
 
         int total = bodyText.textInfo.characterCount;
-        float shown = 0f;
-        float pause = 0f;
-        int visible = 0;
+        float delay = 1f / Mathf.Max(1f, charactersPerSecond);
+        float wait = 0f;
         int letters = 0;
 
-        while (visible < total)
+        for (int i = 0; i < total; i++)
         {
-            float dt = Time.unscaledDeltaTime;
+            char c = bodyText.textInfo.characterInfo[i].character;
+            char next = i + 1 < total ? bodyText.textInfo.characterInfo[i + 1].character : ' ';
+            bodyText.maxVisibleCharacters = i + 1;
 
-            if (pause > 0f)
+            if (char.IsLetterOrDigit(c) && letters++ % Mathf.Max(1, lettersPerBlip) == 0)
+                PlayBlip();
+
+            // leftover frame time carries over so speed doesn't depend on frame rate
+            wait += delay + PauseAfter(c, next, i + 1 == total);
+            while (wait > 0f)
             {
-                pause -= dt;
+                yield return null;
+                wait -= Time.unscaledDeltaTime;
             }
-            else
-            {
-                shown += charactersPerSecond * dt;
-
-                while (visible < Mathf.Min(Mathf.FloorToInt(shown), total))
-                {
-                    TMP_CharacterInfo[] chars = bodyText.textInfo.characterInfo;
-                    char c = chars[visible].character;
-                    visible++;
-
-                    if (char.IsLetterOrDigit(c) && letters++ % Mathf.Max(1, lettersPerBlip) == 0)
-                        PlayBlip();
-
-                    pause = PauseAfter(c, visible < total ? chars[visible].character : ' ', visible == total);
-                    if (pause > 0f)
-                    {
-                        shown = visible;
-                        break;
-                    }
-                }
-
-                bodyText.maxVisibleCharacters = visible;
-            }
-
-            yield return null;
         }
 
         CompleteText();
