@@ -7,6 +7,7 @@ using UnityEngine.UI;
 public class SpeakerSlot : MonoBehaviour
 {
     [SerializeField] private DialogueSide side;
+    [SerializeField] private Material accentMaterial;
 
     [Header("Portrait")]
     [SerializeField] private RectTransform frame;
@@ -24,13 +25,14 @@ public class SpeakerSlot : MonoBehaviour
     [SerializeField] private float textSlideDistance = 800f;
     [SerializeField] private float duration = 0.35f;
     [SerializeField] private float textBlitzDuration = 0.08f;
+    [SerializeField] private float textTilt = 8f;
     [SerializeField] private Color activeTint = Color.white;
     [SerializeField] private Color inactiveTint = new Color(0.5f, 0.5f, 0.5f, 1f);
+    [SerializeField] private float bobHeight = 10f;
+    [SerializeField] private float bobSpeed = 12f;
 
     public TMP_Text BodyText => bodyText;
     public float Duration => duration;
-
-    private ZigzagFold[] textFolds;
 
     private Vector2 frameRest;
     private Vector2 textRest;
@@ -43,6 +45,11 @@ public class SpeakerSlot : MonoBehaviour
     private Coroutine textRoutine;
     private Coroutine swapRoutine;
     private Vector2 portraitRest;
+    private const float BobFadeSpeed = 6f;
+    private bool talking;
+    private float bobWeight;
+    private float bobPhase;
+    private static readonly int AccentColorId = Shader.PropertyToID("_AccentColor");
 
     private Vector2 Offset(float distance)
     {
@@ -58,7 +65,6 @@ public class SpeakerSlot : MonoBehaviour
         textRest = textPanel.anchoredPosition;
         incomingRest = incoming.rectTransform.anchoredPosition;
         portraitRest = portrait.rectTransform.anchoredPosition;
-        textFolds = textPanel.GetComponents<ZigzagFold>();
 
         frame.gameObject.SetActive(false);
         textPanel.gameObject.SetActive(false);
@@ -69,6 +75,11 @@ public class SpeakerSlot : MonoBehaviour
     {
         Init();
 
+        if (accentMaterial != null && speaker != null)
+        {
+            accentMaterial.SetColor(AccentColorId, speaker.accentColor);
+        }
+        
         if (speaker == null || speaker.portrait == null)
         {
             HideFrame();
@@ -102,6 +113,7 @@ public class SpeakerSlot : MonoBehaviour
 
         frameShown = false;
         current = null;
+        talking = false;
         CommitSwap();
 
         Run(ref frameRoutine, Slide(
@@ -141,6 +153,31 @@ public class SpeakerSlot : MonoBehaviour
         Color c = dimmed ? inactiveTint : activeTint;
         portrait.color = c;
         incoming.color = c;
+    }
+
+    public void SetTalking(bool value)
+    {
+        talking = value;
+    }
+
+    private void LateUpdate()
+    {
+        if (!initialized || (!talking && bobWeight <= 0f)) return;
+
+        float dt = Time.unscaledDeltaTime;
+        bobWeight = Mathf.MoveTowards(bobWeight, talking ? 1f : 0f, dt * BobFadeSpeed);
+        bobPhase = bobWeight > 0f ? bobPhase + dt * bobSpeed : 0f;
+
+        float y = -bobHeight * bobWeight * Mathf.Abs(Mathf.Sin(bobPhase));
+        SetY(portrait.rectTransform, portraitRest.y + y);
+        SetY(incoming.rectTransform, incomingRest.y + y);
+    }
+
+    private static void SetY(RectTransform rect, float y)
+    {
+        Vector2 p = rect.anchoredPosition;
+        p.y = y;
+        rect.anchoredPosition = p;
     }
 
     public void SetBackground(Sprite sprite)
@@ -216,7 +253,12 @@ public class SpeakerSlot : MonoBehaviour
 
     private void OnDisable()
     {
-        if (initialized) FinishTextAnimation();
+        if (!initialized) return;
+        FinishTextAnimation();
+        talking = false;
+        bobWeight = 0f;
+        SetY(portrait.rectTransform, portraitRest.y);
+        SetY(incoming.rectTransform, incomingRest.y);
     }
 
     private void Run(ref Coroutine routine, IEnumerator enumerator)
@@ -228,7 +270,7 @@ public class SpeakerSlot : MonoBehaviour
     private IEnumerator Blitz()
     {
         Vector2 from = textRest + Offset(textSlideDistance);
-        foreach (ZigzagFold fold in textFolds) fold.Shuffle();
+        float tilt = side == DialogueSide.Left ? textTilt : -textTilt;
         float t = 0f;
 
         while (t < 1f)
@@ -237,7 +279,8 @@ public class SpeakerSlot : MonoBehaviour
             float k = Mathf.Clamp01(t);
 
             textPanel.anchoredPosition = Vector2.Lerp(from, textRest, k);
-            SetFold(1f - k);
+            textPanel.localScale = new Vector3(k, 1f, 1f);
+            textPanel.localEulerAngles = new Vector3(0f, 0f, tilt * (1f - k));
 
             yield return null;
         }
@@ -249,12 +292,8 @@ public class SpeakerSlot : MonoBehaviour
     private void ResetTextPanel()
     {
         textPanel.anchoredPosition = textRest;
-        SetFold(0f);
-    }
-
-    private void SetFold(float amount)
-    {
-        foreach (ZigzagFold fold in textFolds) fold.Fold = amount;
+        textPanel.localScale = Vector3.one;
+        textPanel.localEulerAngles = Vector3.zero;
     }
 
     private IEnumerator Slide(RectTransform target, Vector2 from, Vector2 to, Action done)

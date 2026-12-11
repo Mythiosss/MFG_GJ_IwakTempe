@@ -1,0 +1,494 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 34d21a5dc8ac0a04e87754020aca97df, type: 3}
+  m_Name: Chapter3
+  m_EditorClassIdentifier: Assembly-CSharp::DialogueAsset
+  music: {fileID: 8300000, guid: 665bd2d44a4f20b46bee277d145b3647, type: 3}
+  ambience: {fileID: 8300000, guid: f51848f546fc48246bcac125ce6fc158, type: 3}
+  lines:
+  - speaker: {fileID: 11400000, guid: 28e78786c33eeea40a2c9c60fc380edc, type: 2}
+    side: 1
+    text: Sorry- I'm here- is this-
+    sfx: {fileID: 0}
+    sfxVolume: 1
+    background: {fileID: 0}
+    choices: []
+    jumpTo: -1
+    endsDialogue: 0
+  - speaker: {fileID: 11400000, guid: 9f1519e49fbe061409ac4cc6daeb31bb, type: 2}
+    side: 0
+    text: Not that one.
+    sfx: {fileID: 0}
+    sfxVolume: 1
+    background: {fileID: 0}
+    choices: []
+    jumpTo: -1
+    endsDialogue: 0
+  - speaker: {fileID: 11400000, guid: 28e78786c33eeea40a2c9c60fc380edc, type: 2}
+    side: 1
+    text: ...?
+    sfx: {fileID: 0}
+    sfxVolume: 1
+    background: {fileID: 0}
+    choices: []
+    jumpTo: -1
+    endsDialogue: 0
+  - speaker: {fileID: 11400000, guid: 9f1519e49fbe061409ac4cc6daeb31bb, type: 2}
+    side: 0
+    text: That one's got a napkin. It's taken.
+    sfx: {fileID: 0}
+    sfxVolume: 1
+    background: {fileID: 0}
+    choices: []
+    jumpTo: -1
+    endsDialogue: 0
+  - speaker: {fileID: 11400000, guid: b3a7c74f928f7c640ad2deb9c26eda35, type: 2}
+    side: 0
+    text: Did you sleep?
+    sfx: {fileID: 8300000, guid: 537dba9aa49d1ab49ac5f30671b6b585, type: 3}
+    sfxVolume: 0.25
+    background: {fileID: 0}
+    choices: []
+    jumpTo: -1
+    endsDialogue: 0
+  - speaker: {fileID: 11400000, guid: 28e78786c33eeea40a2c9c60fc380edc, type: 2}
+    side: 1
+    text: ...Define sleep.
+    sfx: {fileID: 0}
+    sfxVolume: 1
+    background: {fileID: 0}
+    choices: []
+    jumpTo: -1
+    endsDialogue: 0
+  - speaker: {fileID: 11400000, guid: 28e78786c33eeea40a2c9c60fc380edc, type: 2}
+    side: 1
+    text: ...I didn't ask for seconds.
+    sfx: {fileID: 8300000, guid: f339e378d08a61e4b89df3a32f104730, type: 3}
+    sfxVolume: 0.66
+    background: {fileID: 0}
+    choices: []
+    jumpTo: -1
+    endsDialogue: 0
+  - speaker: {fileID: 11400000, guid: 9f1519e49fbe061409ac4cc6daeb31bb, type: 2}
+    side: 0
+    text: Eat.
+    sfx: {fileID: 0}
+    sfxVolume: 1
+    background: {fileID: 0}
+    choices: []
+    jumpTo: -1
+    endsDialogue: 0
+  - speaker: {fileID: 11400000, guid: 9f1519e49fbe061409ac4cc6daeb31bb, type: 2}
+    side: 0
+    text: Numbers.
+    sfx: {fileID: 0}
+    sfxVolume: 1
+    background: {fileID: 0}
+    choices: []
+    jumpTo: -1
+    endsDialogue: 0
+  - speaker: {fileID: 11400000, guid: 9f1519e49fbe061409ac4cc6daeb31bb, type: 2}
+    side: 0
+    text: Eleven thousand.
+    sfx: {fileID: 8300000, guid: e955fe6467cb27c4d8bcade737dbf201, type: 3}
+    sfxVolume: 0.18
+    background: {fileID: 0}
+    choices: []
+    jumpTo: -1
+    endsDialogue: 0
+  - speaker: {fileID: 11400000, guid: 9f1519e49fbe061409ac4cc6daeb31bb, type: 2}
+    side: 0
+    text: Hm.
+    sfx: {fileID: 8300000, guid: e955fe6467cb27c4d8bcade737dbf201, type: 3}
+    sfxVolume: 0.18
+    background: {fileID: 0}
+    choices: []
+    jumpTo: -1
+    endsDialogue: 0
+  - speaker: {fileID: 11400000, guid: 28e78786c33eeea40a2c9c60fc380edc, type: 2}
+    side: 1
+    text: ...Is 'hm' good?
+    sfx: {fileID: 0}
+    sfxVolume: 1
+    background: {fileID: 0}
+    choices: []
+    jumpTo: -1
+    endsDialogue: 0
+  - speaker: {fileID: 11400000, guid: b3a7c74f928f7c640ad2deb9c26eda35, type: 2}
+    side: 0
+    text: '''Hm'' is new.'
+    sfx: {fileID: 0}
+    sfxVolume: 1
+    background: {fileID: 0}
+    choices: []
+    jumpTo: -1
+    endsDialogue: 0
+  - speaker: {fileID: 11400000, guid: 9f1519e49fbe061409ac4cc6daeb31bb, type: 2}
+    side: 0
+    text: That's a lot of skins.
+    sfx: {fileID: 0}
+    sfxVolume: 1
+    background: {fileID: 0}
+    choices: []
+    jumpTo: 16
+    endsDialogue: 0
+  - speaker: {fileID: 11400000, guid: 9f1519e49fbe061409ac4cc6daeb31bb, type: 2}
+    side: 0
+    text: Four viewers did that?
+    sfx: {fileID: 0}
+    sfxVolume: 1
+    background: {fileID: 0}
+    choices: []
+    jumpTo: 16
+    endsDialogue: 0
+  - speaker: {fileID: 11400000, guid: 9f1519e49fbe061409ac4cc6daeb31bb, type: 2}
+    side: 0
+    text: Not bad for an address.
+    sfx: {fileID: 0}
+    sfxVolume: 1
+    background: {fileID: 0}
+    choices: []
+    jumpTo: 16
+    endsDialogue: 0
+  - speaker: {fileID: 11400000, guid: 9f1519e49fbe061409ac4cc6daeb31bb, type: 2}
+    side: 0
+    text: Where's it coming from?
+    sfx: {fileID: 0}
+    sfxVolume: 1
+    background: {fileID: 0}
+    choices:
+    - text: I'm in investments now, sir.
+      jumpTo: 17
+      endsDialogue: 0
+    - text: ...Side project, sir.
+      jumpTo: 20
+      endsDialogue: 0
+    - text: Can't talk about it. NDA.
+      jumpTo: 23
+      endsDialogue: 0
+    jumpTo: -1
+    endsDialogue: 0
+  - speaker: {fileID: 11400000, guid: 9f1519e49fbe061409ac4cc6daeb31bb, type: 2}
+    side: 0
+    text: What kind?
+    sfx: {fileID: 0}
+    sfxVolume: 1
+    background: {fileID: 0}
+    choices: []
+    jumpTo: -1
+    endsDialogue: 0
+  - speaker: {fileID: 11400000, guid: 28e78786c33eeea40a2c9c60fc380edc, type: 2}
+    side: 1
+    text: ...Gravity-based.
+    sfx: {fileID: 0}
+    sfxVolume: 1
+    background: {fileID: 0}
+    choices: []
+    jumpTo: -1
+    endsDialogue: 0
+  - speaker: {fileID: 11400000, guid: 9f1519e49fbe061409ac4cc6daeb31bb, type: 2}
+    side: 0
+    text: ...
+    sfx: {fileID: 0}
+    sfxVolume: 1
+    background: {fileID: 0}
+    choices: []
+    jumpTo: 25
+    endsDialogue: 0
+  - speaker: {fileID: 11400000, guid: 9f1519e49fbe061409ac4cc6daeb31bb, type: 2}
+    side: 0
+    text: What kind of project?
+    sfx: {fileID: 0}
+    sfxVolume: 1
+    background: {fileID: 0}
+    choices: []
+    jumpTo: -1
+    endsDialogue: 0
+  - speaker: {fileID: 11400000, guid: 28e78786c33eeea40a2c9c60fc380edc, type: 2}
+    side: 1
+    text: The kind with steps.
+    sfx: {fileID: 0}
+    sfxVolume: 1
+    background: {fileID: 0}
+    choices: []
+    jumpTo: -1
+    endsDialogue: 0
+  - speaker: {fileID: 11400000, guid: 9f1519e49fbe061409ac4cc6daeb31bb, type: 2}
+    side: 0
+    text: ...Pass the potatoes.
+    sfx: {fileID: 0}
+    sfxVolume: 1
+    background: {fileID: 0}
+    choices: []
+    jumpTo: 25
+    endsDialogue: 0
+  - speaker: {fileID: 11400000, guid: 9f1519e49fbe061409ac4cc6daeb31bb, type: 2}
+    side: 0
+    text: Son, I've signed NDAs that'd make you cry.
+    sfx: {fileID: 0}
+    sfxVolume: 1
+    background: {fileID: 0}
+    choices: []
+    jumpTo: -1
+    endsDialogue: 0
+  - speaker: {fileID: 11400000, guid: 28e78786c33eeea40a2c9c60fc380edc, type: 2}
+    side: 1
+    text: ...Respect, sir.
+    sfx: {fileID: 0}
+    sfxVolume: 1
+    background: {fileID: 0}
+    choices: []
+    jumpTo: 25
+    endsDialogue: 0
+  - speaker: {fileID: 11400000, guid: 9f1519e49fbe061409ac4cc6daeb31bb, type: 2}
+    side: 0
+    text: ...
+    sfx: {fileID: 0}
+    sfxVolume: 1
+    background: {fileID: 0}
+    choices: []
+    jumpTo: -1
+    endsDialogue: 0
+  - speaker: {fileID: 11400000, guid: 28e78786c33eeea40a2c9c60fc380edc, type: 2}
+    side: 1
+    text: ...Sir?
+    sfx: {fileID: 0}
+    sfxVolume: 1
+    background: {fileID: 0}
+    choices: []
+    jumpTo: -1
+    endsDialogue: 0
+  - speaker: {fileID: 11400000, guid: 9f1519e49fbe061409ac4cc6daeb31bb, type: 2}
+    side: 0
+    text: Eat.
+    sfx: {fileID: 0}
+    sfxVolume: 1
+    background: {fileID: 0}
+    choices: []
+    jumpTo: -1
+    endsDialogue: 0
+  - speaker: {fileID: 11400000, guid: b3a7c74f928f7c640ad2deb9c26eda35, type: 2}
+    side: 0
+    text: That chair was my mom's.
+    sfx: {fileID: 0}
+    sfxVolume: 1
+    background: {fileID: 0}
+    choices: []
+    jumpTo: -1
+    endsDialogue: 0
+  - speaker: {fileID: 11400000, guid: 28e78786c33eeea40a2c9c60fc380edc, type: 2}
+    side: 1
+    text: ...Sorry. I didn't know.
+    sfx: {fileID: 0}
+    sfxVolume: 1
+    background: {fileID: 0}
+    choices: []
+    jumpTo: -1
+    endsDialogue: 0
+  - speaker: {fileID: 11400000, guid: b3a7c74f928f7c640ad2deb9c26eda35, type: 2}
+    side: 0
+    text: You couldn't have.
+    sfx: {fileID: 0}
+    sfxVolume: 1
+    background: {fileID: 0}
+    choices: []
+    jumpTo: -1
+    endsDialogue: 0
+  - speaker: {fileID: 11400000, guid: b3a7c74f928f7c640ad2deb9c26eda35, type: 2}
+    side: 0
+    text: He still sets the napkin out. Every night.
+    sfx: {fileID: 0}
+    sfxVolume: 1
+    background: {fileID: 0}
+    choices: []
+    jumpTo: -1
+    endsDialogue: 0
+  - speaker: {fileID: 11400000, guid: b3a7c74f928f7c640ad2deb9c26eda35, type: 2}
+    side: 0
+    text: I used to fold it up and put it away.
+    sfx: {fileID: 0}
+    sfxVolume: 1
+    background: {fileID: 0}
+    choices: []
+    jumpTo: -1
+    endsDialogue: 0
+  - speaker: {fileID: 11400000, guid: b3a7c74f928f7c640ad2deb9c26eda35, type: 2}
+    side: 0
+    text: He'd just set it out again. So I stopped.
+    sfx: {fileID: 0}
+    sfxVolume: 1
+    background: {fileID: 0}
+    choices: []
+    jumpTo: -1
+    endsDialogue: 0
+  - speaker: {fileID: 11400000, guid: 28e78786c33eeea40a2c9c60fc380edc, type: 2}
+    side: 1
+    text: ...The blanket out here, too?
+    sfx: {fileID: 0}
+    sfxVolume: 1
+    background: {fileID: 0}
+    choices: []
+    jumpTo: -1
+    endsDialogue: 0
+  - speaker: {fileID: 11400000, guid: b3a7c74f928f7c640ad2deb9c26eda35, type: 2}
+    side: 0
+    text: ...Yeah.
+    sfx: {fileID: 0}
+    sfxVolume: 1
+    background: {fileID: 0}
+    choices: []
+    jumpTo: -1
+    endsDialogue: 0
+  - speaker: {fileID: 11400000, guid: b3a7c74f928f7c640ad2deb9c26eda35, type: 2}
+    side: 0
+    text: You noticed.
+    sfx: {fileID: 0}
+    sfxVolume: 1
+    background: {fileID: 0}
+    choices: []
+    jumpTo: -1
+    endsDialogue: 0
+  - speaker: {fileID: 11400000, guid: b3a7c74f928f7c640ad2deb9c26eda35, type: 2}
+    side: 0
+    text: You're a terrible liar, by the way.
+    sfx: {fileID: 0}
+    sfxVolume: 1
+    background: {fileID: 0}
+    choices: []
+    jumpTo: -1
+    endsDialogue: 0
+  - speaker: {fileID: 11400000, guid: 28e78786c33eeea40a2c9c60fc380edc, type: 2}
+    side: 1
+    text: ...I thought it went okay.
+    sfx: {fileID: 0}
+    sfxVolume: 1
+    background: {fileID: 0}
+    choices: []
+    jumpTo: -1
+    endsDialogue: 0
+  - speaker: {fileID: 11400000, guid: b3a7c74f928f7c640ad2deb9c26eda35, type: 2}
+    side: 0
+    text: Dad looked out the window when you said it.
+    sfx: {fileID: 0}
+    sfxVolume: 1
+    background: {fileID: 0}
+    choices: []
+    jumpTo: -1
+    endsDialogue: 0
+  - speaker: {fileID: 11400000, guid: b3a7c74f928f7c640ad2deb9c26eda35, type: 2}
+    side: 0
+    text: He never looks out the window.
+    sfx: {fileID: 0}
+    sfxVolume: 1
+    background: {fileID: 0}
+    choices: []
+    jumpTo: -1
+    endsDialogue: 0
+  - speaker: {fileID: 11400000, guid: b3a7c74f928f7c640ad2deb9c26eda35, type: 2}
+    side: 0
+    text: Whatever it is, I'd rather hear it from you.
+    sfx: {fileID: 0}
+    sfxVolume: 1
+    background: {fileID: 0}
+    choices: []
+    jumpTo: -1
+    endsDialogue: 0
+  - speaker: {fileID: 11400000, guid: 28e78786c33eeea40a2c9c60fc380edc, type: 2}
+    side: 1
+    text: ...
+    sfx: {fileID: 0}
+    sfxVolume: 1
+    background: {fileID: 0}
+    choices: []
+    jumpTo: -1
+    endsDialogue: 0
+  - speaker: {fileID: 11400000, guid: b3a7c74f928f7c640ad2deb9c26eda35, type: 2}
+    side: 0
+    text: ...Okay.
+    sfx: {fileID: 0}
+    sfxVolume: 1
+    background: {fileID: 0}
+    choices: []
+    jumpTo: -1
+    endsDialogue: 0
+  - speaker: {fileID: 11400000, guid: b3a7c74f928f7c640ad2deb9c26eda35, type: 2}
+    side: 0
+    text: Tomorrow's his birthday. Seven o'clock.
+    sfx: {fileID: 0}
+    sfxVolume: 1
+    background: {fileID: 0}
+    choices: []
+    jumpTo: -1
+    endsDialogue: 0
+  - speaker: {fileID: 11400000, guid: b3a7c74f928f7c640ad2deb9c26eda35, type: 2}
+    side: 0
+    text: He won't say it. So I'm saying it.
+    sfx: {fileID: 0}
+    sfxVolume: 1
+    background: {fileID: 0}
+    choices: []
+    jumpTo: -1
+    endsDialogue: 0
+  - speaker: {fileID: 11400000, guid: 28e78786c33eeea40a2c9c60fc380edc, type: 2}
+    side: 1
+    text: ...Seven.
+    sfx: {fileID: 0}
+    sfxVolume: 1
+    background: {fileID: 0}
+    choices: []
+    jumpTo: -1
+    endsDialogue: 0
+  - speaker: {fileID: 11400000, guid: 28e78786c33eeea40a2c9c60fc380edc, type: 2}
+    side: 1
+    text: You're gonna say 'wear a shirt.'
+    sfx: {fileID: 0}
+    sfxVolume: 1
+    background: {fileID: 0}
+    choices: []
+    jumpTo: -1
+    endsDialogue: 0
+  - speaker: {fileID: 11400000, guid: b3a7c74f928f7c640ad2deb9c26eda35, type: 2}
+    side: 0
+    text: ...Well, now I'm not.
+    sfx: {fileID: 0}
+    sfxVolume: 1
+    background: {fileID: 0}
+    choices: []
+    jumpTo: -1
+    endsDialogue: 0
+  - speaker: {fileID: 11400000, guid: b3a7c74f928f7c640ad2deb9c26eda35, type: 2}
+    side: 0
+    text: Wear a shirt.
+    sfx: {fileID: 0}
+    sfxVolume: 1
+    background: {fileID: 0}
+    choices: []
+    jumpTo: -1
+    endsDialogue: 0
+  - speaker: {fileID: 11400000, guid: 28e78786c33eeea40a2c9c60fc380edc, type: 2}
+    side: 1
+    text: ...
+    sfx: {fileID: 0}
+    sfxVolume: 1
+    background: {fileID: 0}
+    choices: []
+    jumpTo: -1
+    endsDialogue: 0
+  - speaker: {fileID: 11400000, guid: 9f1519e49fbe061409ac4cc6daeb31bb, type: 2}
+    side: 0
+    text: ...Still humming.
+    sfx: {fileID: 8300000, guid: 95b219be093df994faf8ff0db5802343, type: 3}
+    sfxVolume: 0.18
+    background: {fileID: 0}
+    choices: []
+    jumpTo: -1
+    endsDialogue: 1
