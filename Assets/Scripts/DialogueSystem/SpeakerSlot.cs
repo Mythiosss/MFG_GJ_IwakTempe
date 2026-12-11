@@ -71,7 +71,7 @@ public class SpeakerSlot : MonoBehaviour
         incoming.gameObject.SetActive(false);
     }
 
-    public void Show(SpeakerAsset speaker)
+    public void Show(SpeakerAsset speaker, Sprite face)
     {
         Init();
 
@@ -79,8 +79,8 @@ public class SpeakerSlot : MonoBehaviour
         {
             accentMaterial.SetColor(AccentColorId, speaker.accentColor);
         }
-        
-        if (speaker == null || speaker.portrait == null)
+
+        if (speaker == null || face == null)
         {
             HideFrame();
             return;
@@ -93,7 +93,7 @@ public class SpeakerSlot : MonoBehaviour
             frameShown = true;
             current = speaker;
 
-            portrait.sprite = speaker.portrait;
+            portrait.sprite = face;
             incoming.gameObject.SetActive(false);
             frame.gameObject.SetActive(true);
 
@@ -102,7 +102,12 @@ public class SpeakerSlot : MonoBehaviour
         else if (speaker != current)
         {
             current = speaker;
-            Swap(speaker.portrait);
+            Swap(face);
+        }
+        else if (portrait.sprite != face)
+        {
+            CommitSwap();
+            portrait.sprite = face;
         }
     }
 

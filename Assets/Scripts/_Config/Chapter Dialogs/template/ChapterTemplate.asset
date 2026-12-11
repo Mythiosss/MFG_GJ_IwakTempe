@@ -12,10 +12,13 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 34d21a5dc8ac0a04e87754020aca97df, type: 3}
   m_Name: ChapterTemplate
   m_EditorClassIdentifier: Assembly-CSharp::DialogueAsset
+  chapterLabel: 
+  chapterTitle: 
   music: {fileID: 0}
   ambience: {fileID: 0}
   lines:
   - speaker: {fileID: 11400000, guid: 9f1519e49fbe061409ac4cc6daeb31bb, type: 2}
+    portrait: {fileID: 0}
     side: 0
     text: Line 1
     sfx: {fileID: 0}
@@ -25,6 +28,7 @@ MonoBehaviour:
     jumpTo: -1
     endsDialogue: 0
   - speaker: {fileID: 11400000, guid: 28e78786c33eeea40a2c9c60fc380edc, type: 2}
+    portrait: {fileID: 0}
     side: 1
     text: Line 2
     sfx: {fileID: 0}

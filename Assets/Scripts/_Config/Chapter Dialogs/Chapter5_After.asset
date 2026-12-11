@@ -12,10 +12,13 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 34d21a5dc8ac0a04e87754020aca97df, type: 3}
   m_Name: Chapter5_After
   m_EditorClassIdentifier: Assembly-CSharp::DialogueAsset
+  chapterLabel: 
+  chapterTitle: 
   music: {fileID: 8300000, guid: 665bd2d44a4f20b46bee277d145b3647, type: 3}
   ambience: {fileID: 8300000, guid: cb65ce00ab35d184a968060e69038c2c, type: 3}
   lines:
   - speaker: {fileID: 11400000, guid: 28e78786c33eeea40a2c9c60fc380edc, type: 2}
+    portrait: {fileID: 0}
     side: 1
     text: ...Eleven billion.
     sfx: {fileID: 0}
@@ -25,6 +28,7 @@ MonoBehaviour:
     jumpTo: -1
     endsDialogue: 0
   - speaker: {fileID: 11400000, guid: 28e78786c33eeea40a2c9c60fc380edc, type: 2}
+    portrait: {fileID: 0}
     side: 1
     text: ...One good drop.
     sfx: {fileID: 0}
@@ -34,6 +38,7 @@ MonoBehaviour:
     jumpTo: -1
     endsDialogue: 0
   - speaker: {fileID: 0}
+    portrait: {fileID: 0}
     side: 0
     text: Just about, sir.
     sfx: {fileID: 0}
@@ -43,6 +48,7 @@ MonoBehaviour:
     jumpTo: -1
     endsDialogue: 0
   - speaker: {fileID: 11400000, guid: 28e78786c33eeea40a2c9c60fc380edc, type: 2}
+    portrait: {fileID: 0}
     side: 1
     text: ...Two o'clock.
     sfx: {fileID: 8300000, guid: 1e0b674e0d52e1b40a8026d56acd4f0d, type: 3}
@@ -61,6 +67,7 @@ MonoBehaviour:
     jumpTo: -1
     endsDialogue: 0
   - speaker: {fileID: 0}
+    portrait: {fileID: 0}
     side: 0
     text: ...
     sfx: {fileID: 0}
@@ -70,6 +77,7 @@ MonoBehaviour:
     jumpTo: -1
     endsDialogue: 0
   - speaker: {fileID: 11400000, guid: 28e78786c33eeea40a2c9c60fc380edc, type: 2}
+    portrait: {fileID: 0}
     side: 1
     text: ...A plate. Next to the napkin.
     sfx: {fileID: 0}
@@ -79,6 +87,7 @@ MonoBehaviour:
     jumpTo: -1
     endsDialogue: 0
   - speaker: {fileID: 11400000, guid: 28e78786c33eeea40a2c9c60fc380edc, type: 2}
+    portrait: {fileID: 0}
     side: 1
     text: ...No.
     sfx: {fileID: 0}
@@ -88,6 +97,7 @@ MonoBehaviour:
     jumpTo: 9
     endsDialogue: 0
   - speaker: {fileID: 0}
+    portrait: {fileID: 0}
     side: 0
     text: You'd probably win, sir.
     sfx: {fileID: 0}
@@ -97,6 +107,7 @@ MonoBehaviour:
     jumpTo: -1
     endsDialogue: 0
   - speaker: {fileID: 11400000, guid: 28e78786c33eeea40a2c9c60fc380edc, type: 2}
+    portrait: {fileID: 0}
     side: 1
     text: ...Yeah.
     sfx: {fileID: 0}
@@ -106,6 +117,7 @@ MonoBehaviour:
     jumpTo: 9
     endsDialogue: 0
   - speaker: {fileID: 0}
+    portrait: {fileID: 0}
     side: 0
     text: I'll take that, sir.
     sfx: {fileID: 0}
@@ -115,6 +127,7 @@ MonoBehaviour:
     jumpTo: -1
     endsDialogue: 0
   - speaker: {fileID: 11400000, guid: 9f1519e49fbe061409ac4cc6daeb31bb, type: 2}
+    portrait: {fileID: 0}
     side: 0
     text: That's enough, Sergeant.
     sfx: {fileID: 8300000, guid: ac531dcbc61448c428cc8d0cdab3128b, type: 3}
@@ -124,6 +137,7 @@ MonoBehaviour:
     jumpTo: -1
     endsDialogue: 0
   - speaker: {fileID: 0}
+    portrait: {fileID: 0}
     side: 0
     text: Colonel.
     sfx: {fileID: 0}
@@ -133,6 +147,7 @@ MonoBehaviour:
     jumpTo: -1
     endsDialogue: 0
   - speaker: {fileID: 11400000, guid: 28e78786c33eeea40a2c9c60fc380edc, type: 2}
+    portrait: {fileID: 0}
     side: 1
     text: ...What.
     sfx: {fileID: 0}
@@ -142,6 +157,7 @@ MonoBehaviour:
     jumpTo: -1
     endsDialogue: 0
   - speaker: {fileID: 11400000, guid: 9f1519e49fbe061409ac4cc6daeb31bb, type: 2}
+    portrait: {fileID: 0}
     side: 0
     text: Shut it off.
     sfx: {fileID: 0}
@@ -151,6 +167,7 @@ MonoBehaviour:
     jumpTo: -1
     endsDialogue: 0
   - speaker: {fileID: 11400000, guid: 28e78786c33eeea40a2c9c60fc380edc, type: 2}
+    portrait: {fileID: 0}
     side: 1
     text: ...It's just an alley.
     sfx: {fileID: 8300000, guid: f15394b34056ad44fa31c3032bdb5100, type: 3}
@@ -160,6 +177,7 @@ MonoBehaviour:
     jumpTo: -1
     endsDialogue: 0
   - speaker: {fileID: 11400000, guid: 28e78786c33eeea40a2c9c60fc380edc, type: 2}
+    portrait: {fileID: 0}
     side: 1
     text: ...You know him.
     sfx: {fileID: 0}
@@ -169,6 +187,7 @@ MonoBehaviour:
     jumpTo: -1
     endsDialogue: 0
   - speaker: {fileID: 11400000, guid: 9f1519e49fbe061409ac4cc6daeb31bb, type: 2}
+    portrait: {fileID: 0}
     side: 0
     text: I sent him.
     sfx: {fileID: 0}
@@ -178,6 +197,7 @@ MonoBehaviour:
     jumpTo: -1
     endsDialogue: 0
   - speaker: {fileID: 11400000, guid: 28e78786c33eeea40a2c9c60fc380edc, type: 2}
+    portrait: {fileID: 0}
     side: 1
     text: Why?
     sfx: {fileID: 0}
@@ -187,6 +207,7 @@ MonoBehaviour:
     jumpTo: -1
     endsDialogue: 0
   - speaker: {fileID: 11400000, guid: 9f1519e49fbe061409ac4cc6daeb31bb, type: 2}
+    portrait: {fileID: 0}
     side: 0
     text: I needed to know if you could stop.
     sfx: {fileID: 0}
@@ -196,6 +217,7 @@ MonoBehaviour:
     jumpTo: -1
     endsDialogue: 0
   - speaker: {fileID: 11400000, guid: 9f1519e49fbe061409ac4cc6daeb31bb, type: 2}
+    portrait: {fileID: 0}
     side: 0
     text: Whole block knew you bought a ring, son. I made one call.
     sfx: {fileID: 0}
@@ -205,6 +227,7 @@ MonoBehaviour:
     jumpTo: -1
     endsDialogue: 0
   - speaker: {fileID: 11400000, guid: 9f1519e49fbe061409ac4cc6daeb31bb, type: 2}
+    portrait: {fileID: 0}
     side: 0
     text: Page two.
     sfx: {fileID: 0}
@@ -214,6 +237,7 @@ MonoBehaviour:
     jumpTo: -1
     endsDialogue: 0
   - speaker: {fileID: 11400000, guid: 9f1519e49fbe061409ac4cc6daeb31bb, type: 2}
+    portrait: {fileID: 0}
     side: 0
     text: That page is me.
     sfx: {fileID: 0}
@@ -223,6 +247,7 @@ MonoBehaviour:
     jumpTo: -1
     endsDialogue: 0
   - speaker: {fileID: 11400000, guid: 28e78786c33eeea40a2c9c60fc380edc, type: 2}
+    portrait: {fileID: 0}
     side: 1
     text: ...I saw it. On the porch.
     sfx: {fileID: 0}
@@ -232,6 +257,7 @@ MonoBehaviour:
     jumpTo: -1
     endsDialogue: 0
   - speaker: {fileID: 11400000, guid: 9f1519e49fbe061409ac4cc6daeb31bb, type: 2}
+    portrait: {fileID: 0}
     side: 0
     text: I know. You stopped on it.
     sfx: {fileID: 0}
@@ -241,6 +267,7 @@ MonoBehaviour:
     jumpTo: -1
     endsDialogue: 0
   - speaker: {fileID: 11400000, guid: 9f1519e49fbe061409ac4cc6daeb31bb, type: 2}
+    portrait: {fileID: 0}
     side: 0
     text: Her mother asked me to stop around here.
     sfx: {fileID: 0}
@@ -250,6 +277,7 @@ MonoBehaviour:
     jumpTo: -1
     endsDialogue: 0
   - speaker: {fileID: 11400000, guid: 9f1519e49fbe061409ac4cc6daeb31bb, type: 2}
+    portrait: {fileID: 0}
     side: 0
     text: I finished the page.
     sfx: {fileID: 0}
@@ -259,6 +287,7 @@ MonoBehaviour:
     jumpTo: -1
     endsDialogue: 0
   - speaker: {fileID: 11400000, guid: 9f1519e49fbe061409ac4cc6daeb31bb, type: 2}
+    portrait: {fileID: 0}
     side: 0
     text: ...
     sfx: {fileID: 0}
@@ -268,6 +297,7 @@ MonoBehaviour:
     jumpTo: -1
     endsDialogue: 0
   - speaker: {fileID: 11400000, guid: 9f1519e49fbe061409ac4cc6daeb31bb, type: 2}
+    portrait: {fileID: 0}
     side: 0
     text: I never had an alarm. Wouldn't have listened to one.
     sfx: {fileID: 0}
@@ -277,6 +307,7 @@ MonoBehaviour:
     jumpTo: -1
     endsDialogue: 0
   - speaker: {fileID: 11400000, guid: 9f1519e49fbe061409ac4cc6daeb31bb, type: 2}
+    portrait: {fileID: 0}
     side: 0
     text: You didn't beat my number, son.
     sfx: {fileID: 0}
@@ -286,6 +317,7 @@ MonoBehaviour:
     jumpTo: -1
     endsDialogue: 0
   - speaker: {fileID: 11400000, guid: 9f1519e49fbe061409ac4cc6daeb31bb, type: 2}
+    portrait: {fileID: 0}
     side: 0
     text: ...You didn't need to.
     sfx: {fileID: 0}
@@ -295,6 +327,7 @@ MonoBehaviour:
     jumpTo: -1
     endsDialogue: 0
   - speaker: {fileID: 0}
+    portrait: {fileID: 0}
     side: 0
     text: For the record, Mr. {PLAYER_NAME}, your winnings are yours, sir.
     sfx: {fileID: 0}
@@ -304,6 +337,7 @@ MonoBehaviour:
     jumpTo: -1
     endsDialogue: 0
   - speaker: {fileID: 0}
+    portrait: {fileID: 0}
     side: 0
     text: The Colonel insisted.
     sfx: {fileID: 0}
@@ -313,6 +347,7 @@ MonoBehaviour:
     jumpTo: -1
     endsDialogue: 0
   - speaker: {fileID: 11400000, guid: 9f1519e49fbe061409ac4cc6daeb31bb, type: 2}
+    portrait: {fileID: 0}
     side: 0
     text: Go home. You've got something to tell my daughter.
     sfx: {fileID: 0}
@@ -322,6 +357,7 @@ MonoBehaviour:
     jumpTo: -1
     endsDialogue: 0
   - speaker: {fileID: 11400000, guid: b3a7c74f928f7c640ad2deb9c26eda35, type: 2}
+    portrait: {fileID: -8457026429036653419, guid: eef466cf4f739454790883db66d2cadf, type: 3}
     side: 0
     text: ...
     sfx: {fileID: 0}
@@ -331,6 +367,7 @@ MonoBehaviour:
     jumpTo: -1
     endsDialogue: 0
   - speaker: {fileID: 11400000, guid: 28e78786c33eeea40a2c9c60fc380edc, type: 2}
+    portrait: {fileID: 0}
     side: 1
     text: ...Hey.
     sfx: {fileID: 0}
@@ -340,6 +377,7 @@ MonoBehaviour:
     jumpTo: -1
     endsDialogue: 0
   - speaker: {fileID: 11400000, guid: 28e78786c33eeea40a2c9c60fc380edc, type: 2}
+    portrait: {fileID: 0}
     side: 1
     text: So. Gravity-based investments.
     sfx: {fileID: 0}
@@ -349,6 +387,7 @@ MonoBehaviour:
     jumpTo: -1
     endsDialogue: 0
   - speaker: {fileID: 11400000, guid: b3a7c74f928f7c640ad2deb9c26eda35, type: 2}
+    portrait: {fileID: 0}
     side: 0
     text: ...Go on.
     sfx: {fileID: 0}
@@ -358,6 +397,7 @@ MonoBehaviour:
     jumpTo: 41
     endsDialogue: 0
   - speaker: {fileID: 11400000, guid: 28e78786c33eeea40a2c9c60fc380edc, type: 2}
+    portrait: {fileID: 0}
     side: 1
     text: So. The side project.
     sfx: {fileID: 0}
@@ -367,6 +407,7 @@ MonoBehaviour:
     jumpTo: -1
     endsDialogue: 0
   - speaker: {fileID: 11400000, guid: b3a7c74f928f7c640ad2deb9c26eda35, type: 2}
+    portrait: {fileID: -4250617486949865761, guid: 714bb63150af2674c94b8f9f0b990692, type: 3}
     side: 0
     text: ...The one with steps.
     sfx: {fileID: 0}
@@ -376,6 +417,7 @@ MonoBehaviour:
     jumpTo: 41
     endsDialogue: 0
   - speaker: {fileID: 11400000, guid: 28e78786c33eeea40a2c9c60fc380edc, type: 2}
+    portrait: {fileID: 0}
     side: 1
     text: So. About the NDA.
     sfx: {fileID: 0}
@@ -385,6 +427,7 @@ MonoBehaviour:
     jumpTo: -1
     endsDialogue: 0
   - speaker: {fileID: 11400000, guid: b3a7c74f928f7c640ad2deb9c26eda35, type: 2}
+    portrait: {fileID: -4250617486949865761, guid: 714bb63150af2674c94b8f9f0b990692, type: 3}
     side: 0
     text: ...Is it still classified?
     sfx: {fileID: 0}
@@ -394,6 +437,7 @@ MonoBehaviour:
     jumpTo: 41
     endsDialogue: 0
   - speaker: {fileID: 11400000, guid: 28e78786c33eeea40a2c9c60fc380edc, type: 2}
+    portrait: {fileID: 0}
     side: 1
     text: ...There's a machine. In the alley.
     sfx: {fileID: 0}
@@ -403,6 +447,7 @@ MonoBehaviour:
     jumpTo: -1
     endsDialogue: 0
   - speaker: {fileID: 11400000, guid: 28e78786c33eeea40a2c9c60fc380edc, type: 2}
+    portrait: {fileID: 0}
     side: 1
     text: I'll tell you all of it.
     sfx: {fileID: 0}
@@ -412,6 +457,7 @@ MonoBehaviour:
     jumpTo: -1
     endsDialogue: 0
   - speaker: {fileID: 11400000, guid: b3a7c74f928f7c640ad2deb9c26eda35, type: 2}
+    portrait: {fileID: 8367124127297669127, guid: 6fc8944e53da5ed4aa848d3de87103de, type: 3}
     side: 0
     text: ...You spent all that?
     sfx: {fileID: 0}
@@ -421,6 +467,7 @@ MonoBehaviour:
     jumpTo: -1
     endsDialogue: 0
   - speaker: {fileID: 11400000, guid: 28e78786c33eeea40a2c9c60fc380edc, type: 2}
+    portrait: {fileID: 0}
     side: 1
     text: ...And won it back. And then some.
     sfx: {fileID: 0}
@@ -430,6 +477,7 @@ MonoBehaviour:
     jumpTo: -1
     endsDialogue: 0
   - speaker: {fileID: 11400000, guid: b3a7c74f928f7c640ad2deb9c26eda35, type: 2}
+    portrait: {fileID: 0}
     side: 0
     text: ...Hm.
     sfx: {fileID: 0}
@@ -439,6 +487,7 @@ MonoBehaviour:
     jumpTo: -1
     endsDialogue: 0
   - speaker: {fileID: 11400000, guid: 28e78786c33eeea40a2c9c60fc380edc, type: 2}
+    portrait: {fileID: 0}
     side: 1
     text: Is 'hm' good?
     sfx: {fileID: 0}
@@ -448,6 +497,7 @@ MonoBehaviour:
     jumpTo: -1
     endsDialogue: 0
   - speaker: {fileID: 11400000, guid: b3a7c74f928f7c640ad2deb9c26eda35, type: 2}
+    portrait: {fileID: -4202654054756599965, guid: fdc9c2fe89dca74438c37755626be181, type: 3}
     side: 0
     text: You told me.
     sfx: {fileID: 0}
@@ -457,6 +507,7 @@ MonoBehaviour:
     jumpTo: -1
     endsDialogue: 0
   - speaker: {fileID: 11400000, guid: b3a7c74f928f7c640ad2deb9c26eda35, type: 2}
+    portrait: {fileID: -4202654054756599965, guid: fdc9c2fe89dca74438c37755626be181, type: 3}
     side: 0
     text: Took you long enough.
     sfx: {fileID: 0}
@@ -466,6 +517,7 @@ MonoBehaviour:
     jumpTo: -1
     endsDialogue: 0
   - speaker: {fileID: 11400000, guid: b3a7c74f928f7c640ad2deb9c26eda35, type: 2}
+    portrait: {fileID: 0}
     side: 0
     text: And Dad sent him.
     sfx: {fileID: 0}
@@ -475,6 +527,7 @@ MonoBehaviour:
     jumpTo: -1
     endsDialogue: 0
   - speaker: {fileID: 11400000, guid: 28e78786c33eeea40a2c9c60fc380edc, type: 2}
+    portrait: {fileID: 0}
     side: 1
     text: ...Yeah.
     sfx: {fileID: 0}
@@ -484,6 +537,7 @@ MonoBehaviour:
     jumpTo: -1
     endsDialogue: 0
   - speaker: {fileID: 11400000, guid: b3a7c74f928f7c640ad2deb9c26eda35, type: 2}
+    portrait: {fileID: 0}
     side: 0
     text: DAD.
     sfx: {fileID: 0}
@@ -493,6 +547,7 @@ MonoBehaviour:
     jumpTo: -1
     endsDialogue: 0
   - speaker: {fileID: 11400000, guid: 9f1519e49fbe061409ac4cc6daeb31bb, type: 2}
+    portrait: {fileID: 0}
     side: 0
     text: ...I'm coming.
     sfx: {fileID: 0}
@@ -502,6 +557,7 @@ MonoBehaviour:
     jumpTo: -1
     endsDialogue: 0
   - speaker: {fileID: 11400000, guid: b3a7c74f928f7c640ad2deb9c26eda35, type: 2}
+    portrait: {fileID: 8367124127297669127, guid: 6fc8944e53da5ed4aa848d3de87103de, type: 3}
     side: 0
     text: ...Dad. That's Mom's blanket.
     sfx: {fileID: 8300000, guid: e58a51f5180207648be63069f9aa1841, type: 3}
@@ -511,6 +567,7 @@ MonoBehaviour:
     jumpTo: -1
     endsDialogue: 0
   - speaker: {fileID: 11400000, guid: 9f1519e49fbe061409ac4cc6daeb31bb, type: 2}
+    portrait: {fileID: 0}
     side: 0
     text: I know whose blanket it is.
     sfx: {fileID: 0}
@@ -520,6 +577,7 @@ MonoBehaviour:
     jumpTo: -1
     endsDialogue: 0
   - speaker: {fileID: 11400000, guid: 9f1519e49fbe061409ac4cc6daeb31bb, type: 2}
+    portrait: {fileID: 0}
     side: 0
     text: Sit.
     sfx: {fileID: 0}
@@ -529,6 +587,7 @@ MonoBehaviour:
     jumpTo: -1
     endsDialogue: 0
   - speaker: {fileID: 11400000, guid: 9f1519e49fbe061409ac4cc6daeb31bb, type: 2}
+    portrait: {fileID: 0}
     side: 0
     text: Dinner. Sunday.
     sfx: {fileID: 8300000, guid: 91aae79fccf9d5a4291ea661bca03299, type: 3}
@@ -538,6 +597,7 @@ MonoBehaviour:
     jumpTo: -1
     endsDialogue: 0
   - speaker: {fileID: 11400000, guid: 28e78786c33eeea40a2c9c60fc380edc, type: 2}
+    portrait: {fileID: 0}
     side: 1
     text: ...Do I need a number?
     sfx: {fileID: 0}
@@ -547,6 +607,7 @@ MonoBehaviour:
     jumpTo: -1
     endsDialogue: 0
   - speaker: {fileID: 11400000, guid: 9f1519e49fbe061409ac4cc6daeb31bb, type: 2}
+    portrait: {fileID: 0}
     side: 0
     text: You need a shirt.
     sfx: {fileID: 0}
@@ -556,6 +617,7 @@ MonoBehaviour:
     jumpTo: -1
     endsDialogue: 0
   - speaker: {fileID: 11400000, guid: b3a7c74f928f7c640ad2deb9c26eda35, type: 2}
+    portrait: {fileID: -4202654054756599965, guid: fdc9c2fe89dca74438c37755626be181, type: 3}
     side: 0
     text: ...He left the door open.
     sfx: {fileID: 8300000, guid: b7d4e3925087b01408ad25dc2d3bf136, type: 3}
@@ -565,6 +627,7 @@ MonoBehaviour:
     jumpTo: -1
     endsDialogue: 0
   - speaker: {fileID: 11400000, guid: b3a7c74f928f7c640ad2deb9c26eda35, type: 2}
+    portrait: {fileID: -4202654054756599965, guid: fdc9c2fe89dca74438c37755626be181, type: 3}
     side: 0
     text: He gave you her chair.
     sfx: {fileID: 0}
@@ -574,6 +637,7 @@ MonoBehaviour:
     jumpTo: -1
     endsDialogue: 0
   - speaker: {fileID: 11400000, guid: 28e78786c33eeea40a2c9c60fc380edc, type: 2}
+    portrait: {fileID: 0}
     side: 1
     text: ...Is that good?
     sfx: {fileID: 0}
@@ -583,6 +647,7 @@ MonoBehaviour:
     jumpTo: -1
     endsDialogue: 0
   - speaker: {fileID: 11400000, guid: b3a7c74f928f7c640ad2deb9c26eda35, type: 2}
+    portrait: {fileID: -4250617486949865761, guid: 714bb63150af2674c94b8f9f0b990692, type: 3}
     side: 0
     text: That's a 'yes' on the porch.
     sfx: {fileID: 0}
@@ -592,6 +657,7 @@ MonoBehaviour:
     jumpTo: -1
     endsDialogue: 0
   - speaker: {fileID: 11400000, guid: 996aacb2adb2ad744a552ff42aebbf49, type: 2}
+    portrait: {fileID: 0}
     side: 0
     text: HE GOT THE CHAIR.
     sfx: {fileID: 8300000, guid: 33434f86cd1f8b947ade1ec54d41b482, type: 3}
@@ -601,6 +667,7 @@ MonoBehaviour:
     jumpTo: -1
     endsDialogue: 0
   - speaker: {fileID: 11400000, guid: 997d98ea0d47a134f9234a3e8ea354a6, type: 2}
+    portrait: {fileID: 0}
     side: 0
     text: I SAW.
     sfx: {fileID: 0}
@@ -610,6 +677,7 @@ MonoBehaviour:
     jumpTo: -1
     endsDialogue: 0
   - speaker: {fileID: 11400000, guid: 28e78786c33eeea40a2c9c60fc380edc, type: 2}
+    portrait: {fileID: 0}
     side: 1
     text: ...I can hear you, y'know.
     sfx: {fileID: 0}

@@ -12,10 +12,13 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 34d21a5dc8ac0a04e87754020aca97df, type: 3}
   m_Name: Chapter4
   m_EditorClassIdentifier: Assembly-CSharp::DialogueAsset
+  chapterLabel: Chapter 4
+  chapterTitle: The Call
   music: {fileID: 8300000, guid: 660230ab4f16aa8448dade11fb8fb44d, type: 3}
   ambience: {fileID: 8300000, guid: 471b728bcb2205d4f8d62ea272aee2ab, type: 3}
   lines:
   - speaker: {fileID: 0}
+    portrait: {fileID: 0}
     side: 0
     text: Mr. {PLAYER_NAME}. How was dinner?
     sfx: {fileID: 0}
@@ -25,6 +28,7 @@ MonoBehaviour:
     jumpTo: -1
     endsDialogue: 0
   - speaker: {fileID: 11400000, guid: 28e78786c33eeea40a2c9c60fc380edc, type: 2}
+    portrait: {fileID: 0}
     side: 1
     text: He said 'hm.'
     sfx: {fileID: 0}
@@ -34,6 +38,7 @@ MonoBehaviour:
     jumpTo: -1
     endsDialogue: 0
   - speaker: {fileID: 0}
+    portrait: {fileID: 0}
     side: 0
     text: From the Colonel, sir, that's practically a parade.
     sfx: {fileID: 0}
@@ -43,6 +48,7 @@ MonoBehaviour:
     jumpTo: -1
     endsDialogue: 0
   - speaker: {fileID: 11400000, guid: 28e78786c33eeea40a2c9c60fc380edc, type: 2}
+    portrait: {fileID: 0}
     side: 1
     text: ...I lied to him.
     sfx: {fileID: 0}
@@ -52,6 +58,7 @@ MonoBehaviour:
     jumpTo: -1
     endsDialogue: 0
   - speaker: {fileID: 0}
+    portrait: {fileID: 0}
     side: 0
     text: Most people do, sir. At dinner.
     sfx: {fileID: 0}
@@ -61,6 +68,7 @@ MonoBehaviour:
     jumpTo: -1
     endsDialogue: 0
   - speaker: {fileID: 11400000, guid: 28e78786c33eeea40a2c9c60fc380edc, type: 2}
+    portrait: {fileID: 0}
     side: 1
     text: ...I lied to her, too.
     sfx: {fileID: 0}
@@ -70,6 +78,7 @@ MonoBehaviour:
     jumpTo: -1
     endsDialogue: 0
   - speaker: {fileID: 0}
+    portrait: {fileID: 0}
     side: 0
     text: ...
     sfx: {fileID: 0}
@@ -79,6 +88,7 @@ MonoBehaviour:
     jumpTo: -1
     endsDialogue: 0
   - speaker: {fileID: 0}
+    portrait: {fileID: 0}
     side: 0
     text: No alarm today, sir?
     sfx: {fileID: 0}
@@ -88,6 +98,7 @@ MonoBehaviour:
     jumpTo: -1
     endsDialogue: 0
   - speaker: {fileID: 11400000, guid: 28e78786c33eeea40a2c9c60fc380edc, type: 2}
+    portrait: {fileID: 0}
     side: 1
     text: ...
     sfx: {fileID: 0}
@@ -97,6 +108,7 @@ MonoBehaviour:
     jumpTo: -1
     endsDialogue: 0
   - speaker: {fileID: 0}
+    portrait: {fileID: 0}
     side: 0
     text: Ten dollars, sir.
     sfx: {fileID: 0}

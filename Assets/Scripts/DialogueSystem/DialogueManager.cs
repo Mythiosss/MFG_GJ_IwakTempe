@@ -12,31 +12,44 @@ public class DialogueManager : MonoBehaviour
     [SerializeField] private AudioSource musicSource;
     [SerializeField] private AudioSource ambienceSource;
     [SerializeField] private AudioSource sfxSource;
+    [SerializeField] private ScreenFade fade;
+    [SerializeField] private float ambienceFadeIn = 2f;
 
     [SerializeField] private AudioClip advanceSound;
     [SerializeField] private AudioClip selectSound;
     [SerializeField] private AudioClip confirmSound;
 
     private DialogueUI ui;
+    private float ambienceVolume;
+    private Coroutine audioIntro;
 
     private void Awake()
     {
         Instance = this;
         ui = GetComponent<DialogueUI>();
+        ambienceVolume = ambienceSource.volume;
     }
 
     public void StartDialogue(DialogueAsset asset)
     {
         if (IsRunning || asset == null || asset.lines.Length == 0) return;
-        StartCoroutine(Run(asset));
+        StartCoroutine(Run(asset, false));
     }
 
-    private IEnumerator Run(DialogueAsset asset)
+    // fades in from black with the chapter card first, and back to black at the end
+    public void PlayScene(DialogueAsset asset)
+    {
+        if (IsRunning || asset == null || asset.lines.Length == 0) return;
+        StartCoroutine(Run(asset, true));
+    }
+
+    private IEnumerator Run(DialogueAsset asset, bool scene)
     {
         IsRunning = true;
+        if (audioIntro != null) StopCoroutine(audioIntro);
+        audioIntro = StartCoroutine(AudioIntro(asset));
         ui.SetVisible(true);
-        PlayLoop(musicSource, asset.music);
-        PlayLoop(ambienceSource, asset.ambience);
+        if (scene) yield return fade.FadeIn(asset.chapterLabel, asset.chapterTitle);
 
         int index = 0;
 
@@ -105,10 +118,34 @@ public class DialogueManager : MonoBehaviour
             }
         }
 
+        if (scene) yield return fade.FadeOut();
+
         ui.SetVisible(false);
+        if (audioIntro != null) StopCoroutine(audioIntro);
         musicSource.Stop();
         ambienceSource.Stop();
         IsRunning = false;
+    }
+
+    // ambience fades in first, the song starts once it is done so its intro isn't lost
+    private IEnumerator AudioIntro(DialogueAsset asset)
+    {
+        musicSource.Stop();
+        PlayLoop(ambienceSource, asset.ambience);
+
+        if (asset.ambience != null)
+        {
+            for (float t = 0f; t < ambienceFadeIn; t += Time.unscaledDeltaTime)
+            {
+                // cubed so it sounds even to the ear instead of jumping in early
+                float p = t / ambienceFadeIn;
+                ambienceSource.volume = ambienceVolume * p * p * p;
+                yield return null;
+            }
+            ambienceSource.volume = ambienceVolume;
+        }
+
+        PlayLoop(musicSource, asset.music);
     }
 
     private void PlayUi(AudioClip clip)

@@ -8,7 +8,7 @@ public class DialogueTrigger : MonoBehaviour
     private void Start()
     {
         if (startOnLoad && DialogueManager.Instance != null)
-            DialogueManager.Instance.StartDialogue(dialogue);
+            DialogueManager.Instance.PlayScene(dialogue);
     }
 
     private void Update()
