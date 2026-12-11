@@ -68,6 +68,12 @@ public class Upgrademanager : MonoBehaviour
 
     public bool Buy(Upgradetipe type)
     {
+        /*if (Daymanager.Paus)
+        {
+            return;
+        }*/
+        if (Daymanager.Paus) return false;
+
         if (!Buyable(type)) return false;
         if (!CurrencyManager.Instance.TrySpend(Getcost(type))) return false;
 

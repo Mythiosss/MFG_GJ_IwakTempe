@@ -13,7 +13,6 @@ public class DialogueManager : MonoBehaviour
     [SerializeField] private AudioSource ambienceSource;
     [SerializeField] private AudioSource sfxSource;
 
-    [Header("UI Sounds")]
     [SerializeField] private AudioClip advanceSound;
     [SerializeField] private AudioClip selectSound;
     [SerializeField] private AudioClip confirmSound;

@@ -30,6 +30,10 @@ public class GachaManager : MonoBehaviour
 
     void Update()
     {
+        if (Daymanager.Paus)
+        {
+            return;
+        }
         if (Upgrademanager.Instance == null || !Upgrademanager.Instance.Autorunning) return;
 
         autoTimer += Time.deltaTime * Upgrademanager.Instance.Autorate;
@@ -52,6 +56,12 @@ public class GachaManager : MonoBehaviour
 
     public void Roll()
     {
+        if (Daymanager.Paus)
+        {
+            return;
+        }
+
+
         if (Selected == null) return;
         if (!CurrencyManager.Instance.TrySpend(Selected.cost)) return;
 
@@ -80,6 +90,10 @@ public class GachaManager : MonoBehaviour
 
     public void UpgradeLuck(GachaTier t)
     {
+        if (Daymanager.Paus)
+        {
+            return;
+        }
         int lv = GetLuck(t);
         if (lv >= t.maxLevel) return;
         if (!CurrencyManager.Instance.TrySpend(t.LuckUpgradeCost(lv))) return;
