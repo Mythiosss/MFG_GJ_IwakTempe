@@ -31,11 +31,12 @@ public class Upgrademanager : MonoBehaviour
             return;
         }
         Instance = this;
+        Autoon = SaveSystem.Data.autoOn;
     }
-    public int Getlevel(Upgradetipe type) => PlayerPrefs.GetInt("up_" + type, 0);
+
+    public int Getlevel(Upgradetipe type) => SaveSystem.Data.GetUpgrade((int)type);
 
     public int Getmaxlvl(Upgradetipe type) => type == Upgradetipe.AutoDrop ? 1 : Maxlvl;
-
 
     public bool Autodrop => Getlevel(Upgradetipe.AutoDrop) > 0;
 
@@ -59,6 +60,7 @@ public class Upgrademanager : MonoBehaviour
         }
         return PBuyspeed * (level + 1);
     }
+
     public bool Buyable(Upgradetipe type)
     {
         if (Ismax(type)) return false;
@@ -77,22 +79,24 @@ public class Upgrademanager : MonoBehaviour
         if (!Buyable(type)) return false;
         if (!CurrencyManager.Instance.TrySpend(Getcost(type))) return false;
 
-        PlayerPrefs.SetInt("up_" + type, Getlevel(type) + 1);
-        PlayerPrefs.Save();
+        SaveSystem.Data.SetUpgrade((int)type, Getlevel(type) + 1);
+        SaveSystem.Write();
         Onchanged?.Invoke();
         return true;
     }
 
-
     public float Dropspeedmult => Dropspeeat(Getlevel(Upgradetipe.DropSpeed));
     public int Rollsperclick => Rollsat(Getlevel(Upgradetipe.Rollsperclick));
     public float Autorate => Rateat(Getlevel(Upgradetipe.BuySpeed));
-    float Dropspeeat(int level) => 1f + Dropspeedperlevel * level;
 
+    float Dropspeeat(int level) => 1f + Dropspeedperlevel * level;
     int Rollsat(int level) => 1 + level / Levelsperextraroll;
     float Rateat(int Boughtlevel) => (Baseautorate + Buyspeedperlevel * Boughtlevel) * Dropspeedmult;
+
     public void Setauto(bool on)
     {
         Autoon = on;
+        SaveSystem.Data.autoOn = on;
+        SaveSystem.Write();
     }
 }

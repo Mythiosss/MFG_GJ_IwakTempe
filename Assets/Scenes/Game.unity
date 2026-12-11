@@ -15557,6 +15557,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::CurrencyManager
   startingCoins: 500
+  saveInterval: 1
 --- !u!114 &1769722201
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -15601,8 +15602,8 @@ MonoBehaviour:
   gachaManager: {fileID: 1769722199}
   Chapter:
   - {fileID: 11400000, guid: 2cc2c9a553b22b845b1f58916b832c06, type: 2}
-  - {fileID: 11400000, guid: 2e6a8b0de5b82d440a3e2ba73439762a, type: 2}
-  - {fileID: 11400000, guid: 16369eed23d048d4295ec7f2b294d455, type: 2}
+  - {fileID: 11400000, guid: d333dba3dd0477c4c9e6bb3d64946c83, type: 2}
+  - {fileID: 11400000, guid: d333dba3dd0477c4c9e6bb3d64946c83, type: 2}
   Daytarget: f82a0000a861000060ea0000
   tiername:
   - BRONZE
@@ -16053,22 +16054,6 @@ PrefabInstance:
       propertyPath: m_AnchorMax.y
       value: 0
       objectReference: {fileID: 0}
-    - target: {fileID: -348328058154061460, guid: aac8d50be314bda4986c0541c05faa61, type: 3}
-      propertyPath: m_AnchorMin.x
-      value: 0
-      objectReference: {fileID: 0}
-    - target: {fileID: -348328058154061460, guid: aac8d50be314bda4986c0541c05faa61, type: 3}
-      propertyPath: m_AnchorMin.y
-      value: 0
-      objectReference: {fileID: 0}
-    - target: {fileID: -348328058154061460, guid: aac8d50be314bda4986c0541c05faa61, type: 3}
-      propertyPath: m_SizeDelta.x
-      value: 0
-      objectReference: {fileID: 0}
-    - target: {fileID: -348328058154061460, guid: aac8d50be314bda4986c0541c05faa61, type: 3}
-      propertyPath: m_SizeDelta.y
-      value: 0
-      objectReference: {fileID: 0}
     - target: {fileID: 3187877327259843749, guid: aac8d50be314bda4986c0541c05faa61, type: 3}
       propertyPath: m_LocalPosition.x
       value: 379.10785
@@ -16115,22 +16100,6 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 5952720194343759554, guid: aac8d50be314bda4986c0541c05faa61, type: 3}
       propertyPath: m_AnchorMax.y
-      value: 0
-      objectReference: {fileID: 0}
-    - target: {fileID: 5952720194343759554, guid: aac8d50be314bda4986c0541c05faa61, type: 3}
-      propertyPath: m_AnchorMin.x
-      value: 0
-      objectReference: {fileID: 0}
-    - target: {fileID: 5952720194343759554, guid: aac8d50be314bda4986c0541c05faa61, type: 3}
-      propertyPath: m_AnchorMin.y
-      value: 0
-      objectReference: {fileID: 0}
-    - target: {fileID: 5952720194343759554, guid: aac8d50be314bda4986c0541c05faa61, type: 3}
-      propertyPath: m_SizeDelta.x
-      value: 0
-      objectReference: {fileID: 0}
-    - target: {fileID: 5952720194343759554, guid: aac8d50be314bda4986c0541c05faa61, type: 3}
-      propertyPath: m_SizeDelta.y
       value: 0
       objectReference: {fileID: 0}
     m_RemovedComponents: []
@@ -19419,6 +19388,7 @@ GameObject:
 SceneRoots:
   m_ObjectHideFlags: 0
   m_Roots:
+  - {fileID: 1798236413}
   - {fileID: 479559017}
   - {fileID: 773869276}
   - {fileID: 806462382}
@@ -19426,4 +19396,3 @@ SceneRoots:
   - {fileID: 1769722202}
   - {fileID: 1080616324}
   - {fileID: 1787324000}
-  - {fileID: 1798236413}
