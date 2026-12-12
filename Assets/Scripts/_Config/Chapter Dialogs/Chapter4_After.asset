@@ -88,7 +88,7 @@ MonoBehaviour:
     jumpTo: -1
     endsDialogue: 0
   - speaker: {fileID: 11400000, guid: b3a7c74f928f7c640ad2deb9c26eda35, type: 2}
-    portrait: {fileID: -8457026429036653419, guid: eef466cf4f739454790883db66d2cadf, type: 3}
+    portrait: {fileID: 2682571820750839087, guid: b2e8eda64a93b7f4980e0b2f89528984, type: 3}
     side: 0
     text: I made a banner.
     sfx: {fileID: 0}
@@ -98,7 +98,7 @@ MonoBehaviour:
     jumpTo: -1
     endsDialogue: 0
   - speaker: {fileID: 11400000, guid: b3a7c74f928f7c640ad2deb9c26eda35, type: 2}
-    portrait: {fileID: -8457026429036653419, guid: eef466cf4f739454790883db66d2cadf, type: 3}
+    portrait: {fileID: 2682571820750839087, guid: b2e8eda64a93b7f4980e0b2f89528984, type: 3}
     side: 0
     text: He sat under it till one.
     sfx: {fileID: 0}
@@ -118,7 +118,7 @@ MonoBehaviour:
     jumpTo: -1
     endsDialogue: 0
   - speaker: {fileID: 11400000, guid: b3a7c74f928f7c640ad2deb9c26eda35, type: 2}
-    portrait: {fileID: -8457026429036653419, guid: eef466cf4f739454790883db66d2cadf, type: 3}
+    portrait: {fileID: 2682571820750839087, guid: b2e8eda64a93b7f4980e0b2f89528984, type: 3}
     side: 0
     text: Where were you?
     sfx: {fileID: 0}
@@ -137,7 +137,7 @@ MonoBehaviour:
     jumpTo: -1
     endsDialogue: 0
   - speaker: {fileID: 11400000, guid: b3a7c74f928f7c640ad2deb9c26eda35, type: 2}
-    portrait: {fileID: 0}
+    portrait: {fileID: 2682571820750839087, guid: b2e8eda64a93b7f4980e0b2f89528984, type: 3}
     side: 0
     text: Your light was off. All night.
     sfx: {fileID: 0}
@@ -147,7 +147,7 @@ MonoBehaviour:
     jumpTo: -1
     endsDialogue: 0
   - speaker: {fileID: 11400000, guid: b3a7c74f928f7c640ad2deb9c26eda35, type: 2}
-    portrait: {fileID: -8457026429036653419, guid: eef466cf4f739454790883db66d2cadf, type: 3}
+    portrait: {fileID: 2682571820750839087, guid: b2e8eda64a93b7f4980e0b2f89528984, type: 3}
     side: 0
     text: It's never off.
     sfx: {fileID: 0}
@@ -157,7 +157,7 @@ MonoBehaviour:
     jumpTo: 17
     endsDialogue: 0
   - speaker: {fileID: 11400000, guid: b3a7c74f928f7c640ad2deb9c26eda35, type: 2}
-    portrait: {fileID: -8457026429036653419, guid: eef466cf4f739454790883db66d2cadf, type: 3}
+    portrait: {fileID: 2682571820750839087, guid: b2e8eda64a93b7f4980e0b2f89528984, type: 3}
     side: 0
     text: ...Okay.
     sfx: {fileID: 0}
@@ -167,7 +167,7 @@ MonoBehaviour:
     jumpTo: 17
     endsDialogue: 0
   - speaker: {fileID: 11400000, guid: b3a7c74f928f7c640ad2deb9c26eda35, type: 2}
-    portrait: {fileID: 0}
+    portrait: {fileID: 2682571820750839087, guid: b2e8eda64a93b7f4980e0b2f89528984, type: 3}
     side: 0
     text: Then don't.
     sfx: {fileID: 0}
@@ -187,7 +187,7 @@ MonoBehaviour:
     jumpTo: -1
     endsDialogue: 0
   - speaker: {fileID: 11400000, guid: b3a7c74f928f7c640ad2deb9c26eda35, type: 2}
-    portrait: {fileID: -8457026429036653419, guid: eef466cf4f739454790883db66d2cadf, type: 3}
+    portrait: {fileID: 2682571820750839087, guid: b2e8eda64a93b7f4980e0b2f89528984, type: 3}
     side: 0
     text: ...Later.
     sfx: {fileID: 0}
@@ -197,7 +197,7 @@ MonoBehaviour:
     jumpTo: 17
     endsDialogue: 0
   - speaker: {fileID: 11400000, guid: b3a7c74f928f7c640ad2deb9c26eda35, type: 2}
-    portrait: {fileID: -8457026429036653419, guid: eef466cf4f739454790883db66d2cadf, type: 3}
+    portrait: {fileID: 2682571820750839087, guid: b2e8eda64a93b7f4980e0b2f89528984, type: 3}
     side: 0
     text: He didn't even get mad.
     sfx: {fileID: 0}
@@ -207,7 +207,7 @@ MonoBehaviour:
     jumpTo: -1
     endsDialogue: 0
   - speaker: {fileID: 11400000, guid: b3a7c74f928f7c640ad2deb9c26eda35, type: 2}
-    portrait: {fileID: -8457026429036653419, guid: eef466cf4f739454790883db66d2cadf, type: 3}
+    portrait: {fileID: 2682571820750839087, guid: b2e8eda64a93b7f4980e0b2f89528984, type: 3}
     side: 0
     text: He just said, 'Figured.'
     sfx: {fileID: 0}
@@ -217,7 +217,7 @@ MonoBehaviour:
     jumpTo: -1
     endsDialogue: 0
   - speaker: {fileID: 11400000, guid: b3a7c74f928f7c640ad2deb9c26eda35, type: 2}
-    portrait: {fileID: 0}
+    portrait: {fileID: -1378431463009059335, guid: 53005d3c7dd8a9041be9bd27a1bda799, type: 3}
     side: 0
     text: That's worse. You know that's worse.
     sfx: {fileID: 0}
