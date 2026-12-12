@@ -1,11 +1,14 @@
 using UnityEngine;
+using UnityEngine.UI;
 
 public class TierPoolUI : MonoBehaviour
 {
-    [SerializeField] GachaManager manager;
-    [SerializeField] Transform cardParent;
-    [SerializeField] GachaTierCardView cardPrefab;
-    [SerializeField] GameObject[] upgradeCards;
+    [SerializeField] private GachaManager manager;
+    [SerializeField] private Transform cardParent;
+    [SerializeField] private GachaTierCardView cardPrefab;
+    [SerializeField] private GameObject[] upgradeCards;
+    [SerializeField] private Button tierPollButton;
+     [SerializeField] private Button upgradeButton;
 
     GachaTierCardView[] cards;
 
@@ -32,6 +35,8 @@ public class TierPoolUI : MonoBehaviour
         SetTierCards(true);
         SetUpgradeCards(false);
         Refresh();
+        tierPollButton.interactable = false;
+        upgradeButton.interactable = true;
     }
 
     public void ShowUpgrade()
@@ -39,6 +44,8 @@ public class TierPoolUI : MonoBehaviour
         isUnlocked = false;
         SetTierCards(false);
         SetUpgradeCards(true);
+        tierPollButton.interactable = true;
+        upgradeButton.interactable = false;
     }
 
     void SetTierCards(bool active)

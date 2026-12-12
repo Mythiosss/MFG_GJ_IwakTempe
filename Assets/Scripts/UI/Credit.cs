@@ -7,7 +7,7 @@ using UnityEngine.EventSystems;
 using UnityEngine.SceneManagement;
 using UnityEngine.UI;
 
-public class CreditsScroller : MonoBehaviour, IPointerDownHandler, IPointerUpHandler
+public class Credit : MonoBehaviour, IPointerDownHandler, IPointerUpHandler
 {
     [System.Serializable]
     public class CreditEntry
