@@ -9,6 +9,8 @@ public class TierPoolUI : MonoBehaviour
 
     GachaTierCardView[] cards;
 
+    private bool isUnlocked;
+
     void Start()
     {
         cards = new GachaTierCardView[manager.Tiers.Count];
@@ -26,6 +28,7 @@ public class TierPoolUI : MonoBehaviour
 
     public void ShowTierPool()
     {
+        isUnlocked = true;
         SetTierCards(true);
         SetUpgradeCards(false);
         Refresh();
@@ -33,6 +36,7 @@ public class TierPoolUI : MonoBehaviour
 
     public void ShowUpgrade()
     {
+        isUnlocked = false;
         SetTierCards(false);
         SetUpgradeCards(true);
     }
@@ -52,6 +56,12 @@ public class TierPoolUI : MonoBehaviour
     void Refresh()
     {
         for (int i = 0; i < cards.Length; i++)
-            cards[i].Refresh(manager, manager.Tiers[i]);
+        {
+            GachaTier tier = manager.Tiers[i];
+            bool canShow = isUnlocked && manager.CurrentDay >= tier.unlockDay;
+            cards[i].gameObject.SetActive(canShow);
+            if (canShow)
+                cards[i].Refresh(manager, tier);
+        }
     }
 }

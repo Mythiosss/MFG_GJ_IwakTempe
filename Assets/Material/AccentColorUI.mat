@@ -64,7 +64,7 @@ Material:
     - _UIMaskSoftnessY: 1
     - _ZWrite: 0
     m_Colors:
-    - _AccentColor: {r: 1, g: 0.8235294, b: 0.24705882, a: 1}
+    - _AccentColor: {r: 0.9098039, g: 0.41960785, b: 1, a: 1}
     - _ClipRect: {r: 0, g: 0, b: 0, a: 0}
     - _Color: {r: 1, g: 1, b: 1, a: 1}
     - _RendererColor: {r: 1, g: 1, b: 1, a: 1}
