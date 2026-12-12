@@ -19,8 +19,10 @@ MonoBehaviour:
     talk: {fileID: 7416403066692891839, guid: 8f24fdec7e68f6a4c901784d75202aae, type: 3}
   - idle: {fileID: -4202654054756599965, guid: fdc9c2fe89dca74438c37755626be181, type: 3}
     talk: {fileID: -6882880779361033393, guid: e54c2e1f1d1856242a9a6870c6e0db19, type: 3}
-  - idle: {fileID: -1378431463009059335, guid: 53005d3c7dd8a9041be9bd27a1bda799, type: 3}
-    talk: {fileID: -149383996460357784, guid: fd5e4419e8739c542ae9d48b6221f8aa, type: 3}
+  - idle: {fileID: 2085739521544943366, guid: be2b8c259a0df7b48a71872a812ac6ef, type: 3}
+    talk: {fileID: -3724792193955282145, guid: 9213bb85618ebee4faeea603300eb430, type: 3}
+  - idle: {fileID: -8478267002247346137, guid: 13d40fc4e275ecb4b821da29e8f4aba1, type: 3}
+    talk: {fileID: -4494259871018394594, guid: b1d8bf0b275ad644facc39996a8e1a3a, type: 3}
   voice: {fileID: 8300000, guid: 9b7df07d74ce46a498e7eb53a0daa8a7, type: 3}
   voicePitch: {x: 0.97, y: 1.1}
   accentColor: {r: 1, g: 0.56078434, b: 0.6392157, a: 1}

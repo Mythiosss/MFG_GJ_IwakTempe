@@ -1,10 +1,10 @@
 fileFormatVersion: 2
-guid: 53005d3c7dd8a9041be9bd27a1bda799
+guid: be2b8c259a0df7b48a71872a812ac6ef
 TextureImporter:
   internalIDToNameTable:
   - first:
-      213: -1378431463009059335
-    second: Polite_cool_deafauit_0
+      213: 2085739521544943366
+    second: alice_Polite_cool_deafauit_0
   externalObjects: {}
   serializedVersion: 13
   mipmaps:
@@ -113,13 +113,13 @@ TextureImporter:
     serializedVersion: 2
     sprites:
     - serializedVersion: 2
-      name: Polite_cool_deafauit_0
+      name: alice_Polite_cool_deafauit_0
       rect:
         serializedVersion: 2
-        x: 0
+        x: 347
         y: 0
-        width: 1536
-        height: 2048
+        width: 842
+        height: 1862
       alignment: 0
       pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -128,8 +128,8 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: -1
       bones: []
-      spriteID: 9fd7f1c33e3dedce0800000000000000
-      internalID: -1378431463009059335
+      spriteID: 607fdab4b0902fc10800000000000000
+      internalID: 2085739521544943366
       vertices: []
       indices: 
       edges: []
@@ -148,7 +148,7 @@ TextureImporter:
     spriteCustomMetadata:
       entries: []
     nameFileIdTable:
-      Polite_cool_deafauit_0: -1378431463009059335
+      alice_Polite_cool_deafauit_0: 2085739521544943366
   mipmapLimitGroupName: 
   pSDRemoveMatte: 0
   userData: 
