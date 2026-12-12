@@ -17,42 +17,46 @@ public class GachaTierCardView : MonoBehaviour
     GachaManager manager;
     GachaTier tier;
 
-    public void Refresh(GachaManager mgr, GachaTier t)
+    public void Refresh(GachaManager gachaManager, GachaTier gachaTier)
     {
-        manager = mgr;
-        tier = t;
+        manager = gachaManager;
+        tier = gachaTier;
 
-        int luck = mgr.GetLuck(t);
-        bool open = mgr.IsTierUnlocked(t);
-        bool selected = open && mgr.Selected == t;
-        bool hasLuck = open && t.maxLevel > 0;
-        bool maxed = luck >= t.maxLevel;
+        bool dayMatch = gachaManager.CurrentDay >= gachaTier.unlockDay;
+        gameObject.SetActive(dayMatch);
+        if (!dayMatch) return;
 
-        titleText.text = t.tierName;
-        costText.text = t.cost <= 0 ? "Free" : CurrencyUI.Money(t.cost);
+        int luck = gachaManager.GetLuck(gachaTier);
+        bool open = gachaManager.IsTierUnlocked(gachaTier);
+        bool selected = open && gachaManager.Selected == gachaTier;
+        bool hasLuck = open && gachaTier.maxLevel > 0;
+        bool maxed = luck >= gachaTier.maxLevel;
+
+        titleText.text = gachaTier.tierName;
+        costText.text = gachaTier.cost <= 0 ? "Free" : CurrencyUI.Money(gachaTier.cost);
 
         for (int i = chipParent.childCount - 1; i >= 0; i--)
         {
             Destroy(chipParent.GetChild(i).gameObject);
         }
 
-        foreach (var e in t.entries)
+        foreach (var e in gachaTier.entries)
         {
             if (e.ball == null) continue;
-            Instantiate(chipPrefab, chipParent).Setup(e, t.Value(e.ball, mgr.CurrentDay), t.GetChance(e, luck), t.IsUnlocked(e, luck));
+            Instantiate(chipPrefab, chipParent).Setup(e, gachaTier.Value(e.ball, gachaManager.CurrentDay), gachaTier.GetChance(e, luck), gachaTier.IsUnlocked(e, luck));
         }
 
         group.alpha = open ? 1f : 0.5f;
 
         if (!open)
         {
-            infoText.text = mgr.CurrentDay < t.unlockDay
-                ? "Unlocks on Day " + t.unlockDay
-                : "Reach " + CurrencyUI.Money(t.unlockMoney);
+            infoText.text = gachaManager.CurrentDay < gachaTier.unlockDay
+                ? "Unlocks on Day " + gachaTier.unlockDay
+                : "Reach " + CurrencyUI.Money(gachaTier.unlockMoney);
         }
-        else if (t.maxLevel > 0)
+        else if (gachaTier.maxLevel > 0)
         {
-            infoText.text = "Lv " + luck + "/" + t.maxLevel;
+            infoText.text = "Lv " + luck + "/" + gachaTier.maxLevel;
         }
         else
         {
@@ -64,7 +68,7 @@ public class GachaTierCardView : MonoBehaviour
 
         luckButton.gameObject.SetActive(hasLuck);
         luckButton.interactable = !maxed;
-        luckButtonText.text = maxed ? "MAX" : CurrencyUI.Money(t.LuckUpgradeCost(luck));
+        luckButtonText.text = maxed ? "MAX" : CurrencyUI.Money(gachaTier.LuckUpgradeCost(luck));
     }
 
     public void OnSelectClicked()
