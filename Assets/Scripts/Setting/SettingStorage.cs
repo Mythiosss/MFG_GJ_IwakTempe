@@ -59,11 +59,18 @@ public static class SettingStorage
     public static void ApplyAudio(SettingsData d)
     {
         if (mixer == null) mixer = Resources.Load<AudioMixer>(MixerPath);
-        if (mixer == null) return;
+        if (mixer == null)
+        {
+            Debug.LogError("MainMixer tidak ditemukan di Resources!");
+            return;
+        }
 
-        mixer.SetFloat(MasterParam, ToDecibel(d.master));
-        mixer.SetFloat(MusicParam, ToDecibel(d.music));
-        mixer.SetFloat(SfxParam, ToDecibel(d.sfx));
+        bool a = mixer.SetFloat(MasterParam, ToDecibel(d.master));
+        bool b = mixer.SetFloat(MusicParam, ToDecibel(d.music));
+        bool c = mixer.SetFloat(SfxParam, ToDecibel(d.sfx));
+
+        if (!(a && b && c))
+            Debug.LogWarning($"SetFloat gagal: master={a}, music={b}, sfx={c} (cek exposed parameter)");
     }
 
     public static void ApplyGraphics(SettingsData d)

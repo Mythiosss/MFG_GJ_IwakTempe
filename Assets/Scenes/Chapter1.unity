@@ -190,6 +190,18 @@ PrefabInstance:
       propertyPath: m_SizeDelta.x
       value: 0
       objectReference: {fileID: 0}
+    - target: {fileID: -4957410258032733457, guid: aac8d50be314bda4986c0541c05faa61, type: 3}
+      propertyPath: OutputAudioMixerGroup
+      value: 
+      objectReference: {fileID: 6256177553681544847, guid: 5ee60c6d41c519446a6043e64fef416c, type: 2}
+    - target: {fileID: -3281744738737722528, guid: aac8d50be314bda4986c0541c05faa61, type: 3}
+      propertyPath: OutputAudioMixerGroup
+      value: 
+      objectReference: {fileID: 4595776125817950572, guid: 5ee60c6d41c519446a6043e64fef416c, type: 2}
+    - target: {fileID: -1071910323354315938, guid: aac8d50be314bda4986c0541c05faa61, type: 3}
+      propertyPath: OutputAudioMixerGroup
+      value: 
+      objectReference: {fileID: 4595776125817950572, guid: 5ee60c6d41c519446a6043e64fef416c, type: 2}
     - target: {fileID: -348328058154061460, guid: aac8d50be314bda4986c0541c05faa61, type: 3}
       propertyPath: m_AnchorMax.x
       value: 0
@@ -382,6 +394,10 @@ PrefabInstance:
       propertyPath: m_SizeDelta.y
       value: 0
       objectReference: {fileID: 0}
+    - target: {fileID: 7640625103045062840, guid: aac8d50be314bda4986c0541c05faa61, type: 3}
+      propertyPath: OutputAudioMixerGroup
+      value: 
+      objectReference: {fileID: 4595776125817950572, guid: 5ee60c6d41c519446a6043e64fef416c, type: 2}
     - target: {fileID: 8207364094303296407, guid: aac8d50be314bda4986c0541c05faa61, type: 3}
       propertyPath: m_SizeDelta.y
       value: 0
