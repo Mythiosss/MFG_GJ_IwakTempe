@@ -57,7 +57,7 @@ MonoBehaviour:
     choices: []
     jumpTo: -1
     endsDialogue: 0
-  - speaker: {fileID: 0}
+  - speaker: {fileID: 11400000, guid: 5df3bb1aa9434129a7486dd58f55348d, type: 2}
     portrait: {fileID: 0}
     side: 0
     text: A while, sir.
@@ -77,7 +77,7 @@ MonoBehaviour:
     choices: []
     jumpTo: -1
     endsDialogue: 0
-  - speaker: {fileID: 0}
+  - speaker: {fileID: 11400000, guid: 5df3bb1aa9434129a7486dd58f55348d, type: 2}
     portrait: {fileID: 0}
     side: 0
     text: You looked busy, sir.

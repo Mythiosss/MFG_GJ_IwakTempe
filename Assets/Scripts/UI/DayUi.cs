@@ -24,19 +24,11 @@ public class DayUI : MonoBehaviour
         {
             day = Daymanager.today;
             Title.text = "DAY " + Daymanager.today;
-            Targettext.text = "Target $" + Shortmoney(Daymanager.Target);
+            Targettext.text = "Target " + CurrencyUI.Money(Daymanager.Target);
         }
 
-        Slider.value = (float)CurrencyManager.Instance.Coins / Daymanager.Target;
+        Slider.value = (float)(CurrencyManager.Instance.Coins / Daymanager.Target);
         int hasil = (int)Daymanager.time;
         Timertext.text = (hasil / 60).ToString("00") + ":" + (hasil % 60).ToString("00");
-    }
-
-    string Shortmoney(int v)
-    {
-        if (v >= 1000000000) return (v / 1000000000f).ToString("0.0") + "B";
-        if (v >= 1000000) return (v / 1000000f).ToString("0.0") + "M";
-        if (v >= 1000) return (v / 1000f).ToString("0.0") + "K";
-        return v.ToString();
     }
 }

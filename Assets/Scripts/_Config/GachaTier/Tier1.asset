@@ -13,11 +13,13 @@ MonoBehaviour:
   m_Name: Tier1
   m_EditorClassIdentifier: Assembly-CSharp::GachaTier
   tierName: T1
-  cost: 5
+  cost: 5.3
   unlockDay: 1
+  unlockMoney: 20
+  valueByDay: []
   maxLevel: 10
   luckBaseCost: 80
-  luckBonus: 1.25
+  luckBonus: 0.25
   entries:
   - ball: {fileID: 11400000, guid: 98fb4567f33fde940982b8afb3b18088, type: 2}
     weight: 32

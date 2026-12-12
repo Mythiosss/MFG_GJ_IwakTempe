@@ -5,7 +5,7 @@ public class Daymanager : MonoBehaviour
     public GachaManager gachaManager;
     // scene played after finishing day 1, 2, 3
     public string[] storyAfterDay = { "Chapter2_After", "Chapter4_After", "Chapter5_After" };
-    public int[] Daytarget;
+    public double[] Daytarget;
     public string[] tiername;
     public GameObject[] machines;
 
@@ -27,7 +27,7 @@ void Awake()
         Physics2D.simulationMode = SimulationMode2D.FixedUpdate;
     }
 
-    public int Target
+    public double Target
     {
         get
         {

@@ -5,14 +5,14 @@ public class CurrencyManager : MonoBehaviour
 {
     public static CurrencyManager Instance { get; private set; }
 
-    [SerializeField] float startingCoins = 500f;
+    [SerializeField] double startingCoins = 0;
     [SerializeField] float saveInterval = 1f;
 
     bool dirty;
     float saveTimer;
 
-    public float Coins { get; private set; }
-    public event Action<float> OnChanged;
+    public double Coins { get; private set; }
+    public event Action<double> OnChanged;
 
     void Awake()
     {
@@ -23,7 +23,7 @@ public class CurrencyManager : MonoBehaviour
         }
         Instance = this;
 
-        float saved = SaveSystem.Data.coins;
+        double saved = SaveSystem.Data.coins;
         Coins = saved >= 0f ? saved : startingCoins;
     }
 
@@ -55,17 +55,17 @@ public class CurrencyManager : MonoBehaviour
         if (Instance == this) Flush();
     }
 
-    public void Add(float amount)
+    public void Add(double amount)
     {
         if (amount <= 0f) return;
-        Coins += amount;
+        Coins = Math.Round(Coins + amount, 2); // cents, so an exact price is never a hair short
         Commit();
     }
 
-    public bool TrySpend(float amount)
+    public bool TrySpend(double amount)
     {
         if (amount < 0f || Coins < amount) return false;
-        Coins -= amount;
+        Coins = Math.Round(Coins - amount, 2);
         Commit();
         return true;
     }

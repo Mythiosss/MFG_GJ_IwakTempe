@@ -7,6 +7,8 @@ public class GachaManager : MonoBehaviour
     [SerializeField] List<GachaTier> tiers = new List<GachaTier>();
     [SerializeField] BallSpawner spawner;
     private float autoTimer = 0f;
+    private const float ClickGap = 0.08f; // spreads out the balls of one click
+    private readonly Dictionary<(GachaTier, int), List<BallData>> bags = new Dictionary<(GachaTier, int), List<BallData>>();
 
     public IReadOnlyList<GachaTier> Tiers => tiers;
     public GachaTier Selected { get; private set; }
@@ -15,12 +17,27 @@ public class GachaManager : MonoBehaviour
 
     void Awake()
     {
-        int idx = Mathf.Clamp(SaveSystem.Data.selectedTier, 0, tiers.Count - 1);
+        int idx = Mathf.Clamp(SaveSystem.Data.selectedTier, 0, Mathf.Min(SaveSystem.Data.openTier, tiers.Count - 1));
         Selected = tiers[idx];
     }
 
     void Start()
     {
+        CurrencyManager.Instance.OnChanged += OpenNextTier;
+        OnChanged?.Invoke();
+    }
+
+    void OnDestroy()
+    {
+        if (CurrencyManager.Instance != null) CurrencyManager.Instance.OnChanged -= OpenNextTier;
+    }
+
+    void OpenNextTier(double coins)
+    {
+        int next = SaveSystem.Data.openTier + 1;
+        if (next >= tiers.Count || CurrentDay < tiers[next].unlockDay || coins < tiers[next].unlockMoney) return;
+
+        SaveSystem.Data.openTier = next; // written to disk with the coins that opened it
         OnChanged?.Invoke();
     }
 
@@ -42,7 +59,7 @@ public class GachaManager : MonoBehaviour
 
     public int GetLuck(GachaTier t) => SaveSystem.Data.GetLuck("luck_" + t.name);
 
-    public bool IsTierUnlocked(GachaTier t) => CurrentDay >= t.unlockDay;
+    public bool IsTierUnlocked(GachaTier t) => tiers.IndexOf(t) <= SaveSystem.Data.openTier;
 
     public void Setday(int day)
     {
@@ -57,24 +74,34 @@ public class GachaManager : MonoBehaviour
             return;
         }
 
-
-        if (Selected == null) return;
-        if (!CurrencyManager.Instance.TrySpend(Selected.cost)) return;
-
-        BallData result = Selected.Roll(GetLuck(Selected));
-        if (result == null) return;
-        spawner.Spawnbola(result);
+        int rolls = Upgrademanager.Instance != null ? Upgrademanager.Instance.Rollsperclick : 1;
+        for (int i = 0; i < rolls; i++)
+        {
+            if (!Rollonce(i * ClickGap)) break;
+        }
     }
 
-    bool Rollonce()
+    bool Rollonce(float delay = 0f)
     {
         if (Selected == null) return false;
         if (!CurrencyManager.Instance.TrySpend(Selected.cost)) return false;
 
-        BallData result = Selected.Roll(GetLuck(Selected));
+        BallData result = Draw(Selected, GetLuck(Selected));
         if (result == null) return false;
-        spawner.Spawnbola(result);
+        spawner.Spawnbola(result, Selected.Value(result, CurrentDay), delay);
         return true;
+    }
+
+    BallData Draw(GachaTier t, int luck)
+    {
+        if (!bags.TryGetValue((t, luck), out List<BallData> bag)) bags[(t, luck)] = bag = new List<BallData>();
+        if (bag.Count == 0) t.FillBag(bag, luck);
+        if (bag.Count == 0) return null;
+
+        int pick = UnityEngine.Random.Range(0, bag.Count);
+        BallData ball = bag[pick];
+        bag.RemoveAt(pick);
+        return ball;
     }
 
     public void SelectTier(GachaTier t)

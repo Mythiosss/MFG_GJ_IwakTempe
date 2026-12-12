@@ -31,7 +31,7 @@ public class Catcher : MonoBehaviour
     {
         if (boool == null || boool.Data == null) return;
 
-        int payout = Mathf.RoundToInt(boool.Data.value * Mult);
+        double payout = boool.Value * Mult;
 
         CurrencyManager.Instance.Add(payout);
         if (jackpot != null) jackpot.Show(payout);
