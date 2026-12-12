@@ -165,6 +165,7 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::DialogueTrigger
   dialogue: {fileID: 11400000, guid: e007d75b81eaa5b439cf4a7258b70fad, type: 2}
   startOnLoad: 1
+  nextScene: MainMenu
 --- !u!1 &1142696182
 GameObject:
   m_ObjectHideFlags: 0

@@ -124,7 +124,7 @@ public class CreditsScroller : MonoBehaviour, IPointerDownHandler, IPointerUpHan
 
     public void OnPointerDown(PointerEventData eventData)
     {
-        if (!running) return;
+        if (!running || eventData.button != PointerEventData.InputButton.Left) return;
         pointerDown = true;
         pointerDownTime = Time.unscaledTime;
     }

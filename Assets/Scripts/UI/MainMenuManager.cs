@@ -7,6 +7,7 @@ public class MainMenuManager : MonoBehaviour
 
     [SerializeField] string gameSceneName = "Game";
     [SerializeField] string settingsSceneName = "Settings";
+    [SerializeField] string firstStorySceneName = "Chapter1";
 
     [SerializeField] GameObject menuPanel;
     [SerializeField] GameObject creditsPanel;
@@ -40,20 +41,24 @@ public class MainMenuManager : MonoBehaviour
     public void NewGame()
     {
         SaveSystem.NewGame();
-        SceneManager.LoadScene(gameSceneName);
+        SceneFader.Load(firstStorySceneName);
     }
 
     public void LoadGame()
     {
         if (!SaveSystem.Load()) return;
-        SceneManager.LoadScene(gameSceneName);
+        string saved = SaveSystem.Data.scene;
+        SceneFader.Load(string.IsNullOrEmpty(saved) ? gameSceneName : saved);
     }
 
     public void OpenSettings()
     {
         if (settingsOpen) return;
-        settingsOpen = true;
-        SceneManager.LoadSceneAsync(settingsSceneName, LoadSceneMode.Additive);
+        SceneFader.Transition(() =>
+        {
+            settingsOpen = true;
+            return SceneManager.LoadSceneAsync(settingsSceneName, LoadSceneMode.Additive);
+        });
     }
 
     public void OpenCredits()

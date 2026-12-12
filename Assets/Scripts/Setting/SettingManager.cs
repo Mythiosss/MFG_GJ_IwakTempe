@@ -69,7 +69,7 @@ public class SettingsManager : MonoBehaviour
     public void Exit()
     {
         SettingStorage.Save();
-        SceneManager.UnloadSceneAsync(gameObject.scene);
+        SceneFader.Transition(() => SceneManager.UnloadSceneAsync(gameObject.scene));
     }
 
     void RefreshTabs(bool audioSelected)

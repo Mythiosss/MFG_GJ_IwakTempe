@@ -84,7 +84,8 @@ public class DialogueUI : MonoBehaviour
         if (line.speaker != null) voicePitch = line.speaker.voicePitch;
 
         if (typing != null) StopCoroutine(typing);
-        typing = StartCoroutine(Type(line.text));
+        string text = line.text.Replace("{BALLS_ROLLED}", SaveSystem.Data.ballsRolled.ToString());
+        typing = StartCoroutine(Type(text));
     }
 
     public void CompleteText()

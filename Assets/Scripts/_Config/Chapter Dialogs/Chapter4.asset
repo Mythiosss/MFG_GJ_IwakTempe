@@ -20,7 +20,7 @@ MonoBehaviour:
   - speaker: {fileID: 0}
     portrait: {fileID: 0}
     side: 0
-    text: Mr. {PLAYER_NAME}. How was dinner?
+    text: Mr. Hero. How was dinner?
     sfx: {fileID: 0}
     sfxVolume: 1
     background: {fileID: 0}

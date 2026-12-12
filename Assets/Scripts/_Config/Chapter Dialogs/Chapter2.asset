@@ -291,7 +291,7 @@ MonoBehaviour:
   - speaker: {fileID: 0}
     portrait: {fileID: 0}
     side: 0
-    text: That's a long wait, Mr. {PLAYER_NAME}.
+    text: That's a long wait, Mr. Hero.
     sfx: {fileID: 0}
     sfxVolume: 1
     background: {fileID: 0}

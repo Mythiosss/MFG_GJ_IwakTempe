@@ -14,6 +14,7 @@ public class DialogueManager : MonoBehaviour
     [SerializeField] private AudioSource sfxSource;
     [SerializeField] private ScreenFade fade;
     [SerializeField] private float ambienceFadeIn = 2f;
+    [SerializeField] private float audioFadeOut = 0.8f;
 
     [SerializeField] private AudioClip advanceSound;
     [SerializeField] private AudioClip selectSound;
@@ -68,7 +69,7 @@ public class DialogueManager : MonoBehaviour
             while (ui.IsTyping)
             {
                 yield return null;
-                if (DialogueInput.Advance)
+                if (DialogueInput.Click)
                 {
                     PlayUi(advanceSound);
                     ui.CompleteText();
@@ -111,14 +112,19 @@ public class DialogueManager : MonoBehaviour
                 {
                     yield return null;
                 }
-                while (!DialogueInput.Advance);
+                while (!DialogueInput.Click);
 
                 PlayUi(advanceSound);
                 index = Next(index, line.jumpTo, line.endsDialogue);
             }
         }
 
-        if (scene) yield return fade.FadeOut();
+        if (scene)
+        {
+            if (audioIntro != null) StopCoroutine(audioIntro);
+            StartCoroutine(AudioOutro());
+            yield return fade.FadeOut();
+        }
 
         ui.SetVisible(false);
         if (audioIntro != null) StopCoroutine(audioIntro);
@@ -146,6 +152,20 @@ public class DialogueManager : MonoBehaviour
         }
 
         PlayLoop(musicSource, asset.music);
+    }
+
+    // story scenes end by loading the next one, so the volumes don't need restoring
+    private IEnumerator AudioOutro()
+    {
+        float music = musicSource.volume;
+        float ambience = ambienceSource.volume;
+        for (float t = 0f; t < audioFadeOut; t += Time.unscaledDeltaTime)
+        {
+            float left = 1f - t / audioFadeOut;
+            musicSource.volume = music * left;
+            ambienceSource.volume = ambience * left;
+            yield return null;
+        }
     }
 
     private void PlayUi(AudioClip clip)

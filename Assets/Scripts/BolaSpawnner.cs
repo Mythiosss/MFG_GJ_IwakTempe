@@ -8,6 +8,7 @@ public class BallSpawner : MonoBehaviour
 
     public void Spawnbola(BallData data)
     { 
+        SaveSystem.Data.ballsRolled++; // written to disk with the coins that paid for it
         float offset = Random.Range(Xmin, randomX);
         if (Random.value < 0.5f)
         { 
