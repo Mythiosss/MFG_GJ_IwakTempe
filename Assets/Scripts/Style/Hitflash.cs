@@ -3,12 +3,12 @@ using UnityEngine;
 public class Hitflash : MonoBehaviour
 {
     public Color flashColor;
-    public float popScale;
+    public float Popsize;
     public float duration;
 
     SpriteRenderer visual;
     Transform visualTransform;
-    Color normalColor;
+    Color Colorr;
     float timer;
 
     void Awake()
@@ -27,7 +27,7 @@ public class Hitflash : MonoBehaviour
             return;
         }
 
-        normalColor = visual.color;
+        Colorr = visual.color;
         enabled = false;
 
 
@@ -53,7 +53,19 @@ public class Hitflash : MonoBehaviour
     {
 
     }
-    // Update is called once per frame
+  
+
+    public void Flash()
+    {
+        if (visual == null)
+        {
+            return;
+        }
+        timer = 0f;
+        enabled = true;
+    }
+
+  // Update is called once per frame
     void Update()
     {
         timer += Time.deltaTime;
@@ -61,14 +73,14 @@ public class Hitflash : MonoBehaviour
 
         if (k >= 1f)
         {
-            visual.color = normalColor;
+            visual.color = Colorr;
             visualTransform.localScale = Vector3.one;
             enabled = false;
             return;
         }
 
-        visual.color = Color.Lerp(flashColor, normalColor, k);
-        float s = Mathf.Lerp(popScale, 1f, k);
+        visual.color = Color.Lerp(flashColor, Colorr, k);
+        float s = Mathf.Lerp(Popsize, 1f, k);
         visualTransform.localScale = new Vector3(s, s, 1f);
     }
 }

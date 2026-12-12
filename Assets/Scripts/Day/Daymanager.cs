@@ -6,6 +6,7 @@ public class Daymanager : MonoBehaviour
     public DialogueAsset[] Chapter;
     public int[] Daytarget;
     public string[] tiername;
+    public GameObject[] machines;
 
 
 
@@ -54,6 +55,7 @@ void Awake()
     void Start()
     {
         gachaManager.Setday(today);
+        Showmachine();
         Playcapter();
     }
 
@@ -84,7 +86,25 @@ void Awake()
         CurrencyManager.Instance.Resetcoins();
         SaveSystem.Write();
         gachaManager.Setday(today);
+        Showmachine();
         Playcapter(); 
+    }
+
+    void Showmachine()
+    {
+        if (machines == null || machines.Length == 0) return;
+
+        int index = Mathf.Clamp(today - 1, 0, machines.Length - 1);
+        for (int i = 0; i < machines.Length; i++)
+        {
+            machines[i].SetActive(i == index);
+        }
+
+        // balls still falling belong to the old board
+        foreach (BallPath ball in FindObjectsByType<BallPath>(FindObjectsSortMode.None))
+        {
+            Destroy(ball.gameObject);
+        }
     }
     void Playcapter()
     {

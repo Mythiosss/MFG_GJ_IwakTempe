@@ -30,6 +30,7 @@ public class SpeakerSlot : MonoBehaviour
     [SerializeField] private Color inactiveTint = new Color(0.5f, 0.5f, 0.5f, 1f);
     [SerializeField] private float bobHeight = 10f;
     [SerializeField] private float bobSpeed = 12f;
+    [SerializeField] private float mouthCycle = 0.2f;
 
     public TMP_Text BodyText => bodyText;
     public float Duration => duration;
@@ -47,6 +48,8 @@ public class SpeakerSlot : MonoBehaviour
     private Vector2 portraitRest;
     private const float BobFadeSpeed = 6f;
     private bool talking;
+    private Sprite idleSprite;
+    private Sprite talkSprite;
     private float bobWeight;
     private float bobPhase;
     private static readonly int AccentColorId = Shader.PropertyToID("_AccentColor");
@@ -87,6 +90,8 @@ public class SpeakerSlot : MonoBehaviour
         }
 
         speakerText.text = speaker.displayName;
+        idleSprite = face;
+        talkSprite = speaker.TalkSpriteFor(face);
 
         if (!frameShown)
         {
@@ -118,8 +123,8 @@ public class SpeakerSlot : MonoBehaviour
 
         frameShown = false;
         current = null;
-        talking = false;
         CommitSwap();
+        SetTalking(false);
 
         Run(ref frameRoutine, Slide(
             frame,
@@ -163,10 +168,19 @@ public class SpeakerSlot : MonoBehaviour
     public void SetTalking(bool value)
     {
         talking = value;
+        if (!talking) SetMouthOpen(false);
+    }
+
+    private void SetMouthOpen(bool open)
+    {
+        // during a speaker swap the portrait image still shows the previous character
+        if (talkSprite == null || incoming.gameObject.activeSelf) return;
+        portrait.sprite = open ? talkSprite : idleSprite;
     }
 
     private void LateUpdate()
     {
+        if (talking) SetMouthOpen(Mathf.Repeat(Time.unscaledTime, mouthCycle) < mouthCycle * 0.5f);
         if (!initialized || (!talking && bobWeight <= 0f)) return;
 
         float dt = Time.unscaledDeltaTime;
@@ -260,7 +274,7 @@ public class SpeakerSlot : MonoBehaviour
     {
         if (!initialized) return;
         FinishTextAnimation();
-        talking = false;
+        SetTalking(false);
         bobWeight = 0f;
         SetY(portrait.rectTransform, portraitRest.y);
         SetY(incoming.rectTransform, incomingRest.y);

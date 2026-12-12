@@ -10,11 +10,11 @@ GameObject:
   m_Component:
   - component: {fileID: 162216773389043126}
   - component: {fileID: 3975200124176413553}
-  - component: {fileID: -4834284429649740412}
   - component: {fileID: 5858585858585858585}
   - component: {fileID: -6633027654975392355}
+  - component: {fileID: -1918800716619294025}
   m_Layer: 6
-  m_Name: Bola
+  m_Name: Bola 1
   m_TagString: Bola
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -37,7 +37,7 @@ Transform:
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!212 &3975200124176413553
 SpriteRenderer:
-  serializedVersion: 3
+  serializedVersion: 2
   m_ObjectHideFlags: 0
   m_CorrespondingSourceObject: {fileID: 0}
   m_PrefabInstance: {fileID: 0}
@@ -94,34 +94,6 @@ SpriteRenderer:
   m_SpriteTileMode: 0
   m_WasSpriteAssigned: 1
   m_SpriteSortPoint: 0
-  m_BlendShapeWeights: []
---- !u!50 &-4834284429649740412
-Rigidbody2D:
-  serializedVersion: 5
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 5726128742050426991}
-  m_BodyType: 0
-  m_Simulated: 1
-  m_UseFullKinematicContacts: 0
-  m_UseAutoMass: 0
-  m_Mass: 1
-  m_LinearDamping: 0
-  m_AngularDamping: 0.05
-  m_GravityScale: 2
-  m_Material: {fileID: 6200000, guid: 23cff81c0b48e9b4ab1d5444a59a2aba, type: 2}
-  m_IncludeLayers:
-    serializedVersion: 2
-    m_Bits: 0
-  m_ExcludeLayers:
-    serializedVersion: 2
-    m_Bits: 0
-  m_Interpolate: 0
-  m_SleepingMode: 1
-  m_CollisionDetection: 0
-  m_Constraints: 0
 --- !u!58 &5858585858585858585
 CircleCollider2D:
   m_ObjectHideFlags: 0
@@ -171,3 +143,19 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Ball
   spriteRenderer: {fileID: 3975200124176413553}
+--- !u!114 &-1918800716619294025
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 5726128742050426991}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: ef958822712a55c4da89aa610577a612, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::BallPath
+  airtime: 0.25
+  Arch: 0.6
+  Speed: 1
+  dropTime: 0.35

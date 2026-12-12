@@ -3,6 +3,7 @@ using UnityEngine;
 public class Catcher : MonoBehaviour
 {
     public float Mult = 1f;
+    [SerializeField] JackpotPopup jackpot;
     // Start is called once before the first execution of Update after the MonoBehaviour is created
     void Start()
     {
@@ -14,17 +15,26 @@ public class Catcher : MonoBehaviour
     {
 
     }
-   void OnTriggerEnter2D(Collider2D other)
+    void OnTriggerEnter2D(Collider2D stuf)
     {
-        if (other.attachedRigidbody == null) return;
+        if (stuf.attachedRigidbody == null) return;
 
-        Ball ball = other.GetComponentInParent<Ball>();
-        if (ball == null || ball.Data == null) return;
+        Ball boool = stuf.GetComponentInParent<Ball>();
+        if (boool == null || boool.Data == null) return;
 
-        int payout = Mathf.RoundToInt(ball.Data.value * Mult);
+        pay(boool); 
+        Destroy(stuf.attachedRigidbody.gameObject);
+    }
+
+
+    public void pay(Ball boool)
+    {
+        if (boool == null || boool.Data == null) return;
+
+        int payout = Mathf.RoundToInt(boool.Data.value * Mult);
 
         CurrencyManager.Instance.Add(payout);
-        Debug.Log("Bola masuk " + Mult + "x | value " + ball.Data.value + " | +" + payout);
-        Destroy(other.attachedRigidbody.gameObject);
+        if (jackpot != null) jackpot.Show(payout);
+    
     }
 }
