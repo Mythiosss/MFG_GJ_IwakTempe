@@ -94,8 +94,10 @@ public class Upgrademanager : MonoBehaviour
 
     public void Setauto(bool on)
     {
+
         Autoon = on;
         SaveSystem.Data.autoOn = on;
         SaveSystem.Write();
+        Onchanged?.Invoke();
     }
 }

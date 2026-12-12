@@ -13,7 +13,7 @@ MonoBehaviour:
   m_Name: CelestialBall
   m_EditorClassIdentifier: Assembly-CSharp::BallData
   id: celestialball
-  displayName: Celestial
+  displayName: Celestial Ball
   rarity: 3
-  sprite: {fileID: 2705337262648682568, guid: 41d4187786a378543ac8f164247cd54f, type: 3}
-  value: 1000000
+  sprite: {fileID: 21300000, guid: b9beae7e226dd24489fb4494bdd02ef5, type: 3}
+  value: 835

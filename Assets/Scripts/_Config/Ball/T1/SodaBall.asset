@@ -13,7 +13,7 @@ MonoBehaviour:
   m_Name: SodaBall
   m_EditorClassIdentifier: Assembly-CSharp::BallData
   id: sodaball
-  displayName: Soda
+  displayName: Soda Ball
   rarity: 1
-  sprite: {fileID: 8696457433632105601, guid: 5ce7abe21aa51d947bff128742716c97, type: 3}
-  value: 25
+  sprite: {fileID: 21300000, guid: 70c959a3ab78ee744a900b2c95b62d24, type: 3}
+  value: 20
