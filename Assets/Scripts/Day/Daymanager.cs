@@ -3,7 +3,8 @@ using UnityEngine;
 public class Daymanager : MonoBehaviour
 {
     public GachaManager gachaManager;
-    public DialogueAsset[] Chapter;
+    // scene played after finishing day 1, 2, 3
+    public string[] storyAfterDay = { "Chapter2_After", "Chapter4_After", "Chapter5_After" };
     public int[] Daytarget;
     public string[] tiername;
     public GameObject[] machines;
@@ -56,7 +57,8 @@ void Awake()
     {
         gachaManager.Setday(today);
         Showmachine();
-        Playcapter();
+        SaveSystem.Data.scene = gameObject.scene.name;
+        SaveSystem.Write();
     }
 
     void Update()
@@ -77,17 +79,28 @@ void Awake()
 
     void Nextday()
     {
+        int finished = today;
         today++;
-        Playcapter();
-        PlayerPrefs.SetInt("current_day", today);
-        SaveSystem.Data.day = today;
         time = 0f;
-
+        SaveSystem.Data.day = today;
         CurrencyManager.Instance.Resetcoins();
+
+        if (finished <= storyAfterDay.Length)
+        {
+            // stop the board while the screen fades out
+            enabled = false;
+            gachaManager.enabled = false;
+            ClearBalls(); // or they pay into the next day while fading
+            string story = storyAfterDay[finished - 1];
+            SaveSystem.Data.scene = story;
+            SaveSystem.Write();
+            SceneFader.Load(story);
+            return;
+        }
+
         SaveSystem.Write();
         gachaManager.Setday(today);
         Showmachine();
-        Playcapter(); 
     }
 
     void Showmachine()
@@ -100,39 +113,15 @@ void Awake()
             machines[i].SetActive(i == index);
         }
 
-        // balls still falling belong to the old board
+        ClearBalls();
+    }
+
+    // balls still falling belong to the old board
+    void ClearBalls()
+    {
         foreach (BallPath ball in FindObjectsByType<BallPath>(FindObjectsSortMode.None))
         {
             Destroy(ball.gameObject);
         }
-    }
-    void Playcapter()
-    {
-        int i = today - 1;
-        if (Chapter == null || i >= Chapter.Length)
-        {
-            return;
-        }
-
-
-        if (Chapter[i] == null)
-        {
-            return;
-        }
-        if (DialogueManager.Instance == null)
-        {
-            return;
-        }
-
-        string key = "chapter_played_" + today;
-        if (PlayerPrefs.GetInt(key, 0) == 1)
-        {
-            return;
-        }
-
-        DialogueManager.Instance.StartDialogue(Chapter[i]);
-
-        PlayerPrefs.SetInt(key, 1);
-        PlayerPrefs.Save();
     }
 }

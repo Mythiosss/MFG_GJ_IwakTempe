@@ -16,6 +16,8 @@ public class SaveData
     public int version = 1;
     public float coins = -1f;
     public int day = 1;
+    public string scene; // where Load Game resumes
+    public int ballsRolled;
     public int selectedTier = 0;
     public bool autoOn = true;
     public int[] upgrades = new int[4];

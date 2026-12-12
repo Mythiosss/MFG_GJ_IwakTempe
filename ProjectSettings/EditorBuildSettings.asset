@@ -14,6 +14,30 @@ EditorBuildSettings:
   - enabled: 1
     path: Assets/Scenes/Game.unity
     guid: 8c9cfa26abfee488c85f1582747f6a02
+  - enabled: 1
+    path: Assets/Scenes/Chapter1.unity
+    guid: 60ba8b0690d13ce498f2ea9e7f140c67
+  - enabled: 1
+    path: Assets/Scenes/Chapter2.unity
+    guid: 6b79c09cc5cd53b45a8a65f4d2b04e6b
+  - enabled: 1
+    path: Assets/Scenes/Chapter2_After.unity
+    guid: 76565d16e8450194ba46433cc6e3fc71
+  - enabled: 1
+    path: Assets/Scenes/Chapter3.unity
+    guid: 04312959faa22074ab0e2a5eff04583b
+  - enabled: 1
+    path: Assets/Scenes/Chapter4.unity
+    guid: a41aacc53af57b84dad4e8ed72c3b28b
+  - enabled: 1
+    path: Assets/Scenes/Chapter4_After.unity
+    guid: 0674aa36721b2db4fbc65354199651fd
+  - enabled: 1
+    path: Assets/Scenes/Chapter5.unity
+    guid: e41d5ebbcb5a2154cbad5857bc0350d0
+  - enabled: 1
+    path: Assets/Scenes/Chapter5_After.unity
+    guid: 36f43bf370a209b4db11f57bc74e9e4f
   m_configObjects:
     com.unity.input.settings.actions: {fileID: -944628639613478452, guid: 2bcd2660ca9b64942af0de543d8d7100, type: 3}
   m_UseUCBPForAssetBundles: 0
