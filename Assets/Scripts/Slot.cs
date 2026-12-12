@@ -3,6 +3,7 @@ using UnityEngine;
 public class Catcher : MonoBehaviour
 {
     public float Mult = 1f;
+    [SerializeField] JackpotPopup jackpot;
     // Start is called once before the first execution of Update after the MonoBehaviour is created
     void Start()
     {
@@ -33,6 +34,7 @@ public class Catcher : MonoBehaviour
         int payout = Mathf.RoundToInt(boool.Data.value * Mult);
 
         CurrencyManager.Instance.Add(payout);
+        if (jackpot != null) jackpot.Show(payout);
     
     }
 }
