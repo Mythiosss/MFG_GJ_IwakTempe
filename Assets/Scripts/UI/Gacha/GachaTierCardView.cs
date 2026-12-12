@@ -39,14 +39,16 @@ public class GachaTierCardView : MonoBehaviour
         foreach (var e in t.entries)
         {
             if (e.ball == null) continue;
-            Instantiate(chipPrefab, chipParent).Setup(e, t.GetChance(e, luck), t.IsUnlocked(e, luck));
+            Instantiate(chipPrefab, chipParent).Setup(e, t.Value(e.ball, mgr.CurrentDay), t.GetChance(e, luck), t.IsUnlocked(e, luck));
         }
 
         group.alpha = open ? 1f : 0.5f;
 
         if (!open)
         {
-            infoText.text = "Unlocks on Day " + t.unlockDay;
+            infoText.text = mgr.CurrentDay < t.unlockDay
+                ? "Unlocks on Day " + t.unlockDay
+                : "Reach " + CurrencyUI.Money(t.unlockMoney);
         }
         else if (t.maxLevel > 0)
         {

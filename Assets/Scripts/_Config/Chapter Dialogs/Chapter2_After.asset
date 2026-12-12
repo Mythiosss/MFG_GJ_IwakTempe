@@ -37,7 +37,7 @@ MonoBehaviour:
     choices: []
     jumpTo: -1
     endsDialogue: 0
-  - speaker: {fileID: 0}
+  - speaker: {fileID: 11400000, guid: 5df3bb1aa9434129a7486dd58f55348d, type: 2}
     portrait: {fileID: 0}
     side: 0
     text: Has been for a while, sir.
@@ -57,7 +57,7 @@ MonoBehaviour:
     choices: []
     jumpTo: -1
     endsDialogue: 0
-  - speaker: {fileID: 0}
+  - speaker: {fileID: 11400000, guid: 5df3bb1aa9434129a7486dd58f55348d, type: 2}
     portrait: {fileID: 0}
     side: 0
     text: Three, sir.
@@ -67,7 +67,7 @@ MonoBehaviour:
     choices: []
     jumpTo: -1
     endsDialogue: 0
-  - speaker: {fileID: 0}
+  - speaker: {fileID: 11400000, guid: 5df3bb1aa9434129a7486dd58f55348d, type: 2}
     portrait: {fileID: 0}
     side: 0
     text: You called it gambling, sir.
@@ -87,7 +87,7 @@ MonoBehaviour:
     choices: []
     jumpTo: -1
     endsDialogue: 0
-  - speaker: {fileID: 0}
+  - speaker: {fileID: 11400000, guid: 5df3bb1aa9434129a7486dd58f55348d, type: 2}
     portrait: {fileID: 0}
     side: 0
     text: Good.
@@ -97,7 +97,7 @@ MonoBehaviour:
     choices: []
     jumpTo: -1
     endsDialogue: 0
-  - speaker: {fileID: 0}
+  - speaker: {fileID: 11400000, guid: 5df3bb1aa9434129a7486dd58f55348d, type: 2}
     portrait: {fileID: 0}
     side: 0
     text: People who name it always feel safer.
@@ -107,7 +107,7 @@ MonoBehaviour:
     choices: []
     jumpTo: 15
     endsDialogue: 0
-  - speaker: {fileID: 0}
+  - speaker: {fileID: 11400000, guid: 5df3bb1aa9434129a7486dd58f55348d, type: 2}
     portrait: {fileID: 0}
     side: 0
     text: Disappointed by the catch yet, sir?
@@ -127,7 +127,7 @@ MonoBehaviour:
     choices: []
     jumpTo: -1
     endsDialogue: 0
-  - speaker: {fileID: 0}
+  - speaker: {fileID: 11400000, guid: 5df3bb1aa9434129a7486dd58f55348d, type: 2}
     portrait: {fileID: 0}
     side: 0
     text: No. Not yet.
@@ -137,7 +137,7 @@ MonoBehaviour:
     choices: []
     jumpTo: 15
     endsDialogue: 0
-  - speaker: {fileID: 0}
+  - speaker: {fileID: 11400000, guid: 5df3bb1aa9434129a7486dd58f55348d, type: 2}
     portrait: {fileID: 0}
     side: 0
     text: One ball, sir?
@@ -147,7 +147,7 @@ MonoBehaviour:
     choices: []
     jumpTo: -1
     endsDialogue: 0
-  - speaker: {fileID: 0}
+  - speaker: {fileID: 11400000, guid: 5df3bb1aa9434129a7486dd58f55348d, type: 2}
     portrait: {fileID: 0}
     side: 0
     text: '{BALLS_ROLLED} balls, sir.'
@@ -177,7 +177,7 @@ MonoBehaviour:
     choices: []
     jumpTo: -1
     endsDialogue: 0
-  - speaker: {fileID: 0}
+  - speaker: {fileID: 11400000, guid: 5df3bb1aa9434129a7486dd58f55348d, type: 2}
     portrait: {fileID: 0}
     side: 0
     text: Not nothing.
@@ -187,7 +187,7 @@ MonoBehaviour:
     choices: []
     jumpTo: -1
     endsDialogue: 0
-  - speaker: {fileID: 0}
+  - speaker: {fileID: 11400000, guid: 5df3bb1aa9434129a7486dd58f55348d, type: 2}
     portrait: {fileID: 0}
     side: 0
     text: Not the number, either.
@@ -207,7 +207,7 @@ MonoBehaviour:
     choices: []
     jumpTo: -1
     endsDialogue: 0
-  - speaker: {fileID: 0}
+  - speaker: {fileID: 11400000, guid: 5df3bb1aa9434129a7486dd58f55348d, type: 2}
     portrait: {fileID: 0}
     side: 0
     text: Always, sir.
@@ -217,7 +217,7 @@ MonoBehaviour:
     choices: []
     jumpTo: -1
     endsDialogue: 0
-  - speaker: {fileID: 0}
+  - speaker: {fileID: 11400000, guid: 5df3bb1aa9434129a7486dd58f55348d, type: 2}
     portrait: {fileID: 0}
     side: 0
     text: Same hoodie.

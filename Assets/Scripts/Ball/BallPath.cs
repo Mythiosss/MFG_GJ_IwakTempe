@@ -6,6 +6,8 @@ public class BallPath : MonoBehaviour
     public float Arch = 0.35f; 
     public float Speed = 1f;      
     public float dropTime = 0.35f;
+    [HideInInspector] public float fallTime; // whole fall at speed 1, set by the spawner
+    [HideInInspector] public float delay;
 
     static Vector2 topobstacle;
     static float Spacing;
@@ -36,6 +38,7 @@ public class BallPath : MonoBehaviour
     void Start()
     {
         if (board == null || !board.activeInHierarchy) boardsetup();
+        if (fallTime > 0f) airtime = (fallTime - dropTime) / Rows;
 
         ball = GetComponent<Ball>();
 
@@ -59,6 +62,11 @@ public class BallPath : MonoBehaviour
     void Update()
     {
         if (Daymanager.Paus) return; 
+        if (delay > 0f)
+        {
+            delay -= Time.deltaTime;
+            return;
+        }
 
         t += Time.deltaTime * Speed / (firstDrop ? dropTime : airtime);
 

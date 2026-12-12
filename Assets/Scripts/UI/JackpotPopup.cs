@@ -18,7 +18,7 @@ public class JackpotPopup : MonoBehaviour
     private Coroutine showing;
     private float spinClock;
 
-    public void Show(float amount)
+    public void Show(double amount)
     {
         gameObject.SetActive(true);
         spinClock = 0f;
@@ -26,7 +26,7 @@ public class JackpotPopup : MonoBehaviour
         showing = StartCoroutine(Play(amount));
     }
 
-    private IEnumerator Play(float amount)
+    private IEnumerator Play(double amount)
     {
         amountText.text = CurrencyUI.Money(0f);
 
@@ -39,7 +39,7 @@ public class JackpotPopup : MonoBehaviour
 
         for (float t = 0f; t < countTime; t += Time.unscaledDeltaTime)
         {
-            amountText.text = CurrencyUI.Money(Mathf.Round(amount * EaseOut(t / countTime)));
+            amountText.text = CurrencyUI.Money(System.Math.Round(amount * EaseOut(t / countTime)));
             yield return null;
         }
         amountText.text = CurrencyUI.Money(amount);

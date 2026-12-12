@@ -11,10 +11,12 @@ public class Ball : MonoBehaviour
     float spin;
 
     public BallData Data { get; private set; }
+    public double Value { get; private set; }
 
-    public void Initialize(BallData data)
+    public void Initialize(BallData data, double value)
     {
         Data = data;
+        Value = value;
         ShowArt(data.sprite);
 
         float direction = Random.value < 0.5f ? -1f : 1f;

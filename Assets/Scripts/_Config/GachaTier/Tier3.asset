@@ -15,9 +15,11 @@ MonoBehaviour:
   tierName: T3
   cost: 89000
   unlockDay: 3
+  unlockMoney: 250000000
+  valueByDay: []
   maxLevel: 10
-  luckBaseCost: 80
-  luckBonus: 0.05
+  luckBaseCost: 5000000
+  luckBonus: 0.25
   entries:
   - ball: {fileID: 11400000, guid: 0fa812dab0d4b6846bcb9b59b71b1aca, type: 2}
     weight: 34

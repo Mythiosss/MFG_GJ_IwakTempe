@@ -1,3 +1,4 @@
+using System;
 using System.Globalization;
 using TMPro;
 using UnityEngine;
@@ -22,32 +23,27 @@ public class CurrencyUI : MonoBehaviour
         }
     }
 
-    void Refresh(float coins)
+    void Refresh(double coins)
     {
         coinText.text = Compact(coins);
     }
 
-    public static string Money(float v)
+    public static string Money(double v)
     {
         return "$" + Compact(v);
     }
 
-    public static string Compact(float v)
+    public static string Compact(double v)
     {
-        if (v >= 1000000f)
-        {
-            return Cut(v / 1000000f) + "M";
-        }
-        if (v >= 1000f)
-        {
-            return Cut(v / 1000f) + "K";
-        }
+        if (v >= 1e9) return Cut(v / 1e9) + "B";
+        if (v >= 1e6) return Cut(v / 1e6) + "M";
+        // whole number below a million, so a price never looks affordable when it isn't
+        if (v >= 1e3) return Math.Floor(v).ToString("N0", Id);
         return v.ToString("0.##", Id);
     }
 
-    static string Cut(float v)
+    static string Cut(double v)
     {
-        float result = Mathf.Floor(v * 10f) / 10f;
-        return result.ToString("0.#", Id);
+        return (Math.Floor(v * 10) / 10).ToString("0.#", Id);
     }
 }

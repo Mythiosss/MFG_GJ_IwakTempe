@@ -7,7 +7,10 @@ public class Upgrademanager : MonoBehaviour
 {
     public static Upgrademanager Instance { get; private set; }
 
-    [SerializeField] private int Maxlvl = 10;
+    [SerializeField] private int Maxlvl = 10; // extra levels unlocked each day
+    [SerializeField] private float Costgrowth = 1.32f;
+    // price multiplier for the levels unlocked on day 1, 2 and 3
+    [SerializeField] private float[] Daycostmult = { 4f, 40f, 1500f };
 
     public int PAutodrop;
     public int Pdropspeed;
@@ -17,7 +20,7 @@ public class Upgrademanager : MonoBehaviour
 
     [SerializeField] private float Dropspeedperlevel;
     [SerializeField] private float Baseautorate;
-    [SerializeField] private float Buyspeedperlevel;
+    [SerializeField] private float Buyspeedgrowth = 1.118f;
     [SerializeField] private int Levelsperextraroll;
 
     public event Action Onchanged;
@@ -36,29 +39,25 @@ public class Upgrademanager : MonoBehaviour
 
     public int Getlevel(Upgradetipe type) => SaveSystem.Data.GetUpgrade((int)type);
 
-    public int Getmaxlvl(Upgradetipe type) => type == Upgradetipe.AutoDrop ? 1 : Maxlvl;
+    public int Getmaxlvl(Upgradetipe type) =>
+        type == Upgradetipe.AutoDrop ? 1 : Maxlvl * Mathf.Clamp(SaveSystem.Data.day, 1, Daycostmult.Length);
 
     public bool Autodrop => Getlevel(Upgradetipe.AutoDrop) > 0;
 
     public bool Ismax(Upgradetipe type) => Getlevel(type) >= Getmaxlvl(type);
 
-    public int Getcost(Upgradetipe type)
+    public double Getcost(Upgradetipe type)
     {
-        int level = Getlevel(type);
-
         if (type == Upgradetipe.AutoDrop)
         {
             return PAutodrop;
         }
-        if (type == Upgradetipe.DropSpeed)
-        {
-            return Pdropspeed * (level + 1);
-        }
-        if (type == Upgradetipe.Rollsperclick)
-        {
-            return PRollperclick * (level + 1);
-        }
-        return PBuyspeed * (level + 1);
+        int basePrice = type == Upgradetipe.DropSpeed ? Pdropspeed
+            : type == Upgradetipe.Rollsperclick ? PRollperclick
+            : PBuyspeed;
+        int level = Getlevel(type); // the level being bought is level + 1
+        float daymult = Daycostmult[Mathf.Min(level / Maxlvl, Daycostmult.Length - 1)];
+        return Math.Round(basePrice * Math.Pow(Costgrowth, level) * daymult);
     }
 
     public bool Buyable(Upgradetipe type)
@@ -91,7 +90,7 @@ public class Upgrademanager : MonoBehaviour
 
     float Dropspeeat(int level) => 1f + Dropspeedperlevel * level;
     int Rollsat(int level) => 1 + level / Levelsperextraroll;
-    float Rateat(int Boughtlevel) => (Baseautorate + Buyspeedperlevel * Boughtlevel) * Dropspeedmult;
+    float Rateat(int Boughtlevel) => Baseautorate * Mathf.Pow(Buyspeedgrowth, Boughtlevel) * Dropspeedmult;
 
     public void Setauto(bool on)
     {

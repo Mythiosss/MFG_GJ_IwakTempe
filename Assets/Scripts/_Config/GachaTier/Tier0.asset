@@ -15,9 +15,14 @@ MonoBehaviour:
   tierName: T0
   cost: 0
   unlockDay: 1
+  unlockMoney: 0
+  valueByDay:
+  - 1
+  - 50
+  - 20000
   maxLevel: 10
   luckBaseCost: 80
-  luckBonus: 0.05
+  luckBonus: 0.25
   entries:
   - ball: {fileID: 11400000, guid: cb9fcb9f0a0801041a1e0afd8d9fed0c, type: 2}
     weight: 100

@@ -37,7 +37,7 @@ MonoBehaviour:
     choices: []
     jumpTo: -1
     endsDialogue: 0
-  - speaker: {fileID: 0}
+  - speaker: {fileID: 11400000, guid: 5df3bb1aa9434129a7486dd58f55348d, type: 2}
     portrait: {fileID: 0}
     side: 0
     text: Just about, sir.
@@ -66,7 +66,7 @@ MonoBehaviour:
       endsDialogue: 0
     jumpTo: -1
     endsDialogue: 0
-  - speaker: {fileID: 0}
+  - speaker: {fileID: 11400000, guid: 5df3bb1aa9434129a7486dd58f55348d, type: 2}
     portrait: {fileID: 0}
     side: 0
     text: ...
@@ -96,7 +96,7 @@ MonoBehaviour:
     choices: []
     jumpTo: 9
     endsDialogue: 0
-  - speaker: {fileID: 0}
+  - speaker: {fileID: 11400000, guid: 5df3bb1aa9434129a7486dd58f55348d, type: 2}
     portrait: {fileID: 0}
     side: 0
     text: You'd probably win, sir.
@@ -116,7 +116,7 @@ MonoBehaviour:
     choices: []
     jumpTo: 9
     endsDialogue: 0
-  - speaker: {fileID: 0}
+  - speaker: {fileID: 11400000, guid: 5df3bb1aa9434129a7486dd58f55348d, type: 2}
     portrait: {fileID: 0}
     side: 0
     text: I'll take that, sir.
@@ -136,7 +136,7 @@ MonoBehaviour:
     choices: []
     jumpTo: -1
     endsDialogue: 0
-  - speaker: {fileID: 0}
+  - speaker: {fileID: 11400000, guid: 5df3bb1aa9434129a7486dd58f55348d, type: 2}
     portrait: {fileID: 0}
     side: 0
     text: Colonel.
@@ -326,7 +326,7 @@ MonoBehaviour:
     choices: []
     jumpTo: -1
     endsDialogue: 0
-  - speaker: {fileID: 0}
+  - speaker: {fileID: 11400000, guid: 5df3bb1aa9434129a7486dd58f55348d, type: 2}
     portrait: {fileID: 0}
     side: 0
     text: For the record, Mr. Hero, your winnings are yours, sir.
@@ -336,7 +336,7 @@ MonoBehaviour:
     choices: []
     jumpTo: -1
     endsDialogue: 0
-  - speaker: {fileID: 0}
+  - speaker: {fileID: 11400000, guid: 5df3bb1aa9434129a7486dd58f55348d, type: 2}
     portrait: {fileID: 0}
     side: 0
     text: The Colonel insisted.

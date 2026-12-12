@@ -15,9 +15,11 @@ MonoBehaviour:
   tierName: T2
   cost: 385
   unlockDay: 2
+  unlockMoney: 150000
+  valueByDay: []
   maxLevel: 10
   luckBaseCost: 20000
-  luckBonus: 0.05
+  luckBonus: 0.25
   entries:
   - ball: {fileID: 11400000, guid: cef693b433be85d4595a9c94f8d6abe3, type: 2}
     weight: 30

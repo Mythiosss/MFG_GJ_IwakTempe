@@ -17,7 +17,7 @@ MonoBehaviour:
   music: {fileID: 8300000, guid: 665bd2d44a4f20b46bee277d145b3647, type: 3}
   ambience: {fileID: 8300000, guid: 471b728bcb2205d4f8d62ea272aee2ab, type: 3}
   lines:
-  - speaker: {fileID: 0}
+  - speaker: {fileID: 11400000, guid: 5df3bb1aa9434129a7486dd58f55348d, type: 2}
     portrait: {fileID: 0}
     side: 0
     text: Mr. Hero. Big night?
@@ -37,7 +37,7 @@ MonoBehaviour:
     choices: []
     jumpTo: -1
     endsDialogue: 0
-  - speaker: {fileID: 0}
+  - speaker: {fileID: 11400000, guid: 5df3bb1aa9434129a7486dd58f55348d, type: 2}
     portrait: {fileID: 0}
     side: 0
     text: They usually are, sir.
@@ -67,7 +67,7 @@ MonoBehaviour:
     choices: []
     jumpTo: -1
     endsDialogue: 0
-  - speaker: {fileID: 0}
+  - speaker: {fileID: 11400000, guid: 5df3bb1aa9434129a7486dd58f55348d, type: 2}
     portrait: {fileID: 0}
     side: 0
     text: Of course, sir.
@@ -77,7 +77,7 @@ MonoBehaviour:
     choices: []
     jumpTo: -1
     endsDialogue: 0
-  - speaker: {fileID: 0}
+  - speaker: {fileID: 11400000, guid: 5df3bb1aa9434129a7486dd58f55348d, type: 2}
     portrait: {fileID: 0}
     side: 0
     text: I'll hold you to it.
@@ -97,7 +97,7 @@ MonoBehaviour:
     choices: []
     jumpTo: -1
     endsDialogue: 0
-  - speaker: {fileID: 0}
+  - speaker: {fileID: 11400000, guid: 5df3bb1aa9434129a7486dd58f55348d, type: 2}
     portrait: {fileID: 0}
     side: 0
     text: Customer service, sir.

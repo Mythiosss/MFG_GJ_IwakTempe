@@ -6962,7 +6962,10 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::Daymanager
   gachaManager: {fileID: 934219474}
   Chapter: []
-  Daytarget: f82a0000a861000060ea0000
+  Daytarget:
+  - 11000
+  - 11000000
+  - 11000000000
   tiername:
   - BRONZE
   - SILVER
@@ -7018,14 +7021,14 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::Upgrademanager
   Maxlvl: 10
   PAutodrop: 500
-  Pdropspeed: 300
-  PRollperclick: 300
-  PBuyspeed: 200
+  Pdropspeed: 75
+  PRollperclick: 75
+  PBuyspeed: 50
   Autoon: 1
   Dropspeedperlevel: 0.05
   Baseautorate: 2
-  Buyspeedperlevel: 0.2
-  Levelsperextraroll: 3
+  Buyspeedgrowth: 1.118
+  Levelsperextraroll: 5
 --- !u!114 &934219477
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -7038,7 +7041,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 0ff9fae258aa010459dd7c5d9011101d, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::CurrencyManager
-  startingCoins: 500
+  startingCoins: 0
   saveInterval: 1
 --- !u!4 &934219478
 Transform:
