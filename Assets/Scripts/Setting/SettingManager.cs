@@ -1,3 +1,4 @@
+using System.Collections.Generic;
 using TMPro;
 using UnityEngine;
 using UnityEngine.SceneManagement;
@@ -19,11 +20,21 @@ public class SettingsManager : MonoBehaviour
     [SerializeField] TMP_Dropdown refreshRateDropdown;
     [SerializeField] Toggle vsyncToggle;
 
+    [Header("Tabs")]
+    [SerializeField] Button audioTabButton;
+    [SerializeField] TMP_Text audioTabText;
+    [SerializeField] Button graphicTabButton;
+    [SerializeField] TMP_Text graphicTabText;
+    [SerializeField] Color selectedTextColor = Color.white;
+    [SerializeField] Color unselectedTextColor = Color.black;
+
     SettingsData data;
 
     void Awake()
     {
         data = SettingStorage.Data;
+
+        PopulateRefreshRates();
 
         masterSlider.SetValueWithoutNotify(data.master);
         musicSlider.SetValueWithoutNotify(data.music);
@@ -45,12 +56,14 @@ public class SettingsManager : MonoBehaviour
     {
         audioPanel.SetActive(true);
         graphicPanel.SetActive(false);
+        RefreshTabs(true);
     }
 
     public void OpenGraphic()
     {
         audioPanel.SetActive(false);
         graphicPanel.SetActive(true);
+        RefreshTabs(false);
     }
 
     public void Exit()
@@ -59,13 +72,45 @@ public class SettingsManager : MonoBehaviour
         SceneManager.UnloadSceneAsync(gameObject.scene);
     }
 
+    void RefreshTabs(bool audioSelected)
+    {
+        audioTabButton.interactable = !audioSelected;
+        graphicTabButton.interactable = audioSelected;
+
+        audioTabText.color = audioSelected ? selectedTextColor : unselectedTextColor;
+        graphicTabText.color = audioSelected ? unselectedTextColor : selectedTextColor;
+    }
+
+    void PopulateRefreshRates()
+    {
+        var rates = new SortedSet<int> { 30, 60 };
+
+        foreach (var r in Screen.resolutions)
+            rates.Add(Mathf.RoundToInt((float)r.refreshRateRatio.value));
+
+        var options = new List<string>();
+        foreach (int hz in rates) options.Add(hz + " Hz");
+
+        refreshRateDropdown.ClearOptions();
+        refreshRateDropdown.AddOptions(options);
+    }
+
     int FindRefreshIndex(int hz)
     {
+        int best = 0;
+        int bestDiff = int.MaxValue;
+
         for (int i = 0; i < refreshRateDropdown.options.Count; i++)
         {
-            if (ParseHz(refreshRateDropdown.options[i].text) == hz) return i;
+            int diff = Mathf.Abs(ParseHz(refreshRateDropdown.options[i].text) - hz);
+            if (diff < bestDiff)
+            {
+                bestDiff = diff;
+                best = i;
+            }
         }
-        return refreshRateDropdown.value;
+
+        return best;
     }
 
     int ParseHz(string text)
@@ -115,4 +160,6 @@ public class SettingsManager : MonoBehaviour
         data.vsync = on;
         SettingStorage.ApplyGraphics(data);
     }
+
+
 }
