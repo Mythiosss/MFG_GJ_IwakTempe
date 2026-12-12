@@ -1,10 +1,10 @@
 fileFormatVersion: 2
-guid: fd5e4419e8739c542ae9d48b6221f8aa
+guid: 954d5f6586808084ba68d74e6890bedf
 TextureImporter:
   internalIDToNameTable:
   - first:
-      213: -149383996460357784
-    second: Polite_cool_talk_0
+      213: -6522177721856192444
+    second: alice_sad_default_0
   externalObjects: {}
   serializedVersion: 13
   mipmaps:
@@ -113,13 +113,13 @@ TextureImporter:
     serializedVersion: 2
     sprites:
     - serializedVersion: 2
-      name: Polite_cool_talk_0
+      name: alice_sad_default_0
       rect:
         serializedVersion: 2
-        x: 0
+        x: 347
         y: 0
-        width: 1536
-        height: 2048
+        width: 842
+        height: 1862
       alignment: 0
       pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -128,8 +128,8 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: -1
       bones: []
-      spriteID: 8672ad3fb084dedf0800000000000000
-      internalID: -149383996460357784
+      spriteID: 4409bcefae19c75a0800000000000000
+      internalID: -6522177721856192444
       vertices: []
       indices: 
       edges: []
@@ -148,7 +148,7 @@ TextureImporter:
     spriteCustomMetadata:
       entries: []
     nameFileIdTable:
-      Polite_cool_talk_0: -149383996460357784
+      alice_sad_default_0: -6522177721856192444
   mipmapLimitGroupName: 
   pSDRemoveMatte: 0
   userData: 
