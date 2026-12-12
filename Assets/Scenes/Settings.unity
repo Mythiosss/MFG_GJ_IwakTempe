@@ -2032,7 +2032,7 @@ GameObject:
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
-  m_IsActive: 1
+  m_IsActive: 0
 --- !u!114 &373644300
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -9662,7 +9662,7 @@ MonoBehaviour:
       m_Calls:
       - m_Target: {fileID: 282305012}
         m_TargetAssemblyTypeName: SettingsManager, Assembly-CSharp
-        m_MethodName: OnMaster
+        m_MethodName: OnMusic
         m_Mode: 0
         m_Arguments:
           m_ObjectArgument: {fileID: 0}
@@ -11086,7 +11086,7 @@ MonoBehaviour:
       m_Calls:
       - m_Target: {fileID: 282305012}
         m_TargetAssemblyTypeName: SettingsManager, Assembly-CSharp
-        m_MethodName: OnMaster
+        m_MethodName: OnSfx
         m_Mode: 0
         m_Arguments:
           m_ObjectArgument: {fileID: 0}
