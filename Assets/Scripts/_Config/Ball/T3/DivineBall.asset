@@ -13,7 +13,7 @@ MonoBehaviour:
   m_Name: DivineBall
   m_EditorClassIdentifier: Assembly-CSharp::BallData
   id: divineball
-  displayName: Divine
+  displayName: Divine Ball
   rarity: 3
-  sprite: {fileID: 2705337262648682568, guid: 41d4187786a378543ac8f164247cd54f, type: 3}
-  value: 450000
+  sprite: {fileID: 21300000, guid: 7622401bbd06ede4283f473b6e7a4fbf, type: 3}
+  value: 777
