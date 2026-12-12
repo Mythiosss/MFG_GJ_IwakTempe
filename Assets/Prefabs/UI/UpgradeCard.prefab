@@ -9,6 +9,7 @@ GameObject:
   serializedVersion: 6
   m_Component:
   - component: {fileID: 1373704025760238758}
+  - component: {fileID: 8532610136006056067}
   m_Layer: 5
   m_Name: UpgradeCard
   m_TagString: Untagged
@@ -37,6 +38,26 @@ RectTransform:
   m_AnchoredPosition: {x: 0, y: 0}
   m_SizeDelta: {x: 263.0945, y: 81.5328}
   m_Pivot: {x: 0.5, y: 0.5}
+--- !u!114 &8532610136006056067
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 614122434554445644}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 7977e6be847db624297eeddca0638eec, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::UpgradeUI
+  type: 1
+  Tlevel: {fileID: 1833037369688864082}
+  TCost: {fileID: 3722180554726044099}
+  BBuy: {fileID: 4194305567174283815}
+  Bimage: {fileID: 6869970587556845505}
+  Btex: {fileID: 2588045418776850997}
+  On: {fileID: 610908720128868772, guid: 3bbd433866647d14f9578835f17505f7, type: 3}
+  Off: {fileID: -5052256294456816063, guid: 6aac883f33418fc4f9bc02753ac3341d, type: 3}
 --- !u!1 &709809941447026261
 GameObject:
   m_ObjectHideFlags: 0
@@ -72,7 +93,7 @@ RectTransform:
   m_AnchorMin: {x: 0, y: 0}
   m_AnchorMax: {x: 0, y: 0}
   m_AnchoredPosition: {x: 0, y: 0}
-  m_SizeDelta: {x: 112.7266, y: 17.3844}
+  m_SizeDelta: {x: 100, y: 17.3844}
   m_Pivot: {x: 0, y: 1}
 --- !u!222 &6750571156133984399
 CanvasRenderer:
@@ -102,7 +123,7 @@ MonoBehaviour:
   m_OnCullStateChanged:
     m_PersistentCalls:
       m_Calls: []
-  m_text: Auto Drop
+  m_text: Drop Speed
   m_isRightToLeft: 0
   m_fontAsset: {fileID: 11400000, guid: ee843f14d0be1bb45a06f91e43db1b63, type: 2}
   m_sharedMaterial: {fileID: 746199070058054429, guid: ee843f14d0be1bb45a06f91e43db1b63, type: 2}
@@ -854,7 +875,7 @@ RectTransform:
   m_AnchorMin: {x: 0, y: 0}
   m_AnchorMax: {x: 0, y: 0}
   m_AnchoredPosition: {x: 0, y: 0}
-  m_SizeDelta: {x: 10.3115, y: 17.3844}
+  m_SizeDelta: {x: 20.311, y: 17.3844}
   m_Pivot: {x: 0, y: 1}
 --- !u!222 &972342618581182089
 CanvasRenderer:
@@ -918,7 +939,7 @@ MonoBehaviour:
   m_fontSizeMin: 7
   m_fontSizeMax: 13
   m_fontStyle: 1
-  m_HorizontalAlignment: 2
+  m_HorizontalAlignment: 4
   m_VerticalAlignment: 512
   m_textAlignment: 65535
   m_characterSpacing: 0
@@ -1152,7 +1173,7 @@ MonoBehaviour:
   m_OnClick:
     m_PersistentCalls:
       m_Calls:
-      - m_Target: {fileID: 0}
+      - m_Target: {fileID: 8532610136006056067}
         m_TargetAssemblyTypeName: UpgradeUI, Assembly-CSharp
         m_MethodName: Trybuy
         m_Mode: 1
@@ -1292,7 +1313,7 @@ MonoBehaviour:
   m_OnCullStateChanged:
     m_PersistentCalls:
       m_Calls: []
-  m_text: Free
+  m_text: Price
   m_isRightToLeft: 0
   m_fontAsset: {fileID: 11400000, guid: ee843f14d0be1bb45a06f91e43db1b63, type: 2}
   m_sharedMaterial: {fileID: 746199070058054429, guid: ee843f14d0be1bb45a06f91e43db1b63, type: 2}
@@ -1326,7 +1347,7 @@ MonoBehaviour:
   m_fontSizeMin: 7
   m_fontSizeMax: 13
   m_fontStyle: 1
-  m_HorizontalAlignment: 2
+  m_HorizontalAlignment: 1
   m_VerticalAlignment: 512
   m_textAlignment: 65535
   m_characterSpacing: 0
