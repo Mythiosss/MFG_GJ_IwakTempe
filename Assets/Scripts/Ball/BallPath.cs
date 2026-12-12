@@ -5,6 +5,7 @@ public class BallPath : MonoBehaviour
     public float airtime = 0.18f;  
     public float Arch = 0.35f; 
     public float Speed = 1f;      
+    public float dropTime = 0.35f;
 
     static Vector2 topobstacle;
     static float Spacing;
@@ -13,6 +14,7 @@ public class BallPath : MonoBehaviour
     static float obstacleradius;
 
     static Catcher[] slot;
+    static GameObject board;
 
     Ball ball;
     Vector2 ofset;     
@@ -33,7 +35,7 @@ public class BallPath : MonoBehaviour
     // Start is called once before the first execution of Update after the MonoBehaviour is created
     void Start()
     {
-        if (slot == null || slot.Length == 0 || slot[0] == null) boardsetup();
+        if (board == null || !board.activeInHierarchy) boardsetup();
 
         ball = GetComponent<Ball>();
 
@@ -48,18 +50,30 @@ public class BallPath : MonoBehaviour
         row = 0;
         index = 0;
         to = Obstacletop(row, index);
+
+        // start straight above the first pin so the drop is a clean vertical fall
+        from.x = to.x;
+        transform.position = from - ofset;
     }
     // Update is called once per frame
     void Update()
     {
         if (Daymanager.Paus) return; 
 
-        t += Time.deltaTime * Speed / airtime;
+        t += Time.deltaTime * Speed / (firstDrop ? dropTime : airtime);
 
         if (t < 1f)
         {
-            float arc = firstDrop ? 0f : Arch * 4f * t * (1f - t);
-            Vector2 pos = Vector2.Lerp(from, to, t) + Vector2.up * arc;
+            Vector2 pos;
+            if (firstDrop)
+            {
+                // t squared so it speeds up like a real fall
+                pos = Vector2.Lerp(from, to, t * t);
+            }
+            else
+            {
+                pos = Vector2.Lerp(from, to, t) + Vector2.up * Arch * 4f * t * (1f - t);
+            }
             transform.position = pos - ofset;
             return;
         }
@@ -126,7 +140,7 @@ public class BallPath : MonoBehaviour
     
     static void boardsetup()
     {
-        GameObject board = GameObject.Find("board");
+        board = GameObject.Find("board");
         List<Vector2> bord = new List<Vector2>();
         foreach (Transform child in board.transform)
         {

@@ -155,6 +155,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: ef958822712a55c4da89aa610577a612, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::BallPath
-  airtime: 0.18
-  Arch: 0.35
+  airtime: 0.25
+  Arch: 0.6
   Speed: 1
+  dropTime: 0.35
