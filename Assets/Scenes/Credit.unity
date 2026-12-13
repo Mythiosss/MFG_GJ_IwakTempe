@@ -535,7 +535,6 @@ GameObject:
   - component: {fileID: 1490515415}
   - component: {fileID: 1490515414}
   - component: {fileID: 1490515413}
-  - component: {fileID: 1490515412}
   m_Layer: 5
   m_Name: Canvas
   m_TagString: Untagged
@@ -543,34 +542,6 @@ GameObject:
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
   m_IsActive: 1
---- !u!114 &1490515412
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 1490515411}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 7673f6ff2af3886458dd0dede9422bc9, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: Assembly-CSharp::CreditsScroller
-  mainMenuSceneName: MainMenu
-  delayBeforeLoadScene: 2
-  title: Plinzko
-  titleSizePercent: 250
-  creditEntries: []
-  spaceBetweenGroups: 2
-  startSprite: {fileID: 0}
-  endSprite: {fileID: 0}
-  creditsText: {fileID: 0}
-  startImage: {fileID: 0}
-  endImage: {fileID: 0}
-  textRect: {fileID: 0}
-  panel: {fileID: 0}
-  textWidth: 1200
-  scrollSpeed: 60
-  fastForwardMultiplier: 3
 --- !u!114 &1490515413
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -867,8 +838,8 @@ MonoBehaviour:
       m_Calls: []
   m_text: Credit
   m_isRightToLeft: 0
-  m_fontAsset: {fileID: 11400000, guid: 8f586378b4e144a9851e7b34d9b748ee, type: 2}
-  m_sharedMaterial: {fileID: 2180264, guid: 8f586378b4e144a9851e7b34d9b748ee, type: 2}
+  m_fontAsset: {fileID: 11400000, guid: ee843f14d0be1bb45a06f91e43db1b63, type: 2}
+  m_sharedMaterial: {fileID: 746199070058054429, guid: ee843f14d0be1bb45a06f91e43db1b63, type: 2}
   m_fontSharedMaterials: []
   m_fontMaterial: {fileID: 0}
   m_fontMaterials: []

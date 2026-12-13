@@ -18,7 +18,7 @@ public class DialogueTrigger : MonoBehaviour
         yield return new WaitWhile(() => DialogueManager.Instance.IsRunning);
         if (!story) yield break;
 
-        if (nextScene == "MainMenu") SaveScene("Game");
+        if (nextScene == "Credit") SaveScene("Game");
         SceneFader.Load(nextScene);
     }
 
