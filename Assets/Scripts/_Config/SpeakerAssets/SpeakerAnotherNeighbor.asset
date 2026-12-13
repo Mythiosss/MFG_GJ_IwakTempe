@@ -13,7 +13,12 @@ MonoBehaviour:
   m_Name: SpeakerAnotherNeighbor
   m_EditorClassIdentifier: Assembly-CSharp::SpeakerAsset
   displayName: Another Neighbor
-  portrait: {fileID: -238665264821610188, guid: 8907fc224b6308d4caac3e48d71163ff, type: 3}
+  portrait: {fileID: 21300000, guid: 314d16a9209a420f853573a970883342, type: 3}
+  talkSprites:
+  - idle: {fileID: 21300000, guid: 314d16a9209a420f853573a970883342, type: 3}
+    talk: {fileID: 21300000, guid: 4af9d56c189840b5a2c294f0496dfead, type: 3}
+  - idle: {fileID: 21300000, guid: 8612c968b2af4083bef5345d4951b5b6, type: 3}
+    talk: {fileID: 21300000, guid: 4af9d56c189840b5a2c294f0496dfead, type: 3}
   voice: {fileID: 8300000, guid: 08977eaad2d88d34fade91a2fe8474e9, type: 3}
   voicePitch: {x: 0.98, y: 1.03}
   accentColor: {r: 0.63921569, g: 0.87843137, b: 0.28235294, a: 1}

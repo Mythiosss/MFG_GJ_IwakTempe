@@ -23,6 +23,12 @@ MonoBehaviour:
     talk: {fileID: 21300000, guid: 0176321d1d10d4744b5e92ca28713147, type: 3}
   - idle: {fileID: 21300000, guid: 72cdae26510c5b14b8ae8d22cd467448, type: 3}
     talk: {fileID: 21300000, guid: 1ce0fb80ebbbdd845a553a8ecb5edf06, type: 3}
+  - idle: {fileID: 21300000, guid: 430bfaaacc2f45648b793abc5c1f2139, type: 3}
+    talk: {fileID: 21300000, guid: d156a177bb2e4124b93d4621db51413c, type: 3}
+  - idle: {fileID: 21300000, guid: faaebc750a8446f4bd00f0d402f7dafa, type: 3}
+    talk: {fileID: 21300000, guid: dabed18762d3402395acd551bc233889, type: 3}
+  - idle: {fileID: 21300000, guid: f1cb102f869f42b4be96ea0ad4379cf3, type: 3}
+    talk: {fileID: 21300000, guid: 3e1e6c1c6446460a9207a04b47883ea2, type: 3}
   voice: {fileID: 8300000, guid: d4b5ab44385684b40bde9ab90758ff64, type: 3}
   voicePitch: {x: 0.9, y: 1}
   accentColor: {r: 1, g: 0.8235294, b: 0.24705882, a: 1}

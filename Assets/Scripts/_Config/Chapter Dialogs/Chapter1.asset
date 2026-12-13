@@ -876,7 +876,7 @@ MonoBehaviour:
     jumpTo: -1
     endsDialogue: 0
   - speaker: {fileID: 11400000, guid: 996aacb2adb2ad744a552ff42aebbf49, type: 2}
-    portrait: {fileID: 0}
+    portrait: {fileID: 21300000, guid: 02cfc49bf5634f098f0348607529a675, type: 3}
     side: 0
     thought: 0
     text: SHE KEPT THE FLOWERS.
@@ -887,7 +887,7 @@ MonoBehaviour:
     jumpTo: -1
     endsDialogue: 0
   - speaker: {fileID: 11400000, guid: 997d98ea0d47a134f9234a3e8ea354a6, type: 2}
-    portrait: {fileID: 0}
+    portrait: {fileID: 21300000, guid: 314d16a9209a420f853573a970883342, type: 3}
     side: 0
     thought: 0
     text: I SAW.
