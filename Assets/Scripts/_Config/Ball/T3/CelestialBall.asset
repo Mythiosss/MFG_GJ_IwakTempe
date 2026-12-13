@@ -16,4 +16,4 @@ MonoBehaviour:
   displayName: Celestial Ball
   rarity: 3
   sprite: {fileID: 21300000, guid: b9beae7e226dd24489fb4494bdd02ef5, type: 3}
-  value: 835
+  value: 1000000

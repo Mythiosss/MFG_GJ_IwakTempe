@@ -16,4 +16,4 @@ MonoBehaviour:
   displayName: Rainbow Ball
   rarity: 2
   sprite: {fileID: 21300000, guid: 8ce5fa408a59b3344971a6f86d3f2864, type: 3}
-  value: 100
+  value: 3500

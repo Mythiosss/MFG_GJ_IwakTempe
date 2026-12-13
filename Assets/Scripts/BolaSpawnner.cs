@@ -5,12 +5,11 @@ public class BallSpawner : MonoBehaviour
     public float randomX = 0.2f;
     public float Xmin = 0.03f;
     public GameObject bola;
-    // seconds a ball takes to fall on the day 1, 2 and 3 machines
     public float[] fallSeconds = { 3.12f, 3.45f, 3.75f };
 
     public void Spawnbola(BallData data, double value, float delay = 0f)
     { 
-        SaveSystem.Data.ballsRolled++; // written to disk with the coins that paid for it
+        SaveSystem.Data.ballsRolled++;
         float offset = Random.Range(Xmin, randomX);
         if (Random.value < 0.5f)
         { 

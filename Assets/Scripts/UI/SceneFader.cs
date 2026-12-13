@@ -3,7 +3,6 @@ using System.Collections;
 using UnityEngine;
 using UnityEngine.SceneManagement;
 
-// black overlay that survives scene loads; its look lives in Resources/SceneFader.prefab
 public class SceneFader : MonoBehaviour
 {
     [SerializeField] private CanvasGroup screen;
@@ -22,7 +21,6 @@ public class SceneFader : MonoBehaviour
 
     public static void Load(string scene) => Transition(() => SceneManager.LoadSceneAsync(scene));
 
-    // fade to black, apply the change, fade back in; ignored while a fade is already running
     public static void Transition(Func<AsyncOperation> change)
     {
         if (!instance.busy) instance.StartCoroutine(instance.Run(change));
@@ -46,7 +44,6 @@ public class SceneFader : MonoBehaviour
     {
         while (!Mathf.Approximately(screen.alpha, to))
         {
-            // capped so the long first frame after a load doesn't skip the fade
             float step = Mathf.Min(Time.unscaledDeltaTime, 0.05f) / fadeTime;
             screen.alpha = Mathf.MoveTowards(screen.alpha, to, step);
             yield return null;

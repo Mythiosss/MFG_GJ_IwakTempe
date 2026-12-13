@@ -20,7 +20,7 @@ MonoBehaviour:
   - 1
   - 50
   - 20000
-  maxLevel: 10
+  maxLevel: 0
   luckBaseCost: 80
   luckBonus: 0.25
   entries:

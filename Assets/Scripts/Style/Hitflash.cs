@@ -8,7 +8,7 @@ public class Hitflash : MonoBehaviour
 
     SpriteRenderer visual;
     Transform visualTransform;
-    Color Colorr;
+    Color restColor;
     float timer;
 
     void Awake()
@@ -27,12 +27,10 @@ public class Hitflash : MonoBehaviour
             return;
         }
 
-        Colorr = visual.color;
+        restColor = visual.color;
         enabled = false;
 
-
     }
-
 
     void OnCollisionEnter2D(Collision2D other)
     {
@@ -48,11 +46,6 @@ public class Hitflash : MonoBehaviour
         timer = 0f;
         enabled = true;
     }
-    // Start is called once before the first execution of Update after the MonoBehaviour is created
-    void Start()
-    {
-
-    }
   
 
     public void Flash()
@@ -65,7 +58,6 @@ public class Hitflash : MonoBehaviour
         enabled = true;
     }
 
-  // Update is called once per frame
     void Update()
     {
         timer += Time.deltaTime;
@@ -73,13 +65,13 @@ public class Hitflash : MonoBehaviour
 
         if (k >= 1f)
         {
-            visual.color = Colorr;
+            visual.color = restColor;
             visualTransform.localScale = Vector3.one;
             enabled = false;
             return;
         }
 
-        visual.color = Color.Lerp(flashColor, Colorr, k);
+        visual.color = Color.Lerp(flashColor, restColor, k);
         float s = Mathf.Lerp(Popsize, 1f, k);
         visualTransform.localScale = new Vector3(s, s, 1f);
     }

@@ -25,7 +25,7 @@ public class CurrencyUI : MonoBehaviour
 
     void Refresh(double coins)
     {
-        coinText.text = Compact(coins);
+        coinText.text = Money(coins);
     }
 
     public static string Money(double v)

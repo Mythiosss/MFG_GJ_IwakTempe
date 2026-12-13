@@ -11,12 +11,6 @@ public class DayUI : MonoBehaviour
     public Slider Slider;
     private int day = 0;
 
-    // Start is called once before the first execution of Update after the MonoBehaviour is created
-    void Start()
-    {
-
-    }
-    // Update is called once per frame
     void Update()
     {
 
@@ -28,7 +22,7 @@ public class DayUI : MonoBehaviour
         }
 
         Slider.value = (float)(CurrencyManager.Instance.Coins / Daymanager.Target);
-        int hasil = (int)Daymanager.time;
-        Timertext.text = (hasil / 60).ToString("00") + ":" + (hasil % 60).ToString("00");
+        int seconds = (int)Daymanager.time;
+        Timertext.text = (seconds / 60).ToString("00") + ":" + (seconds % 60).ToString("00");
     }
 }

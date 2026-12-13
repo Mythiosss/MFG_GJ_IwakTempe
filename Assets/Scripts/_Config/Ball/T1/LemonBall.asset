@@ -16,4 +16,4 @@ MonoBehaviour:
   displayName: Lemon Ball
   rarity: 1
   sprite: {fileID: 21300000, guid: 7c27c4a14d6b41d4aa4d4f117c667d1c, type: 3}
-  value: 18
+  value: 15

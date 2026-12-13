@@ -28,7 +28,7 @@ MonoBehaviour:
     jumpTo: -1
     endsDialogue: 0
   - speaker: {fileID: 11400000, guid: 28e78786c33eeea40a2c9c60fc380edc, type: 2}
-    portrait: {fileID: 0}
+    portrait: {fileID: 21300000, guid: 46b5e577533847b380e3242a06147aa2, type: 3}
     side: 1
     text: Last night.
     sfx: {fileID: 0}
@@ -48,7 +48,7 @@ MonoBehaviour:
     jumpTo: -1
     endsDialogue: 0
   - speaker: {fileID: 11400000, guid: 28e78786c33eeea40a2c9c60fc380edc, type: 2}
-    portrait: {fileID: 0}
+    portrait: {fileID: 21300000, guid: f1788b4ed0554a4f963d2dd5f09e532b, type: 3}
     side: 1
     text: '''Two o''clock. Go home.'''
     sfx: {fileID: 0}
@@ -58,7 +58,7 @@ MonoBehaviour:
     jumpTo: -1
     endsDialogue: 0
   - speaker: {fileID: 11400000, guid: 28e78786c33eeea40a2c9c60fc380edc, type: 2}
-    portrait: {fileID: 0}
+    portrait: {fileID: 21300000, guid: 46b5e577533847b380e3242a06147aa2, type: 3}
     side: 1
     text: When this goes off, I'm done. Whatever the number says.
     sfx: {fileID: 0}
@@ -88,7 +88,7 @@ MonoBehaviour:
     jumpTo: -1
     endsDialogue: 0
   - speaker: {fileID: 11400000, guid: 28e78786c33eeea40a2c9c60fc380edc, type: 2}
-    portrait: {fileID: 0}
+    portrait: {fileID: 21300000, guid: 46b5e577533847b380e3242a06147aa2, type: 3}
     side: 1
     text: ...You're weirdly okay with that.
     sfx: {fileID: 0}

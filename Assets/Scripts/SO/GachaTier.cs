@@ -32,7 +32,6 @@ public class GachaTier : ScriptableObject
     public double Value(BallData ball, int day) =>
         valueByDay == null || valueByDay.Length == 0 ? ball.value : valueByDay[Mathf.Clamp(day - 1, 0, valueByDay.Length - 1)];
 
-    // later entries are rarer and gain more from each luck level
     float EffectiveWeight(int i, int luck)
     {
         Entry e = entries[i];

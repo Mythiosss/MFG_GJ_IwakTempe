@@ -6,18 +6,14 @@ public class Catcher : MonoBehaviour
     public float Mult = 1f;
     [SerializeField] JackpotPopup jackpot;
     [SerializeField] TMP_Text Tmult;
+    [SerializeField] MoneyPopup moneyPopup;
+    [SerializeField] float popupOffset = 0.65f;
 
-    // Start is called once before the first execution of Update after the MonoBehaviour is created
     void Start()
     {
         if (Tmult != null) Tmult.text = Mult + "x";
     }
 
-    // Update is called once per frame
-    void Update()
-    {
-
-    }
     void OnTriggerEnter2D(Collider2D stuf)
     {
         if (stuf.attachedRigidbody == null) return;
@@ -29,7 +25,6 @@ public class Catcher : MonoBehaviour
         Destroy(stuf.attachedRigidbody.gameObject);
     }
 
-
     public void pay(Ball boool)
     {
         if (boool == null || boool.Data == null) return;
@@ -38,6 +33,7 @@ public class Catcher : MonoBehaviour
 
         CurrencyManager.Instance.Add(payout);
         if (jackpot != null) jackpot.Show(payout);
+        if (moneyPopup != null) Instantiate(moneyPopup, transform.position + Vector3.down * popupOffset, Quaternion.identity).Show(payout);
 
     }
 }

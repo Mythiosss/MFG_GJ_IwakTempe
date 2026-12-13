@@ -16,4 +16,4 @@ MonoBehaviour:
   displayName: Cyber Ball
   rarity: 2
   sprite: {fileID: 21300000, guid: 79f1863dc1632da49833892c2cb28737, type: 3}
-  value: 167
+  value: 5500

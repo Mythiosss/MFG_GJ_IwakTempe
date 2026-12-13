@@ -16,10 +16,10 @@ public class SaveData
     public int version = 1;
     public double coins = -1;
     public int day = 1;
-    public string scene; // where Load Game resumes
+    public string scene;
     public int ballsRolled;
     public int selectedTier = 0;
-    public int openTier; // highest tier bought into; stays open for the rest of the run
+    public int openTier;
     public bool autoOn = true;
     public int[] upgrades = new int[4];
     public List<LuckEntry> luck = new List<LuckEntry>();
