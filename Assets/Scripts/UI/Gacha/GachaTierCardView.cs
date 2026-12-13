@@ -35,17 +35,21 @@ public class GachaTierCardView : MonoBehaviour
         titleText.text = gachaTier.tierName;
         costText.text = gachaTier.cost <= 0 ? "Free" : CurrencyUI.Money(gachaTier.cost);
 
-        for (int i = chipParent.childCount - 1; i >= 0; i--)
-        {
-            Destroy(chipParent.GetChild(i).gameObject);
-        }
-
+        int used = 0;
         foreach (var e in gachaTier.entries)
         {
             float chance = gachaTier.GetChance(e, luck);
             if (chance <= 0f) continue;
-            Instantiate(chipPrefab, chipParent).Setup(e.ball, gachaTier.Value(e.ball, gachaManager.CurrentDay), chance);
+            BallViewUI chip = used < chipParent.childCount
+                ? chipParent.GetChild(used).GetComponent<BallViewUI>()
+                : Instantiate(chipPrefab, chipParent);
+            chip.gameObject.SetActive(true);
+            chip.Setup(e.ball, gachaTier.Value(e.ball, gachaManager.CurrentDay), chance);
+            used++;
         }
+
+        for (int i = used; i < chipParent.childCount; i++)
+            chipParent.GetChild(i).gameObject.SetActive(false);
 
         group.alpha = open ? 1f : 0.5f;
 
