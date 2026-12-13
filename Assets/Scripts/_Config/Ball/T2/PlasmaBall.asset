@@ -16,4 +16,4 @@ MonoBehaviour:
   displayName: Plasma Ball
   rarity: 2
   sprite: {fileID: 21300000, guid: 3da2ad69b226ea84688b59437acb6e01, type: 3}
-  value: 76
+  value: 1000

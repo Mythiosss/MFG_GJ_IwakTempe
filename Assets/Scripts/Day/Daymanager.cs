@@ -3,13 +3,10 @@ using UnityEngine;
 public class Daymanager : MonoBehaviour
 {
     public GachaManager gachaManager;
-    // scene played after finishing day 1, 2, 3
     public string[] storyAfterDay = { "Chapter2_After", "Chapter4_After", "Chapter5_After" };
     public double[] Daytarget;
     public string[] tiername;
     public GameObject[] machines;
-
-
 
     public int today { get; private set; }
     public float time { get; private set; }
@@ -17,7 +14,7 @@ public class Daymanager : MonoBehaviour
     {
         get { return DialogueManager.Instance != null && DialogueManager.Instance.IsRunning; }
     }
-void Awake()
+    void Awake()
     {
         today = SaveSystem.Data.day;
     }
@@ -31,12 +28,7 @@ void Awake()
     {
         get
         {
-            int i = today - 1;
-            if (i >= Daytarget.Length)
-            {
-                i = Daytarget.Length - 1;
-            }
-            return Daytarget[i];
+            return Daytarget[Mathf.Min(today, Daytarget.Length) - 1];
         }
     }
 
@@ -44,12 +36,7 @@ void Awake()
     {
         get
         {
-            int index = today - 1;
-            if (index >= tiername.Length)
-            {
-                index = tiername.Length - 1;
-            }
-            return tiername[index];
+            return tiername[Mathf.Min(today, tiername.Length) - 1];
         }
     }
 
@@ -87,7 +74,6 @@ void Awake()
 
         if (finished <= storyAfterDay.Length)
         {
-            // stop the board while the screen fades out
             enabled = false;
             gachaManager.enabled = false;
             ClearBalls(); // or they pay into the next day while fading
@@ -116,7 +102,6 @@ void Awake()
         ClearBalls();
     }
 
-    // balls still falling belong to the old board
     void ClearBalls()
     {
         foreach (BallPath ball in FindObjectsByType<BallPath>(FindObjectsSortMode.None))

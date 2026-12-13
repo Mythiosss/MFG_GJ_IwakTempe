@@ -6,7 +6,6 @@ public class SpeakerAsset : ScriptableObject
 {
     public string displayName;
     public Sprite portrait;
-    // poses without an entry here stay still while talking
     public TalkSprite[] talkSprites;
     public AudioClip voice;
     public Vector2 voicePitch = new Vector2(0.95f, 1.05f);

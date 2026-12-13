@@ -16,4 +16,4 @@ MonoBehaviour:
   displayName: Diamond Ball
   rarity: 2
   sprite: {fileID: 21300000, guid: 9ab9fffbf4edd1640b3b78e2da1412f5, type: 3}
-  value: 90
+  value: 2000

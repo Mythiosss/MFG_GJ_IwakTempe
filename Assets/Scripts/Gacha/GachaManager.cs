@@ -7,7 +7,7 @@ public class GachaManager : MonoBehaviour
     [SerializeField] List<GachaTier> tiers = new List<GachaTier>();
     [SerializeField] BallSpawner spawner;
     private float autoTimer = 0f;
-    private const float ClickGap = 0.08f; // spreads out the balls of one click
+    private const float ClickGap = 0.08f;
     private readonly Dictionary<(GachaTier, int), List<BallData>> bags = new Dictionary<(GachaTier, int), List<BallData>>();
 
     public IReadOnlyList<GachaTier> Tiers => tiers;
@@ -37,7 +37,7 @@ public class GachaManager : MonoBehaviour
         int next = SaveSystem.Data.openTier + 1;
         if (next >= tiers.Count || CurrentDay < tiers[next].unlockDay || coins < tiers[next].unlockMoney) return;
 
-        SaveSystem.Data.openTier = next; // written to disk with the coins that opened it
+        SaveSystem.Data.openTier = next;
         OnChanged?.Invoke();
     }
 

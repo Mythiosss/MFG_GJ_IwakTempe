@@ -42,8 +42,9 @@ public class GachaTierCardView : MonoBehaviour
 
         foreach (var e in gachaTier.entries)
         {
-            if (e.ball == null) continue;
-            Instantiate(chipPrefab, chipParent).Setup(e, gachaTier.Value(e.ball, gachaManager.CurrentDay), gachaTier.GetChance(e, luck), gachaTier.IsUnlocked(e, luck));
+            float chance = gachaTier.GetChance(e, luck);
+            if (chance <= 0f) continue;
+            Instantiate(chipPrefab, chipParent).Setup(e.ball, gachaTier.Value(e.ball, gachaManager.CurrentDay), chance);
         }
 
         group.alpha = open ? 1f : 0.5f;
@@ -62,6 +63,8 @@ public class GachaTierCardView : MonoBehaviour
         {
             infoText.text = "";
         }
+
+        infoText.transform.parent.gameObject.SetActive(infoText.text != "");
 
         selectButton.gameObject.SetActive(open);
         selectButton.interactable = !selected;

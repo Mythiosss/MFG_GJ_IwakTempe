@@ -16,4 +16,4 @@ MonoBehaviour:
   displayName: Star Ball
   rarity: 2
   sprite: {fileID: 21300000, guid: 93e37c44fbd539b41919d05a0e37d73a, type: 3}
-  value: 50
+  value: 500

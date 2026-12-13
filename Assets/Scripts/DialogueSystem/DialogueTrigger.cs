@@ -5,7 +5,7 @@ public class DialogueTrigger : MonoBehaviour
 {
     [SerializeField] private DialogueAsset dialogue;
     [SerializeField] private bool startOnLoad;
-    [SerializeField] private string nextScene; // empty for test scenes: nothing is saved or loaded
+    [SerializeField] private string nextScene;
 
     private IEnumerator Start()
     {
@@ -18,7 +18,6 @@ public class DialogueTrigger : MonoBehaviour
         yield return new WaitWhile(() => DialogueManager.Instance.IsRunning);
         if (!story) yield break;
 
-        // after the ending, Load Game goes back to free play
         if (nextScene == "MainMenu") SaveScene("Game");
         SceneFader.Load(nextScene);
     }

@@ -76,9 +76,10 @@ public class DialogueUI : MonoBehaviour
         other.SetDimmed(true);
         other.SetTextVisible(false);
         other.SetTalking(false);
-        active.SetTalking(line.speaker != null && face != null);
+        active.SetTalking(!line.thought && line.speaker != null && face != null);
 
         bodyText = active.BodyText;
+        bodyText.fontStyle = line.thought ? FontStyles.Italic : FontStyles.Normal;
         activeSlot = active;
         voice = line.speaker != null ? line.speaker.voice : null;
         if (line.speaker != null) voicePitch = line.speaker.voicePitch;

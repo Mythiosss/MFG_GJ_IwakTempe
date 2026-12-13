@@ -20,90 +20,99 @@ MonoBehaviour:
   - speaker: {fileID: 11400000, guid: 5df3bb1aa9434129a7486dd58f55348d, type: 2}
     portrait: {fileID: 0}
     side: 0
+    thought: 0
     text: Mr. Hero. Big night?
     sfx: {fileID: 0}
     sfxVolume: 1
-    background: {fileID: 0}
+    background: {fileID: 21300000, guid: ef8df155ce04853458141a014bf21d73, type: 3}
     choices: []
     jumpTo: -1
     endsDialogue: 0
   - speaker: {fileID: 11400000, guid: 28e78786c33eeea40a2c9c60fc380edc, type: 2}
-    portrait: {fileID: 0}
+    portrait: {fileID: 21300000, guid: 46b5e577533847b380e3242a06147aa2, type: 3}
     side: 1
+    thought: 0
     text: Last night.
     sfx: {fileID: 0}
     sfxVolume: 1
-    background: {fileID: 0}
+    background: {fileID: 21300000, guid: ef8df155ce04853458141a014bf21d73, type: 3}
     choices: []
     jumpTo: -1
     endsDialogue: 0
   - speaker: {fileID: 11400000, guid: 5df3bb1aa9434129a7486dd58f55348d, type: 2}
     portrait: {fileID: 0}
     side: 0
+    thought: 0
     text: They usually are, sir.
     sfx: {fileID: 0}
     sfxVolume: 1
-    background: {fileID: 0}
+    background: {fileID: 21300000, guid: ef8df155ce04853458141a014bf21d73, type: 3}
     choices: []
     jumpTo: -1
     endsDialogue: 0
   - speaker: {fileID: 11400000, guid: 28e78786c33eeea40a2c9c60fc380edc, type: 2}
-    portrait: {fileID: 0}
+    portrait: {fileID: 21300000, guid: f1788b4ed0554a4f963d2dd5f09e532b, type: 3}
     side: 1
+    thought: 0
     text: '''Two o''clock. Go home.'''
     sfx: {fileID: 0}
     sfxVolume: 1
-    background: {fileID: 0}
+    background: {fileID: 21300000, guid: ef8df155ce04853458141a014bf21d73, type: 3}
     choices: []
     jumpTo: -1
     endsDialogue: 0
   - speaker: {fileID: 11400000, guid: 28e78786c33eeea40a2c9c60fc380edc, type: 2}
-    portrait: {fileID: 0}
+    portrait: {fileID: 21300000, guid: 46b5e577533847b380e3242a06147aa2, type: 3}
     side: 1
+    thought: 0
     text: When this goes off, I'm done. Whatever the number says.
     sfx: {fileID: 0}
     sfxVolume: 1
-    background: {fileID: 0}
+    background: {fileID: 21300000, guid: ef8df155ce04853458141a014bf21d73, type: 3}
     choices: []
     jumpTo: -1
     endsDialogue: 0
   - speaker: {fileID: 11400000, guid: 5df3bb1aa9434129a7486dd58f55348d, type: 2}
     portrait: {fileID: 0}
     side: 0
+    thought: 0
     text: Of course, sir.
     sfx: {fileID: 0}
     sfxVolume: 1
-    background: {fileID: 0}
+    background: {fileID: 21300000, guid: ef8df155ce04853458141a014bf21d73, type: 3}
     choices: []
     jumpTo: -1
     endsDialogue: 0
   - speaker: {fileID: 11400000, guid: 5df3bb1aa9434129a7486dd58f55348d, type: 2}
     portrait: {fileID: 0}
     side: 0
+    thought: 0
     text: I'll hold you to it.
     sfx: {fileID: 0}
     sfxVolume: 1
-    background: {fileID: 0}
+    background: {fileID: 21300000, guid: ef8df155ce04853458141a014bf21d73, type: 3}
     choices: []
     jumpTo: -1
     endsDialogue: 0
   - speaker: {fileID: 11400000, guid: 28e78786c33eeea40a2c9c60fc380edc, type: 2}
-    portrait: {fileID: 0}
+    portrait: {fileID: 21300000, guid: 46b5e577533847b380e3242a06147aa2, type: 3}
     side: 1
+    thought: 0
     text: ...You're weirdly okay with that.
     sfx: {fileID: 0}
     sfxVolume: 1
-    background: {fileID: 0}
+    background: {fileID: 21300000, guid: ef8df155ce04853458141a014bf21d73, type: 3}
     choices: []
     jumpTo: -1
     endsDialogue: 0
   - speaker: {fileID: 11400000, guid: 5df3bb1aa9434129a7486dd58f55348d, type: 2}
     portrait: {fileID: 0}
     side: 0
+    thought: 0
     text: Customer service, sir.
     sfx: {fileID: 0}
     sfxVolume: 1
-    background: {fileID: 0}
+    background: {fileID: 21300000, guid: ef8df155ce04853458141a014bf21d73, type: 3}
     choices: []
     jumpTo: -1
     endsDialogue: 1

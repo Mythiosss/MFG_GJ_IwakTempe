@@ -3,10 +3,9 @@ using UnityEngine;
 public class Ball : MonoBehaviour
 {
     [SerializeField] SpriteRenderer spriteRenderer;
-    // child sitting on the collider centre; only the art turns, the path and collider never do
     [SerializeField] Transform spinner;
     [SerializeField] float artSize = 1f;
-    [SerializeField] Vector2 spinSpeed = new Vector2(120f, 300f); // degrees per second, min and max
+    [SerializeField] Vector2 spinSpeed = new Vector2(120f, 300f);
 
     float spin;
 
@@ -24,7 +23,6 @@ public class Ball : MonoBehaviour
         spinner.localRotation = Quaternion.Euler(0f, 0f, Random.Range(0f, 360f));
     }
 
-    // any PNG ends up the same size and centred on the spinner, whatever its resolution or pivot
     void ShowArt(Sprite sprite)
     {
         spriteRenderer.sprite = sprite;

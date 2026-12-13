@@ -23,6 +23,7 @@ public class DialogueManager : MonoBehaviour
     private DialogueUI ui;
     private float ambienceVolume;
     private Coroutine audioIntro;
+    private int pickedChoice;
 
     private void Awake()
     {
@@ -37,7 +38,6 @@ public class DialogueManager : MonoBehaviour
         StartCoroutine(Run(asset, false));
     }
 
-    // fades in from black with the chapter card first, and back to black at the end
     public void PlayScene(DialogueAsset asset)
     {
         if (IsRunning || asset == null || asset.lines.Length == 0) return;
@@ -66,54 +66,17 @@ public class DialogueManager : MonoBehaviour
 
             ui.Display(line);
 
-            while (ui.IsTyping)
-            {
-                yield return null;
-                if (DialogueInput.Click)
-                {
-                    PlayUi(advanceSound);
-                    ui.CompleteText();
-                }
-            }
+            yield return WaitForTyping();
 
             if (line.HasChoices)
             {
-                int selected = -1;
-                int picked = -1;
-                ui.ShowChoices(Array.ConvertAll(line.choices, c => c.text));
-
-                while (picked < 0)
-                {
-                    yield return null;
-                    if (!DialogueInput.Click) continue;
-
-                    int clicked = ui.GetHovered(DialogueInput.MousePosition);
-                    if (clicked < 0) continue;
-
-                    if (clicked == selected)
-                    {
-                        picked = clicked;
-                        PlayUi(confirmSound);
-                    }
-                    else
-                    {
-                        selected = clicked;
-                        ui.SetSelected(selected);
-                        PlayUi(selectSound);
-                    }
-                }
-
-                ui.HideChoices();
-                index = Next(index, line.choices[picked].jumpTo, line.choices[picked].endsDialogue);
+                yield return WaitForChoice(line);
+                DialogueChoice choice = line.choices[pickedChoice];
+                index = Next(index, choice.jumpTo, choice.endsDialogue);
             }
             else
             {
-                do
-                {
-                    yield return null;
-                }
-                while (!DialogueInput.Click);
-
+                yield return WaitForClick();
                 PlayUi(advanceSound);
                 index = Next(index, line.jumpTo, line.endsDialogue);
             }
@@ -133,7 +96,58 @@ public class DialogueManager : MonoBehaviour
         IsRunning = false;
     }
 
-    // ambience fades in first, the song starts once it is done so its intro isn't lost
+    private IEnumerator WaitForTyping()
+    {
+        while (ui.IsTyping)
+        {
+            yield return null;
+            if (DialogueInput.Click)
+            {
+                PlayUi(advanceSound);
+                ui.CompleteText();
+            }
+        }
+    }
+
+    private static IEnumerator WaitForClick()
+    {
+        do
+        {
+            yield return null;
+        }
+        while (!DialogueInput.Click);
+    }
+
+    // the first click highlights a choice, a second click on it confirms
+    private IEnumerator WaitForChoice(DialogueLine line)
+    {
+        int highlighted = -1;
+        pickedChoice = -1;
+        ui.ShowChoices(Array.ConvertAll(line.choices, c => c.text));
+
+        while (pickedChoice < 0)
+        {
+            yield return WaitForClick();
+
+            int clicked = ui.GetHovered(DialogueInput.MousePosition);
+            if (clicked < 0) continue;
+
+            if (clicked == highlighted)
+            {
+                pickedChoice = clicked;
+                PlayUi(confirmSound);
+            }
+            else
+            {
+                highlighted = clicked;
+                ui.SetSelected(highlighted);
+                PlayUi(selectSound);
+            }
+        }
+
+        ui.HideChoices();
+    }
+
     private IEnumerator AudioIntro(DialogueAsset asset)
     {
         musicSource.Stop();
@@ -143,7 +157,6 @@ public class DialogueManager : MonoBehaviour
         {
             for (float t = 0f; t < ambienceFadeIn; t += Time.unscaledDeltaTime)
             {
-                // cubed so it sounds even to the ear instead of jumping in early
                 float p = t / ambienceFadeIn;
                 ambienceSource.volume = ambienceVolume * p * p * p;
                 yield return null;
@@ -154,7 +167,6 @@ public class DialogueManager : MonoBehaviour
         PlayLoop(musicSource, asset.music);
     }
 
-    // story scenes end by loading the next one, so the volumes don't need restoring
     private IEnumerator AudioOutro()
     {
         float music = musicSource.volume;

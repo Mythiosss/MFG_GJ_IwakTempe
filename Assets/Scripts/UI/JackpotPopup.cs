@@ -7,6 +7,7 @@ public class JackpotPopup : MonoBehaviour
     [SerializeField] private RectTransform content;
     [SerializeField] private RectTransform[] stars;
     [SerializeField] private TMP_Text amountText;
+    [SerializeField] private AudioSource sound;
     [SerializeField] private AnimationCurve popCurve = new AnimationCurve(new Keyframe(0f, 0f), new Keyframe(0.7f, 1.15f), new Keyframe(1f, 1f));
     [SerializeField] private float popTime = 0.35f;
     [SerializeField] private float hideTime = 0.2f;
@@ -22,6 +23,7 @@ public class JackpotPopup : MonoBehaviour
     {
         gameObject.SetActive(true);
         spinClock = 0f;
+        sound.Play();
         if (showing != null) StopCoroutine(showing);
         showing = StartCoroutine(Play(amount));
     }
@@ -59,13 +61,11 @@ public class JackpotPopup : MonoBehaviour
     private void Update()
     {
         spinClock += Time.unscaledDeltaTime;
-        // time snapped to whole frames at starFps so the spin looks hand-animated
         float snappedTime = Mathf.Floor(spinClock * starFps) / starFps;
         float progress = (snappedTime % spinTime) / spinTime;
         float angle = 360f * EaseOut(progress);
         for (int i = 0; i < stars.Length; i++)
         {
-            // neighbours spin opposite ways
             float direction = i % 2 == 0 ? -1f : 1f;
             stars[i].localRotation = Quaternion.Euler(0f, 0f, angle * direction);
         }

@@ -1,10 +1,8 @@
 using UnityEngine;
 using UnityEngine.InputSystem;
 
-// one-button game: the left mouse button is the only input
 public static class DialogueInput
 {
-    // editor only test key for DialogueTrigger, never active in a build
     public static bool Trigger =>
         Application.isEditor && Keyboard.current != null && Keyboard.current.pKey.wasPressedThisFrame;
 

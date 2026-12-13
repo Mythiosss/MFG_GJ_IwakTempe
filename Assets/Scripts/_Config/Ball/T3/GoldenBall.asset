@@ -16,4 +16,4 @@ MonoBehaviour:
   displayName: Golden Ball
   rarity: 3
   sprite: {fileID: 21300000, guid: 733ec1e85ed7d4f4397765e034657b01, type: 3}
-  value: 242
+  value: 40000

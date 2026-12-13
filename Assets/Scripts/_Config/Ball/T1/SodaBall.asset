@@ -16,4 +16,4 @@ MonoBehaviour:
   displayName: Soda Ball
   rarity: 1
   sprite: {fileID: 21300000, guid: 70c959a3ab78ee744a900b2c95b62d24, type: 3}
-  value: 20
+  value: 25
