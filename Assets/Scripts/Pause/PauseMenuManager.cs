@@ -1,6 +1,5 @@
 using System.Collections;
 using UnityEngine;
-using UnityEngine.InputSystem;
 using UnityEngine.SceneManagement;
 
 public class PauseMenuManager : MonoBehaviour
@@ -30,31 +29,6 @@ public class PauseMenuManager : MonoBehaviour
         if (pausePanel != null)
         {
             pausePanel.SetActive(false);
-        }
-    }
-
-    private void Update()
-    {
-        if (Keyboard.current.escapeKey.wasPressedThisFrame)
-        {
-            if (isAnimating)
-            {
-                return;
-            }
-
-            if (isPaused && IsSceneLoaded("Settings"))
-            {
-                return;
-            }
-
-            if (isPaused)
-            {
-                ContinueGame();
-            }
-            else
-            {
-                PauseGame();
-            }
         }
     }
 
