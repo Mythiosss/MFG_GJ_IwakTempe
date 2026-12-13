@@ -15,12 +15,10 @@ public class PauseMenuManager : MonoBehaviour
     private Vector2 shownPosition;
     private Vector2 hiddenPosition;
 
-    private bool isPaused = false;
     private bool isAnimating = false;
 
     private void Start()
     {
-        isPaused = false;
         Time.timeScale = 1f;
 
         shownPosition = slideTarget.anchoredPosition;
@@ -36,26 +34,19 @@ public class PauseMenuManager : MonoBehaviour
     {
         if (isAnimating) return;
 
-        isPaused = true;
         Time.timeScale = 0f;
 
         slideTarget.anchoredPosition = hiddenPosition;
         pausePanel.SetActive(true);
 
-        StartCoroutine(SlideIn());
+        StartCoroutine(Slide(hiddenPosition, shownPosition));
     }
 
     public void ContinueGame()
     {
         if (isAnimating) return;
 
-        isPaused = false;
         StartCoroutine(SlideOut());
-    }
-
-    private IEnumerator SlideIn()
-    {
-        yield return StartCoroutine(Slide(hiddenPosition, shownPosition));
     }
 
     private IEnumerator SlideOut()
