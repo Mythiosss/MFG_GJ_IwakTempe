@@ -4,7 +4,6 @@ using System.Text;
 using TMPro;
 using UnityEngine;
 using UnityEngine.EventSystems;
-using UnityEngine.SceneManagement;
 using UnityEngine.UI;
 
 public class Credit : MonoBehaviour, IPointerDownHandler, IPointerUpHandler
@@ -19,6 +18,7 @@ public class Credit : MonoBehaviour, IPointerDownHandler, IPointerUpHandler
     [Header("Scene")]
     [SerializeField] string mainMenuSceneName = "MainMenu";
     [SerializeField] float delayBeforeLoadScene = 2f;
+    [SerializeField] float fadeSeconds = 1.5f;
 
     [Header("Content")]
     [SerializeField] string title = "Plinzko";
@@ -174,6 +174,6 @@ public class Credit : MonoBehaviour, IPointerDownHandler, IPointerUpHandler
     IEnumerator LoadMainMenuRoutine()
     {
         yield return new WaitForSecondsRealtime(delayBeforeLoadScene);
-        SceneManager.LoadScene(mainMenuSceneName, LoadSceneMode.Single);
+        SceneFader.Load(mainMenuSceneName, fadeSeconds);
     }
 }

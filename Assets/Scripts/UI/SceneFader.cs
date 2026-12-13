@@ -10,24 +10,26 @@ public class SceneFader : MonoBehaviour
 
     private static SceneFader instance;
     private bool busy;
+    private float duration;
 
     [RuntimeInitializeOnLoadMethod(RuntimeInitializeLoadType.AfterSceneLoad)]
     private static void Spawn()
     {
         instance = Instantiate(Resources.Load<SceneFader>("SceneFader"));
         DontDestroyOnLoad(instance.gameObject);
-        instance.StartCoroutine(instance.Run(null));
+        instance.StartCoroutine(instance.Run(null, instance.fadeTime));
     }
 
-    public static void Load(string scene) => Transition(() => SceneManager.LoadSceneAsync(scene));
+    public static void Load(string scene, float seconds = 0f) => Transition(() => SceneManager.LoadSceneAsync(scene), seconds);
 
-    public static void Transition(Func<AsyncOperation> change)
+    public static void Transition(Func<AsyncOperation> change, float seconds = 0f)
     {
-        if (!instance.busy) instance.StartCoroutine(instance.Run(change));
+        if (!instance.busy) instance.StartCoroutine(instance.Run(change, seconds > 0f ? seconds : instance.fadeTime));
     }
 
-    private IEnumerator Run(Func<AsyncOperation> change)
+    private IEnumerator Run(Func<AsyncOperation> change, float seconds)
     {
+        duration = seconds;
         busy = true;
         screen.blocksRaycasts = true;
         if (change != null)
@@ -44,7 +46,7 @@ public class SceneFader : MonoBehaviour
     {
         while (!Mathf.Approximately(screen.alpha, to))
         {
-            float step = Mathf.Min(Time.unscaledDeltaTime, 0.05f) / fadeTime;
+            float step = Mathf.Min(Time.unscaledDeltaTime, 0.05f) / duration;
             screen.alpha = Mathf.MoveTowards(screen.alpha, to, step);
             yield return null;
         }
