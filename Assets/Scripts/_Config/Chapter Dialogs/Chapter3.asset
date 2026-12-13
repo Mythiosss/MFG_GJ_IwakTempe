@@ -29,7 +29,7 @@ MonoBehaviour:
     jumpTo: -1
     endsDialogue: 0
   - speaker: {fileID: 11400000, guid: 9f1519e49fbe061409ac4cc6daeb31bb, type: 2}
-    portrait: {fileID: 0}
+    portrait: {fileID: 21300000, guid: 72cdae26510c5b14b8ae8d22cd467448, type: 3}
     side: 0
     thought: 0
     text: Not that one.
@@ -172,7 +172,7 @@ MonoBehaviour:
     jumpTo: 16
     endsDialogue: 0
   - speaker: {fileID: 11400000, guid: 9f1519e49fbe061409ac4cc6daeb31bb, type: 2}
-    portrait: {fileID: 0}
+    portrait: {fileID: 21300000, guid: 220ddda9988594d4fa63268fecf727ab, type: 3}
     side: 0
     thought: 0
     text: Four viewers did that?
@@ -236,7 +236,7 @@ MonoBehaviour:
     jumpTo: -1
     endsDialogue: 0
   - speaker: {fileID: 11400000, guid: 9f1519e49fbe061409ac4cc6daeb31bb, type: 2}
-    portrait: {fileID: 0}
+    portrait: {fileID: 21300000, guid: 220ddda9988594d4fa63268fecf727ab, type: 3}
     side: 0
     thought: 0
     text: ...
@@ -280,7 +280,7 @@ MonoBehaviour:
     jumpTo: 25
     endsDialogue: 0
   - speaker: {fileID: 11400000, guid: 9f1519e49fbe061409ac4cc6daeb31bb, type: 2}
-    portrait: {fileID: 0}
+    portrait: {fileID: 21300000, guid: 9a45e28eabfc7e241b8d62f649d0a74a, type: 3}
     side: 0
     thought: 0
     text: Son, I've signed NDAs that'd make you cry.
@@ -302,7 +302,7 @@ MonoBehaviour:
     jumpTo: 25
     endsDialogue: 0
   - speaker: {fileID: 11400000, guid: 9f1519e49fbe061409ac4cc6daeb31bb, type: 2}
-    portrait: {fileID: 0}
+    portrait: {fileID: 21300000, guid: f5ba98527ca579946b0749c8fd49cdc2, type: 3}
     side: 0
     thought: 0
     text: ...
@@ -324,7 +324,7 @@ MonoBehaviour:
     jumpTo: -1
     endsDialogue: 0
   - speaker: {fileID: 11400000, guid: 9f1519e49fbe061409ac4cc6daeb31bb, type: 2}
-    portrait: {fileID: 0}
+    portrait: {fileID: 21300000, guid: 72cdae26510c5b14b8ae8d22cd467448, type: 3}
     side: 0
     thought: 0
     text: Eat.
@@ -588,7 +588,7 @@ MonoBehaviour:
     jumpTo: -1
     endsDialogue: 0
   - speaker: {fileID: 11400000, guid: 9f1519e49fbe061409ac4cc6daeb31bb, type: 2}
-    portrait: {fileID: 0}
+    portrait: {fileID: 21300000, guid: f5ba98527ca579946b0749c8fd49cdc2, type: 3}
     side: 0
     thought: 0
     text: ...Still humming.

@@ -13,7 +13,16 @@ MonoBehaviour:
   m_Name: SpeakerZeus
   m_EditorClassIdentifier: Assembly-CSharp::SpeakerAsset
   displayName: Zeus
-  portrait: {fileID: -238665264821610188, guid: 8907fc224b6308d4caac3e48d71163ff, type: 3}
+  portrait: {fileID: 21300000, guid: c3b820c2f8e4416468da5e7f243b2a09, type: 3}
+  talkSprites:
+  - idle: {fileID: 21300000, guid: c3b820c2f8e4416468da5e7f243b2a09, type: 3}
+    talk: {fileID: 21300000, guid: ddfe6cb58f39c5e44be7173d32d00d62, type: 3}
+  - idle: {fileID: 21300000, guid: 9a45e28eabfc7e241b8d62f649d0a74a, type: 3}
+    talk: {fileID: 21300000, guid: a8f1ce42db957034b95297e809874307, type: 3}
+  - idle: {fileID: 21300000, guid: f5ba98527ca579946b0749c8fd49cdc2, type: 3}
+    talk: {fileID: 21300000, guid: 0176321d1d10d4744b5e92ca28713147, type: 3}
+  - idle: {fileID: 21300000, guid: 72cdae26510c5b14b8ae8d22cd467448, type: 3}
+    talk: {fileID: 21300000, guid: 1ce0fb80ebbbdd845a553a8ecb5edf06, type: 3}
   voice: {fileID: 8300000, guid: d4b5ab44385684b40bde9ab90758ff64, type: 3}
   voicePitch: {x: 0.9, y: 1}
   accentColor: {r: 1, g: 0.8235294, b: 0.24705882, a: 1}

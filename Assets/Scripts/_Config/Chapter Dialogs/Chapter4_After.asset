@@ -24,7 +24,7 @@ MonoBehaviour:
     text: ...It's one in the morning.
     sfx: {fileID: 8300000, guid: c886080d64de041438db2ec557dd75fa, type: 3}
     sfxVolume: 0.15
-    background: {fileID: 21300000, guid: ef8df155ce04853458141a014bf21d73, type: 3}
+    background: {fileID: 21300000, guid: 724660a720ca53044878a47058625f84, type: 3}
     choices: []
     jumpTo: -1
     endsDialogue: 0
@@ -35,7 +35,7 @@ MonoBehaviour:
     text: ...Eleven missed calls.
     sfx: {fileID: 0}
     sfxVolume: 1
-    background: {fileID: 21300000, guid: ef8df155ce04853458141a014bf21d73, type: 3}
+    background: {fileID: 21300000, guid: 724660a720ca53044878a47058625f84, type: 3}
     choices: []
     jumpTo: -1
     endsDialogue: 0
@@ -46,7 +46,7 @@ MonoBehaviour:
     text: '''He set out a plate for you. Next to the napkin.'''
     sfx: {fileID: 0}
     sfxVolume: 1
-    background: {fileID: 21300000, guid: ef8df155ce04853458141a014bf21d73, type: 3}
+    background: {fileID: 21300000, guid: 724660a720ca53044878a47058625f84, type: 3}
     choices: []
     jumpTo: -1
     endsDialogue: 0
@@ -57,7 +57,7 @@ MonoBehaviour:
     text: ...How long has that been going?
     sfx: {fileID: 0}
     sfxVolume: 1
-    background: {fileID: 21300000, guid: ef8df155ce04853458141a014bf21d73, type: 3}
+    background: {fileID: 21300000, guid: 724660a720ca53044878a47058625f84, type: 3}
     choices: []
     jumpTo: -1
     endsDialogue: 0
@@ -68,7 +68,7 @@ MonoBehaviour:
     text: A while, sir.
     sfx: {fileID: 0}
     sfxVolume: 1
-    background: {fileID: 21300000, guid: ef8df155ce04853458141a014bf21d73, type: 3}
+    background: {fileID: 21300000, guid: 724660a720ca53044878a47058625f84, type: 3}
     choices: []
     jumpTo: -1
     endsDialogue: 0
@@ -79,7 +79,7 @@ MonoBehaviour:
     text: You didn't say anything.
     sfx: {fileID: 0}
     sfxVolume: 1
-    background: {fileID: 21300000, guid: ef8df155ce04853458141a014bf21d73, type: 3}
+    background: {fileID: 21300000, guid: 724660a720ca53044878a47058625f84, type: 3}
     choices: []
     jumpTo: -1
     endsDialogue: 0
@@ -90,7 +90,7 @@ MonoBehaviour:
     text: You looked busy, sir.
     sfx: {fileID: 0}
     sfxVolume: 1
-    background: {fileID: 21300000, guid: ef8df155ce04853458141a014bf21d73, type: 3}
+    background: {fileID: 21300000, guid: 724660a720ca53044878a47058625f84, type: 3}
     choices: []
     jumpTo: -1
     endsDialogue: 0
@@ -258,7 +258,7 @@ MonoBehaviour:
     jumpTo: -1
     endsDialogue: 0
   - speaker: {fileID: 11400000, guid: 9f1519e49fbe061409ac4cc6daeb31bb, type: 2}
-    portrait: {fileID: 0}
+    portrait: {fileID: 21300000, guid: f5ba98527ca579946b0749c8fd49cdc2, type: 3}
     side: 0
     thought: 0
     text: ...
@@ -269,7 +269,7 @@ MonoBehaviour:
     jumpTo: -1
     endsDialogue: 0
   - speaker: {fileID: 11400000, guid: 9f1519e49fbe061409ac4cc6daeb31bb, type: 2}
-    portrait: {fileID: 0}
+    portrait: {fileID: 21300000, guid: 220ddda9988594d4fa63268fecf727ab, type: 3}
     side: 0
     thought: 0
     text: Chocolate.
@@ -291,7 +291,7 @@ MonoBehaviour:
     jumpTo: -1
     endsDialogue: 0
   - speaker: {fileID: 11400000, guid: 9f1519e49fbe061409ac4cc6daeb31bb, type: 2}
-    portrait: {fileID: 0}
+    portrait: {fileID: 21300000, guid: f5ba98527ca579946b0749c8fd49cdc2, type: 3}
     side: 0
     thought: 0
     text: ...No price tag.

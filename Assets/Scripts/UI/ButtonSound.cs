@@ -16,6 +16,8 @@ public class ButtonSound : MonoBehaviour, IPointerEnterHandler, IPointerClickHan
         if (eventData.button == PointerEventData.InputButton.Left) Play(clickSound);
     }
 
-    private void Play(AudioClip clip) =>
-        source.PlayOneShot(clip, SettingStorage.Data.master * SettingStorage.Data.sfx);
+    private void Play(AudioClip clip)
+    {
+        if (clip != null) source.PlayOneShot(clip, SettingStorage.Data.master * SettingStorage.Data.sfx);
+    }
 }
