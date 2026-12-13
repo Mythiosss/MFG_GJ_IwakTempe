@@ -20,100 +20,110 @@ MonoBehaviour:
   - speaker: {fileID: 11400000, guid: 5df3bb1aa9434129a7486dd58f55348d, type: 2}
     portrait: {fileID: 0}
     side: 0
+    thought: 0
     text: Mr. Hero. How was dinner?
     sfx: {fileID: 0}
     sfxVolume: 1
-    background: {fileID: 0}
+    background: {fileID: 21300000, guid: ef8df155ce04853458141a014bf21d73, type: 3}
     choices: []
     jumpTo: -1
     endsDialogue: 0
   - speaker: {fileID: 11400000, guid: 28e78786c33eeea40a2c9c60fc380edc, type: 2}
     portrait: {fileID: 21300000, guid: 7490dc31afd849f98d184510a4a15f83, type: 3}
     side: 1
+    thought: 0
     text: He said 'hm.'
     sfx: {fileID: 0}
     sfxVolume: 1
-    background: {fileID: 0}
+    background: {fileID: 21300000, guid: ef8df155ce04853458141a014bf21d73, type: 3}
     choices: []
     jumpTo: -1
     endsDialogue: 0
   - speaker: {fileID: 11400000, guid: 5df3bb1aa9434129a7486dd58f55348d, type: 2}
     portrait: {fileID: 0}
     side: 0
+    thought: 0
     text: From the Colonel, sir, that's practically a parade.
     sfx: {fileID: 0}
     sfxVolume: 1
-    background: {fileID: 0}
+    background: {fileID: 21300000, guid: ef8df155ce04853458141a014bf21d73, type: 3}
     choices: []
     jumpTo: -1
     endsDialogue: 0
   - speaker: {fileID: 11400000, guid: 28e78786c33eeea40a2c9c60fc380edc, type: 2}
     portrait: {fileID: 21300000, guid: 47df23a879ad44caae13b99242995b15, type: 3}
     side: 1
+    thought: 0
     text: ...I lied to him.
     sfx: {fileID: 0}
     sfxVolume: 1
-    background: {fileID: 0}
+    background: {fileID: 21300000, guid: ef8df155ce04853458141a014bf21d73, type: 3}
     choices: []
     jumpTo: -1
     endsDialogue: 0
   - speaker: {fileID: 11400000, guid: 5df3bb1aa9434129a7486dd58f55348d, type: 2}
     portrait: {fileID: 0}
     side: 0
+    thought: 0
     text: Most people do, sir. At dinner.
     sfx: {fileID: 0}
     sfxVolume: 1
-    background: {fileID: 0}
+    background: {fileID: 21300000, guid: ef8df155ce04853458141a014bf21d73, type: 3}
     choices: []
     jumpTo: -1
     endsDialogue: 0
   - speaker: {fileID: 11400000, guid: 28e78786c33eeea40a2c9c60fc380edc, type: 2}
     portrait: {fileID: 21300000, guid: 47df23a879ad44caae13b99242995b15, type: 3}
     side: 1
+    thought: 0
     text: ...I lied to her, too.
     sfx: {fileID: 0}
     sfxVolume: 1
-    background: {fileID: 0}
+    background: {fileID: 21300000, guid: ef8df155ce04853458141a014bf21d73, type: 3}
     choices: []
     jumpTo: -1
     endsDialogue: 0
   - speaker: {fileID: 11400000, guid: 5df3bb1aa9434129a7486dd58f55348d, type: 2}
     portrait: {fileID: 0}
     side: 0
+    thought: 0
     text: ...
     sfx: {fileID: 0}
     sfxVolume: 1
-    background: {fileID: 0}
+    background: {fileID: 21300000, guid: ef8df155ce04853458141a014bf21d73, type: 3}
     choices: []
     jumpTo: -1
     endsDialogue: 0
   - speaker: {fileID: 11400000, guid: 5df3bb1aa9434129a7486dd58f55348d, type: 2}
     portrait: {fileID: 0}
     side: 0
+    thought: 0
     text: No alarm today, sir?
     sfx: {fileID: 0}
     sfxVolume: 1
-    background: {fileID: 0}
+    background: {fileID: 21300000, guid: ef8df155ce04853458141a014bf21d73, type: 3}
     choices: []
     jumpTo: -1
     endsDialogue: 0
   - speaker: {fileID: 11400000, guid: 28e78786c33eeea40a2c9c60fc380edc, type: 2}
     portrait: {fileID: 21300000, guid: 7490dc31afd849f98d184510a4a15f83, type: 3}
     side: 1
+    thought: 0
     text: ...
     sfx: {fileID: 0}
     sfxVolume: 1
-    background: {fileID: 0}
+    background: {fileID: 21300000, guid: ef8df155ce04853458141a014bf21d73, type: 3}
     choices: []
     jumpTo: -1
     endsDialogue: 0
   - speaker: {fileID: 11400000, guid: 5df3bb1aa9434129a7486dd58f55348d, type: 2}
     portrait: {fileID: 0}
     side: 0
+    thought: 0
     text: Ten dollars, sir.
     sfx: {fileID: 0}
     sfxVolume: 1
-    background: {fileID: 0}
+    background: {fileID: 21300000, guid: ef8df155ce04853458141a014bf21d73, type: 3}
     choices: []
     jumpTo: -1
     endsDialogue: 1

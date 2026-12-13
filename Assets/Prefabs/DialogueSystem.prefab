@@ -244,6 +244,7 @@ MonoBehaviour:
   inactiveTint: {r: 0.5, g: 0.5, b: 0.5, a: 1}
   bobHeight: 10
   bobSpeed: 12
+  mouthCycle: 0.2
 --- !u!1 &-8213915573328285122
 GameObject:
   m_ObjectHideFlags: 0
@@ -480,6 +481,7 @@ MonoBehaviour:
   inactiveTint: {r: 0.5, g: 0.5, b: 0.5, a: 1}
   bobHeight: 10
   bobSpeed: 12
+  mouthCycle: 0.2
 --- !u!1 &-7139712139601308024
 GameObject:
   m_ObjectHideFlags: 0
@@ -1767,6 +1769,7 @@ MonoBehaviour:
   sfxSource: {fileID: -1071910323354315938}
   fade: {fileID: 4224385027833290114}
   ambienceFadeIn: 2
+  audioFadeOut: 0.8
   advanceSound: {fileID: 8300000, guid: d0f0f50bc5aeb4549a9537b59b9a1b8f, type: 3}
   selectSound: {fileID: 8300000, guid: 68d2d9cc4ab33a64f88df90fba4c0c86, type: 3}
   confirmSound: {fileID: 8300000, guid: db5e26d8086dfac4eaaea3c928c5d139, type: 3}
@@ -1822,7 +1825,7 @@ RectTransform:
   m_GameObject: {fileID: 1022882450876080968}
   m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
   m_LocalPosition: {x: 0, y: 0, z: 0}
-  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_LocalScale: {x: -1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children: []
   m_Father: {fileID: -9061252854568652727}
@@ -1883,7 +1886,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: UnityEngine.UI::UnityEngine.UI.AspectRatioFitter
   m_AspectMode: 4
-  m_AspectRatio: 0.5625
+  m_AspectRatio: 0.5
 --- !u!1 &1515485469315771645
 GameObject:
   m_ObjectHideFlags: 0
@@ -2995,7 +2998,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: UnityEngine.UI::UnityEngine.UI.AspectRatioFitter
   m_AspectMode: 4
-  m_AspectRatio: 0.5625
+  m_AspectRatio: 0.5
 --- !u!1 &8189735760796063731
 GameObject:
   m_ObjectHideFlags: 0
