@@ -404,9 +404,14 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::CreditsScroller
   mainMenuSceneName: MainMenu
   delayBeforeLoadScene: 2
-  title: PLINKZ
-  titleSizePercent: 250
+  title: a game by IwakTempe!
+  titleSizePercent: 150
   creditEntries:
+  - role: "Made for MFG Gambler\u2019s Jam 2026"
+    names: []
+  - role: 
+    names:
+    - 
   - role: GAME DESIGN
     names:
     - Molcy
@@ -414,18 +419,15 @@ MonoBehaviour:
   - role: 'STORY & WRITING '
     names:
     - Mythios
-  - role: Tech Artist
+  - role: 'TECH ARTIST '
     names:
-    - Rehan
+    - HanSyde
   - role: PROGRAMMING
     names:
     - Joseph Tortellini
     - Navierry
     - HanSyde
     - Mythios
-  - role: 'TECH ARTIST '
-    names:
-    - HanSyde
   - role: CHARACTER DESIGN & ART
     names:
     - Narareya

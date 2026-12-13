@@ -104,6 +104,9 @@ public class DialogueUI : MonoBehaviour
 
     public void ShowChoices(string[] texts)
     {
+        leftSlot.SetTextVisible(false);
+        rightSlot.SetTextVisible(false);
+        
         for (int i = 0; i < texts.Length; i++)
         {
             ItemChoice item = Instantiate(choicePrefab, choiceContainer);

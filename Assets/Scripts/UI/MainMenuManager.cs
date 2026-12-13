@@ -1,5 +1,6 @@
 using UnityEngine;
 using UnityEngine.SceneManagement;
+using UnityEngine.UI;
 
 public class MainMenuManager : MonoBehaviour
 {
@@ -9,8 +10,8 @@ public class MainMenuManager : MonoBehaviour
     [SerializeField] string settingsSceneName = "Settings";
     [SerializeField] string firstStorySceneName = "Chapter1";
 
-    [SerializeField] GameObject menuPanel;
-    [SerializeField] GameObject creditsPanel;
+    [SerializeField] private GameObject menuPanel;
+    [SerializeField] private GameObject continueButton;
 
     bool settingsOpen;
 
@@ -19,13 +20,12 @@ public class MainMenuManager : MonoBehaviour
     void Awake()
     {
         Instance = this;
-        if (creditsPanel != null) creditsPanel.SetActive(false);
-        if (menuPanel != null) menuPanel.SetActive(true);
     }
 
     void OnEnable()
     {
         SceneManager.sceneUnloaded += OnSceneUnloaded;
+        RefreshContinueButton();
     }
 
     void OnDisable()
@@ -38,6 +38,12 @@ public class MainMenuManager : MonoBehaviour
         if (Instance == this) Instance = null;
     }
 
+    public void RefreshContinueButton()
+    {
+        if (continueButton != null)
+            continueButton.SetActive(HasSave);
+    }
+
     public void NewGame()
     {
         SaveSystem.NewGame();
@@ -46,6 +52,7 @@ public class MainMenuManager : MonoBehaviour
 
     public void LoadGame()
     {
+        if (!HasSave) return;
         if (!SaveSystem.Load()) return;
         string saved = SaveSystem.Data.scene;
         SceneFader.Load(string.IsNullOrEmpty(saved) ? gameSceneName : saved);
@@ -59,18 +66,6 @@ public class MainMenuManager : MonoBehaviour
             settingsOpen = true;
             return SceneManager.LoadSceneAsync(settingsSceneName, LoadSceneMode.Additive);
         });
-    }
-
-    public void OpenCredits()
-    {
-        if (menuPanel != null) menuPanel.SetActive(false);
-        creditsPanel.SetActive(true);
-    }
-
-    public void CloseCredits()
-    {
-        creditsPanel.SetActive(false);
-        if (menuPanel != null) menuPanel.SetActive(true);
     }
 
     void OnSceneUnloaded(Scene scene)

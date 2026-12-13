@@ -23,6 +23,7 @@ public static class SettingStorage
     const string MusicParam = "MusicVolume";
     const string SfxParam = "SFXVolume";
 
+
     static SettingsData data;
     static AudioMixer mixer;
 
@@ -76,6 +77,7 @@ public static class SettingStorage
     public static void ApplyGraphics(SettingsData d)
     {
         QualitySettings.vSyncCount = d.vsync ? 1 : 0;
+        Application.runInBackground = true;
 
         Screen.SetResolution(1920, 1080, ToMode(d.windowMode), FindRate(d));
     }
