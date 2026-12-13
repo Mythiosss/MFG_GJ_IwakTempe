@@ -71,7 +71,7 @@ MonoBehaviour:
     jumpTo: -1
     endsDialogue: 0
   - speaker: {fileID: 11400000, guid: 5df3bb1aa9434129a7486dd58f55348d, type: 2}
-    portrait: {fileID: 0}
+    portrait: {fileID: 21300000, guid: 5402e4b6c68c4397ae39e01a21a9bfc7, type: 3}
     side: 0
     thought: 0
     text: ...
@@ -126,7 +126,7 @@ MonoBehaviour:
     jumpTo: 9
     endsDialogue: 0
   - speaker: {fileID: 11400000, guid: 5df3bb1aa9434129a7486dd58f55348d, type: 2}
-    portrait: {fileID: 21300000, guid: 505e968e7ac011b4f8918a3ebeab4ee2, type: 3}
+    portrait: {fileID: 21300000, guid: 5402e4b6c68c4397ae39e01a21a9bfc7, type: 3}
     side: 0
     thought: 0
     text: I'll take that, sir.
@@ -137,7 +137,7 @@ MonoBehaviour:
     jumpTo: -1
     endsDialogue: 0
   - speaker: {fileID: 11400000, guid: 9f1519e49fbe061409ac4cc6daeb31bb, type: 2}
-    portrait: {fileID: 21300000, guid: 72cdae26510c5b14b8ae8d22cd467448, type: 3}
+    portrait: {fileID: 21300000, guid: 430bfaaacc2f45648b793abc5c1f2139, type: 3}
     side: 0
     thought: 0
     text: That's enough, Sergeant.
@@ -148,7 +148,7 @@ MonoBehaviour:
     jumpTo: -1
     endsDialogue: 0
   - speaker: {fileID: 11400000, guid: 5df3bb1aa9434129a7486dd58f55348d, type: 2}
-    portrait: {fileID: 0}
+    portrait: {fileID: 21300000, guid: 84c84d3e3d474e229d07a341c5c45d78, type: 3}
     side: 0
     thought: 0
     text: Colonel.
@@ -170,7 +170,7 @@ MonoBehaviour:
     jumpTo: -1
     endsDialogue: 0
   - speaker: {fileID: 11400000, guid: 9f1519e49fbe061409ac4cc6daeb31bb, type: 2}
-    portrait: {fileID: 21300000, guid: 99a5d485f5c185640a45fa164cdcf034, type: 3}
+    portrait: {fileID: 21300000, guid: 430bfaaacc2f45648b793abc5c1f2139, type: 3}
     side: 0
     thought: 0
     text: Shut it off.
@@ -203,7 +203,7 @@ MonoBehaviour:
     jumpTo: -1
     endsDialogue: 0
   - speaker: {fileID: 11400000, guid: 9f1519e49fbe061409ac4cc6daeb31bb, type: 2}
-    portrait: {fileID: 0}
+    portrait: {fileID: 21300000, guid: 430bfaaacc2f45648b793abc5c1f2139, type: 3}
     side: 0
     thought: 0
     text: I sent him.
@@ -225,7 +225,7 @@ MonoBehaviour:
     jumpTo: -1
     endsDialogue: 0
   - speaker: {fileID: 11400000, guid: 9f1519e49fbe061409ac4cc6daeb31bb, type: 2}
-    portrait: {fileID: 0}
+    portrait: {fileID: 21300000, guid: 430bfaaacc2f45648b793abc5c1f2139, type: 3}
     side: 0
     thought: 0
     text: I needed to know if you could stop.
@@ -236,7 +236,7 @@ MonoBehaviour:
     jumpTo: -1
     endsDialogue: 0
   - speaker: {fileID: 11400000, guid: 9f1519e49fbe061409ac4cc6daeb31bb, type: 2}
-    portrait: {fileID: 0}
+    portrait: {fileID: 21300000, guid: 430bfaaacc2f45648b793abc5c1f2139, type: 3}
     side: 0
     thought: 0
     text: Whole block knew you bought a ring, son. I made one call.
@@ -247,7 +247,7 @@ MonoBehaviour:
     jumpTo: -1
     endsDialogue: 0
   - speaker: {fileID: 11400000, guid: 9f1519e49fbe061409ac4cc6daeb31bb, type: 2}
-    portrait: {fileID: 0}
+    portrait: {fileID: 21300000, guid: 430bfaaacc2f45648b793abc5c1f2139, type: 3}
     side: 0
     thought: 0
     text: Page two.
@@ -258,7 +258,7 @@ MonoBehaviour:
     jumpTo: -1
     endsDialogue: 0
   - speaker: {fileID: 11400000, guid: 9f1519e49fbe061409ac4cc6daeb31bb, type: 2}
-    portrait: {fileID: 0}
+    portrait: {fileID: 21300000, guid: 430bfaaacc2f45648b793abc5c1f2139, type: 3}
     side: 0
     thought: 0
     text: That page is me.
@@ -280,7 +280,7 @@ MonoBehaviour:
     jumpTo: -1
     endsDialogue: 0
   - speaker: {fileID: 11400000, guid: 9f1519e49fbe061409ac4cc6daeb31bb, type: 2}
-    portrait: {fileID: 21300000, guid: f5ba98527ca579946b0749c8fd49cdc2, type: 3}
+    portrait: {fileID: 21300000, guid: f1cb102f869f42b4be96ea0ad4379cf3, type: 3}
     side: 0
     thought: 0
     text: I know. You stopped on it.
@@ -291,7 +291,7 @@ MonoBehaviour:
     jumpTo: -1
     endsDialogue: 0
   - speaker: {fileID: 11400000, guid: 9f1519e49fbe061409ac4cc6daeb31bb, type: 2}
-    portrait: {fileID: 21300000, guid: f5ba98527ca579946b0749c8fd49cdc2, type: 3}
+    portrait: {fileID: 21300000, guid: f1cb102f869f42b4be96ea0ad4379cf3, type: 3}
     side: 0
     thought: 0
     text: Her mother asked me to stop around here.
@@ -302,7 +302,7 @@ MonoBehaviour:
     jumpTo: -1
     endsDialogue: 0
   - speaker: {fileID: 11400000, guid: 9f1519e49fbe061409ac4cc6daeb31bb, type: 2}
-    portrait: {fileID: 21300000, guid: f5ba98527ca579946b0749c8fd49cdc2, type: 3}
+    portrait: {fileID: 21300000, guid: f1cb102f869f42b4be96ea0ad4379cf3, type: 3}
     side: 0
     thought: 0
     text: I finished the page.
@@ -313,7 +313,7 @@ MonoBehaviour:
     jumpTo: -1
     endsDialogue: 0
   - speaker: {fileID: 11400000, guid: 9f1519e49fbe061409ac4cc6daeb31bb, type: 2}
-    portrait: {fileID: 21300000, guid: f5ba98527ca579946b0749c8fd49cdc2, type: 3}
+    portrait: {fileID: 21300000, guid: f1cb102f869f42b4be96ea0ad4379cf3, type: 3}
     side: 0
     thought: 0
     text: ...
@@ -324,7 +324,7 @@ MonoBehaviour:
     jumpTo: -1
     endsDialogue: 0
   - speaker: {fileID: 11400000, guid: 9f1519e49fbe061409ac4cc6daeb31bb, type: 2}
-    portrait: {fileID: 21300000, guid: f5ba98527ca579946b0749c8fd49cdc2, type: 3}
+    portrait: {fileID: 21300000, guid: f1cb102f869f42b4be96ea0ad4379cf3, type: 3}
     side: 0
     thought: 0
     text: I never had an alarm. Wouldn't have listened to one.
@@ -335,7 +335,7 @@ MonoBehaviour:
     jumpTo: -1
     endsDialogue: 0
   - speaker: {fileID: 11400000, guid: 9f1519e49fbe061409ac4cc6daeb31bb, type: 2}
-    portrait: {fileID: 21300000, guid: f5ba98527ca579946b0749c8fd49cdc2, type: 3}
+    portrait: {fileID: 21300000, guid: f1cb102f869f42b4be96ea0ad4379cf3, type: 3}
     side: 0
     thought: 0
     text: You didn't beat my number, son.
@@ -346,7 +346,7 @@ MonoBehaviour:
     jumpTo: -1
     endsDialogue: 0
   - speaker: {fileID: 11400000, guid: 9f1519e49fbe061409ac4cc6daeb31bb, type: 2}
-    portrait: {fileID: 21300000, guid: f5ba98527ca579946b0749c8fd49cdc2, type: 3}
+    portrait: {fileID: 21300000, guid: faaebc750a8446f4bd00f0d402f7dafa, type: 3}
     side: 0
     thought: 0
     text: ...You didn't need to.
@@ -379,7 +379,7 @@ MonoBehaviour:
     jumpTo: -1
     endsDialogue: 0
   - speaker: {fileID: 11400000, guid: 9f1519e49fbe061409ac4cc6daeb31bb, type: 2}
-    portrait: {fileID: 21300000, guid: 72cdae26510c5b14b8ae8d22cd467448, type: 3}
+    portrait: {fileID: 21300000, guid: 430bfaaacc2f45648b793abc5c1f2139, type: 3}
     side: 0
     thought: 0
     text: Go home. You've got something to tell my daughter.
@@ -720,7 +720,7 @@ MonoBehaviour:
     jumpTo: -1
     endsDialogue: 0
   - speaker: {fileID: 11400000, guid: 996aacb2adb2ad744a552ff42aebbf49, type: 2}
-    portrait: {fileID: 0}
+    portrait: {fileID: 21300000, guid: a0c3e1986aa6409b88d6e009a26c5cf1, type: 3}
     side: 0
     thought: 0
     text: HE GOT THE CHAIR.
@@ -731,7 +731,7 @@ MonoBehaviour:
     jumpTo: -1
     endsDialogue: 0
   - speaker: {fileID: 11400000, guid: 997d98ea0d47a134f9234a3e8ea354a6, type: 2}
-    portrait: {fileID: 0}
+    portrait: {fileID: 21300000, guid: 8612c968b2af4083bef5345d4951b5b6, type: 3}
     side: 0
     thought: 0
     text: I SAW.
