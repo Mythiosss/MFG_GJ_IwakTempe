@@ -1,0 +1,118 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 34d21a5dc8ac0a04e87754020aca97df, type: 3}
+  m_Name: Chapter5
+  m_EditorClassIdentifier: Assembly-CSharp::DialogueAsset
+  chapterLabel: Chapter 5
+  chapterTitle: Two O'Clock
+  music: {fileID: 8300000, guid: 665bd2d44a4f20b46bee277d145b3647, type: 3}
+  ambience: {fileID: 8300000, guid: 471b728bcb2205d4f8d62ea272aee2ab, type: 3}
+  lines:
+  - speaker: {fileID: 11400000, guid: 5df3bb1aa9434129a7486dd58f55348d, type: 2}
+    portrait: {fileID: 0}
+    side: 0
+    thought: 0
+    text: Mr. Hero. Big night?
+    sfx: {fileID: 0}
+    sfxVolume: 1
+    background: {fileID: 21300000, guid: 724660a720ca53044878a47058625f84, type: 3}
+    choices: []
+    jumpTo: -1
+    endsDialogue: 0
+  - speaker: {fileID: 11400000, guid: 28e78786c33eeea40a2c9c60fc380edc, type: 2}
+    portrait: {fileID: 21300000, guid: 46b5e577533847b380e3242a06147aa2, type: 3}
+    side: 1
+    thought: 0
+    text: Last night.
+    sfx: {fileID: 0}
+    sfxVolume: 1
+    background: {fileID: 21300000, guid: 724660a720ca53044878a47058625f84, type: 3}
+    choices: []
+    jumpTo: -1
+    endsDialogue: 0
+  - speaker: {fileID: 11400000, guid: 5df3bb1aa9434129a7486dd58f55348d, type: 2}
+    portrait: {fileID: 0}
+    side: 0
+    thought: 0
+    text: They usually are, sir.
+    sfx: {fileID: 0}
+    sfxVolume: 1
+    background: {fileID: 21300000, guid: 724660a720ca53044878a47058625f84, type: 3}
+    choices: []
+    jumpTo: -1
+    endsDialogue: 0
+  - speaker: {fileID: 11400000, guid: 28e78786c33eeea40a2c9c60fc380edc, type: 2}
+    portrait: {fileID: 21300000, guid: f1788b4ed0554a4f963d2dd5f09e532b, type: 3}
+    side: 1
+    thought: 0
+    text: '''Two o''clock. Go home.'''
+    sfx: {fileID: 0}
+    sfxVolume: 1
+    background: {fileID: 21300000, guid: 724660a720ca53044878a47058625f84, type: 3}
+    choices: []
+    jumpTo: -1
+    endsDialogue: 0
+  - speaker: {fileID: 11400000, guid: 28e78786c33eeea40a2c9c60fc380edc, type: 2}
+    portrait: {fileID: 21300000, guid: 46b5e577533847b380e3242a06147aa2, type: 3}
+    side: 1
+    thought: 0
+    text: When this goes off, I'm done. Whatever the number says.
+    sfx: {fileID: 0}
+    sfxVolume: 1
+    background: {fileID: 21300000, guid: 724660a720ca53044878a47058625f84, type: 3}
+    choices: []
+    jumpTo: -1
+    endsDialogue: 0
+  - speaker: {fileID: 11400000, guid: 5df3bb1aa9434129a7486dd58f55348d, type: 2}
+    portrait: {fileID: 21300000, guid: 505e968e7ac011b4f8918a3ebeab4ee2, type: 3}
+    side: 0
+    thought: 0
+    text: Of course, sir.
+    sfx: {fileID: 0}
+    sfxVolume: 1
+    background: {fileID: 21300000, guid: 724660a720ca53044878a47058625f84, type: 3}
+    choices: []
+    jumpTo: -1
+    endsDialogue: 0
+  - speaker: {fileID: 11400000, guid: 5df3bb1aa9434129a7486dd58f55348d, type: 2}
+    portrait: {fileID: 0}
+    side: 0
+    thought: 0
+    text: I'll hold you to it.
+    sfx: {fileID: 0}
+    sfxVolume: 1
+    background: {fileID: 21300000, guid: 724660a720ca53044878a47058625f84, type: 3}
+    choices: []
+    jumpTo: -1
+    endsDialogue: 0
+  - speaker: {fileID: 11400000, guid: 28e78786c33eeea40a2c9c60fc380edc, type: 2}
+    portrait: {fileID: 21300000, guid: 46b5e577533847b380e3242a06147aa2, type: 3}
+    side: 1
+    thought: 0
+    text: ...You're weirdly okay with that.
+    sfx: {fileID: 0}
+    sfxVolume: 1
+    background: {fileID: 21300000, guid: 724660a720ca53044878a47058625f84, type: 3}
+    choices: []
+    jumpTo: -1
+    endsDialogue: 0
+  - speaker: {fileID: 11400000, guid: 5df3bb1aa9434129a7486dd58f55348d, type: 2}
+    portrait: {fileID: 21300000, guid: 505e968e7ac011b4f8918a3ebeab4ee2, type: 3}
+    side: 0
+    thought: 0
+    text: Customer service, sir.
+    sfx: {fileID: 0}
+    sfxVolume: 1
+    background: {fileID: 21300000, guid: 724660a720ca53044878a47058625f84, type: 3}
+    choices: []
+    jumpTo: -1
+    endsDialogue: 1

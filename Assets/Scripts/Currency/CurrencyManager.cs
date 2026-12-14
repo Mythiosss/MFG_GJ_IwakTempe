@@ -5,12 +5,14 @@ public class CurrencyManager : MonoBehaviour
 {
     public static CurrencyManager Instance { get; private set; }
 
-    [SerializeField] int startingCoins = 500;
+    [SerializeField] double startingCoins = 0;
+    [SerializeField] float saveInterval = 1f;
 
-    const string SaveKey = "coins";
+    bool dirty;
+    float saveTimer;
 
-    public int Coins { get; private set; }
-    public event Action<int> OnChanged;
+    public double Coins { get; private set; }
+    public event Action<double> OnChanged;
 
     void Awake()
     {
@@ -20,7 +22,9 @@ public class CurrencyManager : MonoBehaviour
             return;
         }
         Instance = this;
-        Coins = PlayerPrefs.GetInt(SaveKey, startingCoins);
+
+        double saved = SaveSystem.Data.coins;
+        Coins = saved >= 0f ? saved : startingCoins;
     }
 
     void Start()
@@ -28,27 +32,59 @@ public class CurrencyManager : MonoBehaviour
         OnChanged?.Invoke(Coins);
     }
 
-    public void Add(int amount)
+    void Update()
     {
-        if (amount <= 0) return;
-        Coins += amount;
+        if (!dirty) return;
+
+        saveTimer += Time.unscaledDeltaTime;
+        if (saveTimer >= saveInterval) Flush();
+    }
+
+    void OnApplicationPause(bool pause)
+    {
+        if (pause) Flush();
+    }
+
+    void OnApplicationQuit()
+    {
+        Flush();
+    }
+
+    void OnDestroy()
+    {
+        if (Instance == this) Flush();
+    }
+
+    public void Add(double amount)
+    {
+        if (amount <= 0f) return;
+        Coins = Math.Round(Coins + amount, 2); // cents, so an exact price is never a hair short
         Commit();
     }
 
-    public bool TrySpend(int amount)
+    public bool TrySpend(double amount)
     {
-        if (amount < 0 || Coins < amount) return false;
-        Coins -= amount;
+        if (amount < 0f || Coins < amount) return false;
+        Coins = Math.Round(Coins - amount, 2);
         Commit();
         return true;
     }
 
     void Commit()
     {
-        PlayerPrefs.SetInt(SaveKey, Coins);
-        PlayerPrefs.Save();
+        SaveSystem.Data.coins = Coins;
+        dirty = true;
         OnChanged?.Invoke(Coins);
     }
+
+    void Flush()
+    {
+        if (!dirty) return;
+        SaveSystem.Write();
+        dirty = false;
+        saveTimer = 0f;
+    }
+
     public void Resetcoins()
     {
         Coins = startingCoins;

@@ -3,51 +3,59 @@ using UnityEngine;
 public class Daymanager : MonoBehaviour
 {
     public GachaManager gachaManager;
-
-    public int[] Daytarget;
+    public string[] storyAfterDay = { "Chapter2_After", "Chapter4_After", "Chapter5_After" };
+    public double[] Daytarget;
     public string[] tiername;
+    public GameObject[] machines;
 
     public int today { get; private set; }
     public float time { get; private set; }
+    public static bool Paus
+    {
+        get { return DialogueManager.Instance != null && DialogueManager.Instance.IsRunning; }
+    }
     void Awake()
     {
-        today = PlayerPrefs.GetInt("current_day", 1);
+        today = SaveSystem.Data.day;
     }
 
-    public int Target
+    void OnDestroy()
+    {
+        Physics2D.simulationMode = SimulationMode2D.FixedUpdate;
+    }
+
+    public double Target
     {
         get
         {
-            int i = today - 1;
-            if (i >= Daytarget.Length)
-            {
-                i = Daytarget.Length - 1;
-            }
-            return Daytarget[i];
+            return Daytarget[Mathf.Min(today, Daytarget.Length) - 1];
         }
     }
+
     public string Tiername
     {
         get
         {
-            int index = today - 1;
-            if (index >= tiername.Length)
-            {
-                index = tiername.Length - 1;
-            }
-            return tiername[index];
+            return tiername[Mathf.Min(today, tiername.Length) - 1];
         }
     }
 
-    // Start is called once before the first execution of Update after the MonoBehaviour is created
     void Start()
     {
         gachaManager.Setday(today);
+        Showmachine();
+        SaveSystem.Data.scene = gameObject.scene.name;
+        SaveSystem.Write();
     }
 
-    // Update is called once per frame
     void Update()
     {
+        Physics2D.simulationMode = Paus ? SimulationMode2D.Script : SimulationMode2D.FixedUpdate;
+        if (Paus)
+        {
+            return;
+        }
+
         time += Time.deltaTime;
 
         if (CurrencyManager.Instance.Coins >= Target)
@@ -58,11 +66,47 @@ public class Daymanager : MonoBehaviour
 
     void Nextday()
     {
+        int finished = today;
         today++;
-        PlayerPrefs.SetInt("current_day", today);
         time = 0f;
-
+        SaveSystem.Data.day = today;
         CurrencyManager.Instance.Resetcoins();
+
+        if (finished <= storyAfterDay.Length)
+        {
+            enabled = false;
+            gachaManager.enabled = false;
+            ClearBalls(); // or they pay into the next day while fading
+            string story = storyAfterDay[finished - 1];
+            SaveSystem.Data.scene = story;
+            SaveSystem.Write();
+            SceneFader.Load(story);
+            return;
+        }
+
+        SaveSystem.Write();
         gachaManager.Setday(today);
+        Showmachine();
+    }
+
+    void Showmachine()
+    {
+        if (machines == null || machines.Length == 0) return;
+
+        int index = Mathf.Clamp(today - 1, 0, machines.Length - 1);
+        for (int i = 0; i < machines.Length; i++)
+        {
+            machines[i].SetActive(i == index);
+        }
+
+        ClearBalls();
+    }
+
+    void ClearBalls()
+    {
+        foreach (BallPath ball in FindObjectsByType<BallPath>(FindObjectsSortMode.None))
+        {
+            Destroy(ball.gameObject);
+        }
     }
 }

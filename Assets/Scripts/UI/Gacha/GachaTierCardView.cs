@@ -7,66 +7,81 @@ public class GachaTierCardView : MonoBehaviour
     [SerializeField] TMP_Text titleText;
     [SerializeField] TMP_Text costText;
     [SerializeField] TMP_Text infoText;
-    [SerializeField] TMP_Text selectButtonText;
     [SerializeField] TMP_Text luckButtonText;
     [SerializeField] Transform chipParent;
     [SerializeField] BallViewUI chipPrefab;
     [SerializeField] Button selectButton;
     [SerializeField] Button luckButton;
     [SerializeField] CanvasGroup group;
-    [SerializeField] Image selectedOutlineImage;
 
     GachaManager manager;
     GachaTier tier;
 
-    public void Refresh(GachaManager mgr, GachaTier t)
+    public void Refresh(GachaManager gachaManager, GachaTier gachaTier)
     {
-        manager = mgr;
-        tier = t;
+        manager = gachaManager;
+        tier = gachaTier;
 
-        int luck = mgr.GetLuck(t);
-        bool open = mgr.IsTierUnlocked(t);
-        bool selected = open && mgr.Selected == t;
-        bool hasLuck = open && t.maxLevel > 0;
-        bool maxed = luck >= t.maxLevel;
+        bool dayMatch = gachaManager.CurrentDay >= gachaTier.unlockDay;
+        gameObject.SetActive(dayMatch);
+        if (!dayMatch) return;
 
-        titleText.text = t.tierName;
-        costText.text = t.cost <= 0 ? "Free" : $"{GachaFormat.Money(t.cost)}";
+        int luck = gachaManager.GetLuck(gachaTier);
+        bool open = gachaManager.IsTierUnlocked(gachaTier);
+        bool selected = open && gachaManager.Selected == gachaTier;
+        bool hasLuck = open && gachaTier.maxLevel > 0;
+        bool maxed = luck >= gachaTier.maxLevel;
 
-        for (int i = chipParent.childCount - 1; i >= 0; i--)
-            Destroy(chipParent.GetChild(i).gameObject);
+        titleText.text = gachaTier.tierName;
+        costText.text = gachaTier.cost <= 0 ? "Free" : CurrencyUI.Money(gachaTier.cost);
 
-        foreach (var e in t.entries)
+        int used = 0;
+        foreach (var e in gachaTier.entries)
         {
-            if (e.ball == null) continue;
-            Instantiate(chipPrefab, chipParent).Setup(e, t.GetChance(e, luck), t.IsUnlocked(e, luck));
+            float chance = gachaTier.GetChance(e, luck);
+            if (chance <= 0f) continue;
+            BallViewUI chip = used < chipParent.childCount
+                ? chipParent.GetChild(used).GetComponent<BallViewUI>()
+                : Instantiate(chipPrefab, chipParent);
+            chip.gameObject.SetActive(true);
+            chip.Setup(e.ball, gachaTier.Value(e.ball, gachaManager.CurrentDay), chance);
+            used++;
         }
+
+        for (int i = used; i < chipParent.childCount; i++)
+            chipParent.GetChild(i).gameObject.SetActive(false);
 
         group.alpha = open ? 1f : 0.5f;
 
-        if (selectedOutlineImage != null)
+        if (!open)
         {
-            selectedOutlineImage.gameObject.SetActive(selected);
+            infoText.text = gachaManager.CurrentDay < gachaTier.unlockDay
+                ? "Unlocks on Day " + gachaTier.unlockDay
+                : "Reach " + CurrencyUI.Money(gachaTier.unlockMoney);
+        }
+        else if (gachaTier.maxLevel > 0)
+        {
+            infoText.text = "Lv " + luck + "/" + gachaTier.maxLevel;
+        }
+        else
+        {
+            infoText.text = "";
         }
 
-        if (!open) infoText.text = $"Unlocks on Day {t.unlockDay}";
-        else if (t.maxLevel > 0) infoText.text = $"Lv {luck}/{t.maxLevel}";
-        else infoText.text = "";
+        infoText.transform.parent.gameObject.SetActive(infoText.text != "");
 
         selectButton.gameObject.SetActive(open);
         selectButton.interactable = !selected;
-        selectButtonText.text = selected ? "Selected" : "Select Tier";
 
         luckButton.gameObject.SetActive(hasLuck);
         luckButton.interactable = !maxed;
-        luckButtonText.text = maxed ? "Pool Luck MAX" : $"Pool Luck {GachaFormat.Money(t.LuckUpgradeCost(luck))}";
+        luckButtonText.text = maxed ? "MAX" : CurrencyUI.Money(gachaTier.LuckUpgradeCost(luck));
     }
 
     public void OnSelectClicked()
     {
         if (manager != null) manager.SelectTier(tier);
     }
-
     public void OnLuckClicked()
     {
         if (manager != null) manager.UpgradeLuck(tier);

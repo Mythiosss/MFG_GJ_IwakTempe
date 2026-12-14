@@ -1,0 +1,34 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: adf6ee8a52760a34db4be8419a2c37dc, type: 3}
+  m_Name: SpeakerHero
+  m_EditorClassIdentifier: Assembly-CSharp::SpeakerAsset
+  displayName: Hero
+  portrait: {fileID: 21300000, guid: 46b5e577533847b380e3242a06147aa2, type: 3}
+  talkSprites:
+  - idle: {fileID: 21300000, guid: 46b5e577533847b380e3242a06147aa2, type: 3}
+    talk: {fileID: 21300000, guid: 85414c0da8224028999eaf0c546ccb47, type: 3}
+  - idle: {fileID: 21300000, guid: 47df23a879ad44caae13b99242995b15, type: 3}
+    talk: {fileID: 21300000, guid: 66198944784b42a6b1549e5b946b87b8, type: 3}
+  - idle: {fileID: 21300000, guid: 07f601886a5f4b5f80a04d56e5251531, type: 3}
+    talk: {fileID: 21300000, guid: 37efd1c8ce5c47f6ab567029e0896493, type: 3}
+  - idle: {fileID: 21300000, guid: f1788b4ed0554a4f963d2dd5f09e532b, type: 3}
+    talk: {fileID: 21300000, guid: b9d71bb5bd4b4de08d6b6dcc79c864b9, type: 3}
+  - idle: {fileID: 21300000, guid: 9c8a047fbc7549219839b2925900fb4b, type: 3}
+    talk: {fileID: 21300000, guid: 0933182993934d149be1cb3b18fa1c93, type: 3}
+  - idle: {fileID: 21300000, guid: 101aee9b43ae4e8e82b34a16809e5b52, type: 3}
+    talk: {fileID: 21300000, guid: 6b23168e02b2439fb54f7370ca16f2c4, type: 3}
+  - idle: {fileID: 21300000, guid: 7490dc31afd849f98d184510a4a15f83, type: 3}
+    talk: {fileID: 21300000, guid: a57b6e70a8c74443a4e1e37bea099e38, type: 3}
+  voice: {fileID: 8300000, guid: d5680dac26c2c8d4481b95047175bfc8, type: 3}
+  voicePitch: {x: 0.92, y: 1.12}
+  accentColor: {r: 1, g: 0.14117648, b: 0.34117648, a: 1}
